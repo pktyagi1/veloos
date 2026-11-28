@@ -20,7 +20,10 @@ mappings. The release qualification below describes the 1.0.0 baseline.
 
 ## Quick-start video
 
-[Watch or download the narrated tutorial (MP4, 2:56)](https://github.com/pktyagi1/veloos/releases/download/v1.0.1/veloos-quickstart-v1.0.1.mp4).
+[![VeloOS quick-start video on YouTube](https://i.ytimg.com/vi/9Ss5uL1_Gic/hqdefault.jpg)](https://www.youtube.com/watch?v=9Ss5uL1_Gic)
+
+[Watch the narrated tutorial on YouTube (2:56)](https://www.youtube.com/watch?v=9Ss5uL1_Gic),
+or [download the MP4](https://github.com/pktyagi1/veloos/releases/download/v1.0.1/veloos-quickstart-v1.0.1.mp4).
 
 The video demonstrates VeloOS 1.0.1 on Ubuntu 24.04: download and checksum
 verification, package installation, administrator setup, service startup, SSH
