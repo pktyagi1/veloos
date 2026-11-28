@@ -18,6 +18,17 @@ release.
 Version 1.0.1 fixes blank container detail panels when there are no storage
 mappings. The release qualification below describes the 1.0.0 baseline.
 
+## Quick-start video
+
+[Watch or download the captioned tutorial (MP4, 2:56)](https://github.com/pktyagi1/veloos/releases/download/v1.0.1/veloos-quickstart-v1.0.1.mp4).
+
+The video demonstrates VeloOS 1.0.1 on Ubuntu 24.04: download and checksum
+verification, package installation, administrator setup, service startup, SSH
+tunnel access, and creating, inspecting, shutting down, and deleting a container.
+Containerd and runc are already installed on the demo host; see
+[Prerequisites](#prerequisites) before starting. The recording has on-screen
+captions, no narration, and 1.1x playback.
+
 ## Features
 
 - A static Go executable with an embedded web console in the familiar style of infrastructure consoles: inventory
