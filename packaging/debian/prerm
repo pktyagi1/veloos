@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+if [ "${1:-}" = remove ] && [ -d /run/systemd/system ] && systemctl is-active --quiet velod.service; then
+	systemctl stop velod.service
+fi

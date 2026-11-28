@@ -1,0 +1,129 @@
+=== RUN   TestLiveContainerDNSNamespaces
+2026/11/27 11:38:36 WARN DNS upstream failed container=api error="dial udp 192.0.2.53:53: connect: network is unreachable"
+--- PASS: TestLiveContainerDNSNamespaces (0.02s)
+=== RUN   TestLiveFirewallRules
+    firewall_live_test.go:90: kernel listing:
+        table ip veloos {
+        	chain forward {
+        		type filter hook forward priority filter - 10; policy accept;
+        		ct status dnat accept comment "published ports may be used from any network"
+        		iifname "velo0" oifname "velo*" oifname != "velo0" drop comment "network default: no traffic to other VeloOS networks"
+        		iifname "velo1" oifname "velo*" oifname != "velo1" drop comment "network web: no traffic to other VeloOS networks"
+        		iifname "velo*" ip daddr 192.168.1.200-192.168.1.220 drop comment "NAT networks may not reach LAN network address 192.168.1.200-192.168.1.220"
+        		iifname "velo*" ip daddr 192.168.1.50 drop comment "NAT networks may not reach LAN network address 192.168.1.50"
+        	}
+        
+        	chain postrouting {
+        		type nat hook postrouting priority srcnat; policy accept;
+        		ip saddr 10.42.0.0/24 ip daddr != 10.42.0.0/24 masquerade comment "network default: internet access through the host's address"
+        		oifname "velo0" ct status dnat ip saddr 10.42.0.0/24 masquerade comment "network default: a container may use a published port of its own network"
+        		oifname "velo0" ip saddr 127.0.0.0/8 masquerade comment "network default: the host may use published ports via 127.0.0.1"
+        		ip saddr 10.42.1.0/24 ip daddr != 10.42.1.0/24 masquerade comment "network web: internet access through the host's address"
+        		oifname "velo1" ct status dnat ip saddr 10.42.1.0/24 masquerade comment "network web: a container may use a published port of its own network"
+        		oifname "velo1" ip saddr 127.0.0.0/8 masquerade comment "network web: the host may use published ports via 127.0.0.1"
+        	}
+        
+        	chain prerouting {
+        		type nat hook prerouting priority dstnat; policy accept;
+        		fib daddr type local jump published comment "traffic for this host goes through the published ports"
+        	}
+        
+        	chain output {
+        		type nat hook output priority dstnat; policy accept;
+        		fib daddr type local jump published comment "traffic for this host goes through the published ports"
+        	}
+        
+        	chain published {
+        		udp dport 53 dnat to 10.42.0.7:5353 comment "container dns: *:53/udp -> 10.42.0.7:5353"
+        		ip daddr 127.0.0.1 tcp dport 9000 dnat to 10.42.1.5:80 comment "container api: 127.0.0.1:9000/tcp -> 10.42.1.5:80"
+        	}
+        }
+--- PASS: TestLiveFirewallRules (0.19s)
+=== RUN   TestLiveFirewallContainerRules
+--- PASS: TestLiveFirewallContainerRules (0.01s)
+=== RUN   TestLiveImagePrune
+--- PASS: TestLiveImagePrune (0.05s)
+=== RUN   TestLiveLogRotation
+    logs_live_test.go:119: real shim kept writing across rotations; archives capped at 4096 bytes; client restart preserved the cursor
+--- PASS: TestLiveLogRotation (10.35s)
+=== RUN   TestLiveManagedVolumeStorage
+--- PASS: TestLiveManagedVolumeStorage (0.18s)
+PASS
+=== RUN   TestCLIExecutableAgainstAPI
+--- PASS: TestCLIExecutableAgainstAPI (0.32s)
+=== RUN   TestLiveNATNetworksIsolationAndStaticIP
+    networks_live_test.go:102: connected to containerd v2.1.0
+    networks_live_test.go:106: networks vt-front-c7xaf7 (velo1) and vt-back-c7xaf7 (velo2)
+    networks_live_test.go:113: created test container veloos-web-7byrft2hshmja7wahzh2c44lku
+    networks_live_test.go:124: created test container veloos-same-4pbmubrf7w6qde7kgjrhr3b7bw
+    networks_live_test.go:127: same network: reachable
+    networks_live_test.go:128: created test container veloos-other-rmjvku274sxblzprbzuxffdcus
+    networks_live_test.go:131: other network: blocked by isolation rules
+--- PASS: TestLiveNATNetworksIsolationAndStaticIP (16.93s)
+=== RUN   TestLiveLANNetworksOnVLANs
+    networks_live_test.go:153: connected to containerd v2.1.0
+=== RUN   TestLiveLANNetworksOnVLANs/ipvlan
+    networks_live_test.go:173: created test container veloos-lan-bkiwabolajfzmf5ngrvkkf5g7g
+    networks_live_test.go:178: created test container veloos-lanpeer-fpdo6esinovfpmrkwatmutekis
+    networks_live_test.go:181: ipvlan on vtd422cyv.42: containers talk over the VLAN
+=== RUN   TestLiveLANNetworksOnVLANs/macvlan
+    networks_live_test.go:173: created test container veloos-lan-vhudrsyxmnktqg6acactsqnxa3
+    networks_live_test.go:178: created test container veloos-lanpeer-z4z337ccbb2ju5cqxpujnfmmib
+    networks_live_test.go:181: macvlan on vtd422cyv.43: containers talk over the VLAN
+--- PASS: TestLiveLANNetworksOnVLANs (7.58s)
+    --- PASS: TestLiveLANNetworksOnVLANs/ipvlan (3.96s)
+    --- PASS: TestLiveLANNetworksOnVLANs/macvlan (3.49s)
+=== RUN   TestLiveLANNetworksIsolated
+    networks_live_test.go:269: connected to containerd v2.1.0
+    networks_live_test.go:286: created test container veloos-office-c23gpczx6dhg7xvzejqbgmx376
+    networks_live_test.go:306: created test container veloos-labwatch-jrawyth6mcgijqegvas5tvijh7
+    networks_live_test.go:308: LAN to LAN: blocked
+    networks_live_test.go:316: LAN to LAN: the router path works without VeloOS's rules (so the block was ours)
+    networks_live_test.go:320: LAN to LAN: rules restored in the running container
+    networks_live_test.go:324: created test container veloos-natwatch-4cbytjuzzvu5lqgnqaonic5dtw
+    networks_live_test.go:326: NAT to LAN: blocked
+    networks_live_test.go:333: NAT to LAN: the host path works without VeloOS's rules (so the block was ours)
+    networks_live_test.go:337: NAT to LAN: host rules restored by the supervisor
+    networks_live_test.go:341: created test container veloos-officepeer-ypvlna5t76ttopfmmhlybqutkq
+    networks_live_test.go:344: same LAN network: reachable
+--- PASS: TestLiveLANNetworksIsolated (30.05s)
+=== RUN   TestLiveContainerdLifecycle
+    server_live_test.go:266: connected to containerd v2.1.0
+    server_live_test.go:269: created test container veloos-live-oq7c3qu4zzwlsccpxwe5ttxcuj
+    server_live_test.go:288: started task with PID 4431 and IP 10.42.0.3
+--- PASS: TestLiveContainerdLifecycle (11.95s)
+=== RUN   TestLiveNetworkingAndRestart
+    server_live_test.go:311: connected to containerd v2.1.0
+    server_live_test.go:328: created test container veloos-web-yispoufmijshv26zkwknxm2amd
+    server_live_test.go:362: published port 38457 served the container's page
+    server_live_test.go:376: published port 34437 answered on host address 10.0.2.15
+    server_live_test.go:393: supervisor restored the deleted firewall table
+    server_live_test.go:409: created test container veloos-probe-ftgvvev3kddwuxufr2xi3l2j7q
+    server_live_test.go:424: other network: direct access blocked, published port reachable
+    server_live_test.go:433: container reached the internet by name (DNS and NAT work)
+    server_live_test.go:446: created test container veloos-crash-jsrhvxu3qmrf5gy6yyh3cvfvav
+    server_live_test.go:457: supervisor restarted the failing container
+--- PASS: TestLiveNetworkingAndRestart (35.38s)
+=== RUN   TestLiveRestartPoliciesAfterVelodRestart
+    server_live_test.go:475: connected to containerd v2.1.0
+    server_live_test.go:481: created test container veloos-always-w6cqsmbhfki37rr7r7hbtuy46e
+    server_live_test.go:481: created test container veloos-unless-alett4d3dpyrf6qyf6rync642o
+    server_live_test.go:481: created test container veloos-never-tsuegvdzj27ux3ridjsgflqhfx
+    server_live_test.go:499: always: the manually stopped container started again
+    server_live_test.go:508: unless-stopped and never-started containers stayed stopped
+--- PASS: TestLiveRestartPoliciesAfterVelodRestart (20.27s)
+=== RUN   TestLiveEditAndPowerOperations
+    server_live_test.go:580: connected to containerd v2.1.0
+    server_live_test.go:586: created test container veloos-edit-p2beeph2hztwtlmidviss7nlay
+--- PASS: TestLiveEditAndPowerOperations (12.41s)
+=== RUN   TestLiveStorageMappings
+    server_live_test.go:737: created test container storage-writer-p7ysbb6xquxv5zspdp6jpkjxr3
+    server_live_test.go:797: created test container storage-reader-v7huqdxvy6mmaid2ts3syh3jkt
+--- PASS: TestLiveStorageMappings (4.56s)
+=== RUN   TestLiveSELinuxLabelsAndMountModes
+    server_live_test.go:838: created test container selinux-legacy-rvwpzbb6yetplemz3dxc4jdp2d
+    server_live_test.go:854: created test container selinux-private-kr4oxof5byhvosnk7qhx3kc65f
+    server_live_test.go:898: created test container selinux-shared-a-ymnge5mf5uiz2in7fphbqv6bws
+    server_live_test.go:898: created test container selinux-shared-b-xujxlln5mrc6n7hpjfq5tksj5b
+--- PASS: TestLiveSELinuxLabelsAndMountModes (7.44s)
+PASS

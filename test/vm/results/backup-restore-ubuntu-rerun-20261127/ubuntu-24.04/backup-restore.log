@@ -1,0 +1,56 @@
+guest[backup-restore]: testing data-directory backup and restore
+volume create: matrix-backup
+container run: matrix-volume-writer
+container delete: matrix-volume-writer
+container stop: matrix-keepalive
+{
+  "name": "matrix-backup",
+  "size_mib": 32,
+  "status": "ready",
+  "used_bytes": 24576,
+  "available_bytes": 26542080,
+  "attached_to": []
+}
+container run: matrix-volume-reader
+{
+  "id": "matrix-volume-reader",
+  "image": "docker.io/library/busybox:1.37",
+  "image_reference": "docker.io/library/busybox:1.37",
+  "status": "stopped",
+  "pid": 3528,
+  "exit_code": 1,
+  "restarts": 0,
+  "desired": "stopped",
+  "restart": "no",
+  "network": "none",
+  "ports": [],
+  "mounts": [
+    {
+      "type": "volume",
+      "source": "matrix-backup",
+      "target": "/data",
+      "read_only": false
+    }
+  ],
+  "memory_mib": 128,
+  "cpus": 0,
+  "pids_limit": 128,
+  "args": [
+    "sh",
+    "-c",
+    "[ \"$(cat /data/marker)\" = backup-marker ]"
+  ],
+  "env": {},
+  "command": [
+    "sh",
+    "-c",
+    "[ \"$(cat /data/marker)\" = backup-marker ]"
+  ],
+  "hostname": "matrix-volume-reader",
+  "created_at": "2026-11-27T10:31:59.174876468Z",
+  "updated_at": "2026-11-27T10:32:01.071090048Z",
+  "runtime": "io.containerd.runc.v2",
+  "log_path": "/var/lib/veloos/logs/matrix-volume-reader.log",
+  "snapshotter": "overlayfs"
+}
+restored volume marker did not match

@@ -1,0 +1,37 @@
+guest[install]: installing prerequisites for: curl nft
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/x86_64/APKINDEX.tar.gz
+(1/19) Installing brotli-libs (1.1.1-r0)
+(2/19) Installing c-ares (1.34.9-r0)
+(3/19) Installing nghttp2-libs (1.69.0-r0)
+(4/19) Installing libpsl (0.21.5-r3)
+(5/19) Installing libcurl (8.14.1-r4)
+(6/19) Installing curl (8.14.1-r4)
+(7/19) Installing less (679-r0)
+(8/19) Installing gzip (1.14-r2)
+(9/19) Installing jansson (2.14.1-r0)
+(10/19) Installing libnftnl (1.2.9-r0)
+(11/19) Installing nftables (1.1.3-r0)
+(12/19) Installing nftables-openrc (1.1.3-r0)
+(13/19) Installing libintl (0.24.1-r0)
+(14/19) Installing libproc2 (4.0.4-r3)
+(15/19) Installing procps-ng (4.0.4-r3)
+(16/19) Installing acl-libs (2.3.2-r1)
+(17/19) Installing tar (1.35-r3)
+(18/19) Installing setarch (2.41.6-r1)
+(19/19) Installing util-linux-misc (2.41.6-r1)
+OK: 140 MiB in 166 packages
+ * Caching service dependencies ... [ ok ]
+ * service cgroups added to runlevel boot
+ * service containerd added to runlevel default
+ * Starting containerd ... [ ok ]
+ * Caching service dependencies ... [ ok ]
+Installed the OpenRC service. Initialize the admin account, then enable and start it:
+  /usr/bin/velod init -data-dir /var/lib/veloos
+  rc-update add velod default
+  rc-service velod start
+Before starting workloads, verify host prerequisites with: /usr/bin/velod check
+veloctl 1.0.0
+containerd github.com/containerd/containerd/v2 v2.2.1 dea7da592f5d1d2b7755e3a161be07f43fad8f75
+runc version 1.3.4
+guest[install]: ok

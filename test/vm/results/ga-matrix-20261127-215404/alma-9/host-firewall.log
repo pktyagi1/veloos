@@ -1,0 +1,24 @@
+
+Installed:
+  firewalld-1.3.4-20.el9_8.noarch                                               
+  firewalld-filesystem-1.3.4-20.el9_8.noarch                                    
+  ipset-7.11-11.el9_5.x86_64                                                    
+  ipset-libs-7.11-11.el9_5.x86_64                                               
+  iptables-nft-1.8.10-11.el9_5.x86_64                                           
+  libcap-ng-python3-0.8.2-7.el9.x86_64                                          
+  python3-firewall-1.3.4-20.el9_8.noarch                                        
+  python3-nftables-1:1.0.9-9.el9_8.x86_64                                       
+
+guest[host-firewall]: firewalld 1.3.4, backend nftables, default zone public
+guest[host-firewall]: velo0 joined the trusted zone 5s after firewalld started
+container run: fw-web
+guest[host-firewall]: inbound published-port and outbound container traffic work (firewalld running)
+guest[host-firewall]: the reload removed velo0 from the trusted zone
+guest[host-firewall]: velo0 was back in the trusted zone 11s after firewall-cmd --reload
+guest[host-firewall]: inbound published-port and outbound container traffic work (after firewall-cmd --reload)
+guest[host-firewall]: inbound published-port and outbound container traffic work (firewalld stopped)
+guest[host-firewall]: velo0 was back in the trusted zone 12s after firewalld restarted
+guest[host-firewall]: inbound published-port and outbound container traffic work (after firewalld restart)
+container stop: fw-web
+container delete: fw-web
+guest[host-firewall]: ok

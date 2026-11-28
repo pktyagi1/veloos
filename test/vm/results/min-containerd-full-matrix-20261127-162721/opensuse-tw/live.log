@@ -1,0 +1,112 @@
+=== RUN   TestLiveContainerDNSNamespaces
+2026/11/27 11:55:11 WARN DNS upstream failed container=api error="dial udp 192.0.2.53:53: connect: network is unreachable"
+--- PASS: TestLiveContainerDNSNamespaces (0.02s)
+=== RUN   TestLiveFirewallRules
+    firewall_live_test.go:90: kernel listing:
+        table ip veloos {
+        	chain forward {
+        		type filter hook forward priority filter - 10; policy accept;
+        		ct status dnat accept comment "published ports may be used from any network"
+        		iifname "velo0" oifname "velo*" oifname != "velo0" drop comment "network default: no traffic to other VeloOS networks"
+        		iifname "velo1" oifname "velo*" oifname != "velo1" drop comment "network web: no traffic to other VeloOS networks"
+        		iifname "velo*" ip daddr 192.168.1.200-192.168.1.220 drop comment "NAT networks may not reach LAN network address 192.168.1.200-192.168.1.220"
+        		iifname "velo*" ip daddr 192.168.1.50 drop comment "NAT networks may not reach LAN network address 192.168.1.50"
+        	}
+        
+        	chain postrouting {
+        		type nat hook postrouting priority srcnat; policy accept;
+        		ip saddr 10.42.0.0/24 ip daddr != 10.42.0.0/24 masquerade comment "network default: internet access through the host's address"
+        		oifname "velo0" ct status dnat ip saddr 10.42.0.0/24 masquerade comment "network default: a container may use a published port of its own network"
+        		oifname "velo0" ip saddr 127.0.0.0/8 masquerade comment "network default: the host may use published ports via 127.0.0.1"
+        		ip saddr 10.42.1.0/24 ip daddr != 10.42.1.0/24 masquerade comment "network web: internet access through the host's address"
+        		oifname "velo1" ct status dnat ip saddr 10.42.1.0/24 masquerade comment "network web: a container may use a published port of its own network"
+        		oifname "velo1" ip saddr 127.0.0.0/8 masquerade comment "network web: the host may use published ports via 127.0.0.1"
+        	}
+        
+        	chain prerouting {
+        		type nat hook prerouting priority dstnat; policy accept;
+        		fib daddr type local jump published comment "traffic for this host goes through the published ports"
+        	}
+        
+        	chain output {
+        		type nat hook output priority dstnat; policy accept;
+        		fib daddr type local jump published comment "traffic for this host goes through the published ports"
+        	}
+        
+        	chain published {
+        		udp dport 53 dnat to 10.42.0.7:5353 comment "container dns: *:53/udp -> 10.42.0.7:5353"
+        		ip daddr 127.0.0.1 tcp dport 9000 dnat to 10.42.1.5:80 comment "container api: 127.0.0.1:9000/tcp -> 10.42.1.5:80"
+        	}
+        }
+--- PASS: TestLiveFirewallRules (0.16s)
+=== RUN   TestLiveFirewallContainerRules
+--- PASS: TestLiveFirewallContainerRules (0.01s)
+=== RUN   TestLiveImagePrune
+--- PASS: TestLiveImagePrune (0.05s)
+=== RUN   TestLiveLogRotation
+    logs_live_test.go:88: the log worker did not produce two archives
+--- FAIL: TestLiveLogRotation (24.08s)
+=== RUN   TestLiveManagedVolumeStorage
+--- PASS: TestLiveManagedVolumeStorage (0.12s)
+FAIL
+=== RUN   TestCLIExecutableAgainstAPI
+--- PASS: TestCLIExecutableAgainstAPI (0.21s)
+=== RUN   TestLiveNATNetworksIsolationAndStaticIP
+    networks_live_test.go:102: connected to containerd v2.1.0
+    networks_live_test.go:106: networks vt-front-fvdidz (velo1) and vt-back-fvdidz (velo2)
+    networks_live_test.go:113: created test container veloos-web-tzfooe235vwv7fsquurwzztxx2
+    networks_live_test.go:124: created test container veloos-same-mmxerqid5rycncpd6cn75t7swk
+    networks_live_test.go:124: timed out waiting for probe veloos-same-mmxerqid5rycncpd6cn75t7swk to finish; last state: exec /bin/sh: operation not permitted
+--- FAIL: TestLiveNATNetworksIsolationAndStaticIP (56.04s)
+=== RUN   TestLiveLANNetworksOnVLANs
+    networks_live_test.go:153: connected to containerd v2.1.0
+=== RUN   TestLiveLANNetworksOnVLANs/ipvlan
+    networks_live_test.go:173: created test container veloos-lan-lyq7homtunl2dofwnirfg3jjkk
+    networks_live_test.go:178: created test container veloos-lanpeer-47scpk3zolneoemvtny65s2m3w
+    networks_live_test.go:178: timed out waiting for probe veloos-lanpeer-47scpk3zolneoemvtny65s2m3w to finish; last state: exec /bin/sh: operation not permitted
+=== RUN   TestLiveLANNetworksOnVLANs/macvlan
+    networks_live_test.go:173: created test container veloos-lan-ljr7nzndiprorr7yfxh3nawkou
+    networks_live_test.go:178: created test container veloos-lanpeer-4a5lfdbtq7jtrf6udz4xweduek
+    networks_live_test.go:178: timed out waiting for probe veloos-lanpeer-4a5lfdbtq7jtrf6udz4xweduek to finish; last state: exec /bin/sh: operation not permitted
+--- FAIL: TestLiveLANNetworksOnVLANs (106.80s)
+    --- FAIL: TestLiveLANNetworksOnVLANs/ipvlan (53.37s)
+    --- FAIL: TestLiveLANNetworksOnVLANs/macvlan (53.29s)
+=== RUN   TestLiveLANNetworksIsolated
+    networks_live_test.go:269: connected to containerd v2.1.0
+    networks_live_test.go:286: created test container veloos-office-ewzwzrpgzofhzvmmmlerg6bn3c
+    networks_live_test.go:306: created test container veloos-labwatch-5toyejrddwaxvdfxbshe64siv7
+    networks_live_test.go:307: timed out waiting for lab container to be blocked from the office network; last state: only 0 new attempts
+--- FAIL: TestLiveLANNetworksIsolated (33.96s)
+=== RUN   TestLiveContainerdLifecycle
+    server_live_test.go:266: connected to containerd v2.1.0
+    server_live_test.go:269: created test container veloos-live-34hltnm2b22z7nxutigm42zjw4
+    server_live_test.go:286: running container: found=true item={ID:veloos-live-34hltnm2b22z7nxutigm42zjw4 Image:docker.io/library/busybox:1.37 ImageReference:docker.io/library/busybox:1.37 App: Status:stopped PID:7023 ExitCode:0xc000b41d58 IP: Restarts:0 Desired:running Operation: Settings:{Restart:no Network:default StaticIP: Ports:[] Mounts:[] MemoryMiB:128 CPUs:0 PidsLimit:128}}
+--- FAIL: TestLiveContainerdLifecycle (1.75s)
+=== RUN   TestLiveNetworkingAndRestart
+    server_live_test.go:311: connected to containerd v2.1.0
+    server_live_test.go:328: created test container veloos-web-u4jnwvdedb7lb2x6zqb5qthzml
+    server_live_test.go:348: unexpected container IP: {ID:veloos-web-u4jnwvdedb7lb2x6zqb5qthzml Image:docker.io/library/busybox:1.37 ImageReference:docker.io/library/busybox:1.37 App: Status:stopped PID:7101 ExitCode:0xc000b41618 IP: Restarts:0 Desired:running Operation: Settings:{Restart:no Network:default StaticIP: Ports:[{HostPort:45893 ContainerPort:80 Protocol:tcp HostIP:127.0.0.1} {HostPort:46397 ContainerPort:80 Protocol:tcp HostIP:}] Mounts:[] MemoryMiB:128 CPUs:0 PidsLimit:128}}
+--- FAIL: TestLiveNetworkingAndRestart (1.83s)
+=== RUN   TestLiveRestartPoliciesAfterVelodRestart
+    server_live_test.go:475: connected to containerd v2.1.0
+    server_live_test.go:481: created test container veloos-always-c7ifu6irq6nymnhi2e2ndilwgp
+    server_live_test.go:481: created test container veloos-unless-f7kcdch5qnwk5sj2ilr36qfw2b
+    server_live_test.go:481: created test container veloos-never-2ruq5dqgbyvgr2mm4bz45a5wj7
+    server_live_test.go:499: always: the manually stopped container started again
+    server_live_test.go:508: unless-stopped and never-started containers stayed stopped
+--- PASS: TestLiveRestartPoliciesAfterVelodRestart (18.12s)
+=== RUN   TestLiveEditAndPowerOperations
+    server_live_test.go:580: connected to containerd v2.1.0
+    server_live_test.go:586: created test container veloos-edit-frbtjobu7y7my4atkcloa4kg7i
+    server_live_test.go:634: live update result={Changed:[restart policy memory limit CPU limit] AppliedLive:false Restarted:false}
+--- FAIL: TestLiveEditAndPowerOperations (1.76s)
+=== RUN   TestLiveStorageMappings
+    server_live_test.go:737: created test container storage-writer-xgas53wes2pqzvkgcsemcbh36c
+    server_live_test.go:761: timed out waiting for container to validate its storage mappings; last state: exec /bin/sh: operation not permitted
+--- FAIL: TestLiveStorageMappings (31.97s)
+=== RUN   TestLiveSELinuxLabelsAndMountModes
+    server_live_test.go:838: created test container selinux-legacy-yvjyu3aqbfmllg7gflpamxilef
+    server_live_test.go:854: created test container selinux-private-hajnz7totva5eugty3swtafbzx
+    server_live_test.go:866: timed out waiting for private SELinux container write; last state: exec /bin/sh: operation not permitted
+--- FAIL: TestLiveSELinuxLabelsAndMountModes (33.40s)
+FAIL

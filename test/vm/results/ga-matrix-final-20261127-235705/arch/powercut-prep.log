@@ -1,0 +1,11 @@
+guest[powercut-prep]: preparing the power-cut workload
+volume create: matrix-power
+container run: matrix-power-writer
+NAME                  STATE    IP          NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+matrix-keepalive      running  10.42.0.9   default  docker.io/library/busybox:1.37  128          0     always
+matrix-power-writer   running  10.42.0.35  default  docker.io/library/busybox:1.37  128          0     always
+matrix-volume-reader  stopped  -           none     docker.io/library/busybox:1.37  128          0     no
+NAME           STATUS  SIZE(MiB)  USED(B)  AVAILABLE(B)  ATTACHED
+matrix-backup  ready   32         48128    25745408      matrix-volume-reader
+matrix-power   ready   64         1097728  54942720      matrix-power-writer
+guest[powercut-prep]: ok

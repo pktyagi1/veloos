@@ -1,0 +1,15 @@
+#!/sbin/openrc-run
+
+description="VeloOS single-host container service"
+supervisor=supervise-daemon
+command="/usr/bin/velod"
+command_args="--data-dir=/var/lib/veloos"
+pidfile="/run/${RC_SVCNAME}.pid"
+respawn_delay=5
+respawn_max=5
+respawn_period=60
+umask 0077
+
+depend() {
+	need containerd
+}

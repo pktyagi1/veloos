@@ -1,0 +1,25 @@
+# VeloOS footprint report
+
+- Host: Ubuntu 24.04.5 LTS, kernel 6.8.0-147-generic, x86_64, 2 CPUs, 1967.6 MiB RAM
+- containerd v2.2.1; image `docker.io/library/busybox:1.37`; network `none`
+- Each row: settle 10s, then velod CPU averaged over 20s; memory in MiB
+- Test counts are additional to existing workloads; daemon and shim memory includes those workloads
+- velod RSS/PSS before this script's login: 18.4 / 18.4 MiB
+- velod RSS/PSS immediately after login: 19.2 / 19.2 MiB
+- velod peak RSS before/after image pull: 83.6 / 83.6 MiB
+- Peak RSS is the lifetime high-water mark, including password hashing, not current idle memory
+
+| Test containers added | velod RSS | velod PSS | velod peak RSS | velod CPU % | containerd PSS | VeloOS shims | Shims PSS total | PSS per shim |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 24.6 | 24.6 | 83.6 | 0.15 | 50.3 | 0 | 0.0 | 0.0 |
+| 10 | 27.4 | 27.4 | 83.6 | 1.05 | 52.5 | 10 | 40.2 | 4.0 |
+
+| Disk | MiB |
+|---|---:|
+| velod binary | 18.3 |
+| veloctl binary | 14.5 |
+| Data directory (/var/lib/veloos) | 0.2 |
+
+PSS divides shared pages between processes, so it is the fair per-process
+number. containerd starts one shim per running container; shims are
+reported separately from velod.

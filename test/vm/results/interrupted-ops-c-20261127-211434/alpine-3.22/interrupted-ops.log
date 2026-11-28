@@ -1,0 +1,21 @@
+guest[interrupted-ops]: testing SIGKILL of velod during mutations
+guest[interrupted-ops]: SIGKILL velod 0.05s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.15s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.3s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.6s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 1.2s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+OpenRC did not restart velod after SIGKILL

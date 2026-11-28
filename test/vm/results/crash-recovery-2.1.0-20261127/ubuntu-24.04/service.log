@@ -1,0 +1,50 @@
+Administrator initialized in /var/lib/veloos. Start velod with the same -data-dir.
+Created symlink /etc/systemd/system/multi-user.target.wants/velod.service → /usr/lib/systemd/system/velod.service.
+{
+  "hostname": "veloos-ubuntu-24",
+  "timestamp": "2026-11-27T09:52:32.983240133Z",
+  "memory_total_bytes": 2063196160,
+  "memory_available_bytes": 1647939584,
+  "uptime_seconds": 21.32,
+  "load_average": [
+    1.18,
+    0.29,
+    0.1
+  ]
+}
+image pull: docker.io/library/busybox:1.37 (2222118 bytes, sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec)
+container run: matrix-keepalive
+NAME              STATE    IP         NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+matrix-keepalive  running  10.42.0.2  default  docker.io/library/busybox:1.37  128          0     always
+footprint: 0 containers: velod PSS 26.3 MiB, CPU 0.20%
+footprint: 10 containers: velod PSS 28.6 MiB, CPU 0.55%
+footprint: report written to /root/veloos-results/footprint.md
+# VeloOS footprint report
+
+- Host: Ubuntu 24.04.5 LTS, kernel 6.8.0-147-generic, x86_64, 2 CPUs, 1967.6 MiB RAM
+- containerd v2.1.0; image `docker.io/library/busybox:1.37`; network `none`
+- Each row: settle 10s, then velod CPU averaged over 20s; memory in MiB
+- Test counts are additional to existing workloads; daemon and shim memory includes those workloads
+- velod RSS/PSS before this script's login: 31.9 / 31.9 MiB
+- velod RSS/PSS immediately after login: 24.9 / 24.9 MiB
+- velod peak RSS before/after image pull: 95.8 / 95.8 MiB
+- Peak RSS is the lifetime high-water mark, including password hashing, not current idle memory
+
+| Test containers added | velod RSS | velod PSS | velod peak RSS | velod CPU % | containerd PSS | VeloOS shims | Shims PSS total | PSS per shim |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 26.3 | 26.3 | 95.8 | 0.20 | 48.4 | 1 | 10.2 | 10.2 |
+| 10 | 28.6 | 28.6 | 95.8 | 0.55 | 49.5 | 11 | 43.0 | 3.9 |
+
+| Disk | MiB |
+|---|---:|
+| velod binary | 18.4 |
+| veloctl binary | 14.5 |
+| Data directory (/var/lib/veloos) | 0.2 |
+
+PSS divides shared pages between processes, so it is the fair per-process
+number. containerd starts one shim per running container; shims are
+reported separately from velod.
+guest[service]: testing daemon crash recovery
+NAME              STATE    IP         NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+matrix-keepalive  running  10.42.0.2  default  docker.io/library/busybox:1.37  128          0     always
+guest[service]: ok

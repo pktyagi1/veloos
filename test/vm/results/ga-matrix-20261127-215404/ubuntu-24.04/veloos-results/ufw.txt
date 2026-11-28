@@ -1,0 +1,19 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+-P FORWARD DROP
+-A FORWARD -i velo+ -m comment --comment "VeloOS: allow container networks" -j ACCEPT
+-A FORWARD -o velo+ -m conntrack --ctstate RELATED,ESTABLISHED,DNAT -m comment --comment "VeloOS: allow container networks" -j ACCEPT
+-A FORWARD -j ufw-before-logging-forward
+-A FORWARD -j ufw-before-forward
+-A FORWARD -j ufw-after-forward
+-A FORWARD -j ufw-after-logging-forward
+-A FORWARD -j ufw-reject-forward
+-A FORWARD -j ufw-track-forward

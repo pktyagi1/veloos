@@ -1,0 +1,1731 @@
+[    0.000000] Linux version 5.15.0-203-generic (buildd@lcy02-amd64-100) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #213-Ubuntu SMP Fri Oct 23 13:21:06 UTC 2026 (Ubuntu 5.15.0-203.213-generic 5.15.223)
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-5.15.0-203-generic root=LABEL=cloudimg-rootfs ro console=tty1 console=ttyS0
+[    0.000000] KERNEL supported cpus:
+[    0.000000]   Intel GenuineIntel
+[    0.000000]   AMD AuthenticAMD
+[    0.000000]   Hygon HygonGenuine
+[    0.000000]   Centaur CentaurHauls
+[    0.000000]   zhaoxin   Shanghai  
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffd8fff] usable
+[    0.000000] BIOS-e820: [mem 0x000000007ffd9000-0x000000007fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000b0000000-0x00000000bfffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fed1c000-0x00000000fed1ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 3.0.0 present.
+[    0.000000] DMI: QEMU Standard PC (Q35 + ICH9, 2009), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+[    0.000000] Hypervisor detected: KVM
+[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[    0.000000] kvm-clock: cpu 0, msr 7e601001, primary cpu clock
+[    0.000001] kvm-clock: using sched offset of 2289717969 cycles
+[    0.000003] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000006] tsc: Detected 3193.998 MHz processor
+[    0.000759] last_pfn = 0x7ffd9 max_arch_pfn = 0x400000000
+[    0.000815] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.002544] found SMP MP-table at [mem 0x000f5460-0x000f546f]
+[    0.002561] Using GB pages for direct mapping
+[    0.002694] RAMDISK: [mem 0x33f73000-0x35fb0fff]
+[    0.002698] ACPI: Early table checksum verification disabled
+[    0.002702] ACPI: RSDP 0x00000000000F52A0 000014 (v00 BOCHS )
+[    0.002706] ACPI: RSDT 0x000000007FFE239C 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002711] ACPI: FACP 0x000000007FFE218C 0000F4 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002716] ACPI: DSDT 0x000000007FFE0040 00214C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002718] ACPI: FACS 0x000000007FFE0000 000040
+[    0.002720] ACPI: APIC 0x000000007FFE2280 000080 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002722] ACPI: HPET 0x000000007FFE2300 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002725] ACPI: MCFG 0x000000007FFE2338 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002727] ACPI: WAET 0x000000007FFE2374 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.002728] ACPI: Reserving FACP table memory at [mem 0x7ffe218c-0x7ffe227f]
+[    0.002730] ACPI: Reserving DSDT table memory at [mem 0x7ffe0040-0x7ffe218b]
+[    0.002731] ACPI: Reserving FACS table memory at [mem 0x7ffe0000-0x7ffe003f]
+[    0.002731] ACPI: Reserving APIC table memory at [mem 0x7ffe2280-0x7ffe22ff]
+[    0.002732] ACPI: Reserving HPET table memory at [mem 0x7ffe2300-0x7ffe2337]
+[    0.002733] ACPI: Reserving MCFG table memory at [mem 0x7ffe2338-0x7ffe2373]
+[    0.002734] ACPI: Reserving WAET table memory at [mem 0x7ffe2374-0x7ffe239b]
+[    0.003310] No NUMA configuration found
+[    0.003313] Faking a node at [mem 0x0000000000000000-0x000000007ffd8fff]
+[    0.003321] NODE_DATA(0) allocated [mem 0x7ffaf000-0x7ffd8fff]
+[    0.003631] Zone ranges:
+[    0.003632]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.003635]   DMA32    [mem 0x0000000001000000-0x000000007ffd8fff]
+[    0.003636]   Normal   empty
+[    0.003637]   Device   empty
+[    0.003638] Movable zone start for each node
+[    0.003640] Early memory node ranges
+[    0.003641]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.003642]   node   0: [mem 0x0000000000100000-0x000000007ffd8fff]
+[    0.003644] Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffd8fff]
+[    0.003969] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.003994] On node 0, zone DMA: 97 pages in unavailable ranges
+[    0.011163] On node 0, zone DMA32: 39 pages in unavailable ranges
+[    0.011880] ACPI: PM-Timer IO Port: 0x608
+[    0.011897] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.011933] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[    0.011935] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.011938] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.011939] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.011940] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.011941] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.011943] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.011944] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.011949] TSC deadline timer available
+[    0.011954] smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+[    0.011979] kvm-guest: KVM setup pv remote TLB flush
+[    0.011983] kvm-guest: setup PV sched yield
+[    0.011993] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.011995] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+[    0.011997] [mem 0xc0000000-0xfed1bfff] available for PCI devices
+[    0.011998] Booting paravirtualized kernel on KVM
+[    0.012000] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.012008] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:2 nr_cpu_ids:2 nr_node_ids:1
+[    0.012389] percpu: Embedded 62 pages/cpu s217088 r8192 d28672 u1048576
+[    0.012452] kvm-guest: setup async PF for cpu 0
+[    0.012458] kvm-guest: stealtime: cpu 0, msr 7fc34080
+[    0.012463] kvm-guest: PV spinlocks enabled
+[    0.012466] PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.012478] Built 1 zonelists, mobility grouping on.  Total pages: 515801
+[    0.012479] Policy zone: DMA32
+[    0.012481] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.15.0-203-generic root=LABEL=cloudimg-rootfs ro console=tty1 console=ttyS0
+[    0.012840] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.013057] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.013087] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.017587] Memory: 1968716K/2096604K available (16393K kernel code, 4403K rwdata, 11012K rodata, 3296K init, 18764K bss, 127628K reserved, 0K cma-reserved)
+[    0.018210] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.018264] ftrace: allocating 50958 entries in 200 pages
+[    0.042321] ftrace: allocated 200 pages with 3 groups
+[    0.042655] rcu: Hierarchical RCU implementation.
+[    0.042657] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=2.
+[    0.042660] 	Rude variant of Tasks RCU enabled.
+[    0.042661] 	Tracing variant of Tasks RCU enabled.
+[    0.042663] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.042665] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.047583] NR_IRQS: 524544, nr_irqs: 440, preallocated irqs: 16
+[    0.047893] random: crng init done
+[    0.067186] Console: colour VGA+ 80x25
+[    0.108072] printk: console [tty1] enabled
+[    0.329856] printk: console [ttyS0] enabled
+[    0.331607] ACPI: Core revision 20210730
+[    0.333498] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.337157] APIC: Switch to symmetric I/O mode setup
+[    0.339529] x2apic enabled
+[    0.341053] Switched APIC routing to physical x2apic.
+[    0.343053] kvm-guest: setup PV IPIs
+[    0.345917] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.348273] tsc: Marking TSC unstable due to TSCs unsynchronized
+[    0.350618] Calibrating delay loop (skipped) preset value.. 6387.99 BogoMIPS (lpj=12775992)
+[    0.354724] AMD Zen1 FPDSS bug detected, enabling mitigation.
+[    0.356978] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[    0.358722] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+[    0.360930] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+[    0.362628] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.366620] Spectre V2 : Mitigation: Retpolines
+[    0.370617] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+[    0.373952] Spectre V2 : Enabling Restricted Speculation for firmware calls
+[    0.374626] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[    0.378619] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl and seccomp
+[    0.382621] active return thunk: srso_alias_return_thunk
+[    0.384658] Speculative Return Stack Overflow: Mitigation: safe RET
+[    0.386618] Transient Scheduler Attacks: Forcing mitigation on in a VM
+[    0.390619] Transient Scheduler Attacks: Vulnerable: Clear CPU buffers attempted, no microcode
+[    0.394670] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.397746] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.398620] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.402616] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+[    0.405618] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.406618] x86/fpu: xstate_offset[9]:  832, xstate_sizes[9]:    8
+[    0.410616] x86/fpu: Enabled xstate features 0x207, context size is 840 bytes, using 'compacted' format.
+[    0.447433] Freeing SMP alternatives memory: 44K
+[    0.449350] pid_max: default: 32768 minimum: 301
+[    0.450659] LSM: Security Framework initializing
+[    0.452614] landlock: Up and running.
+[    0.454619] Yama: becoming mindful.
+[    0.456382] AppArmor: AppArmor initialized
+[    0.458194] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.458624] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.463304] smpboot: CPU0: AMD Ryzen 7 5800HS with Radeon Graphics (family: 0x19, model: 0x50, stepping: 0x0)
+[    0.466661] Performance Events: Fam17h+ core perfctr, AMD PMU driver.
+[    0.469246] ... version:                0
+[    0.470626] ... bit width:              48
+[    0.472284] ... generic registers:      6
+[    0.473906] ... value mask:             0000ffffffffffff
+[    0.474625] ... max period:             00007fffffffffff
+[    0.476778] ... fixed-purpose events:   0
+[    0.478582] ... event mask:             000000000000003f
+[    0.478762] signal: max sigframe size: 3376
+[    0.482721] rcu: Hierarchical SRCU implementation.
+[    0.485454] smp: Bringing up secondary CPUs ...
+[    0.487008] x86: Booting SMP configuration:
+[    0.488989] .... node  #0, CPUs:      #1
+[    0.294739] kvm-clock: cpu 1, msr 7e601041, secondary cpu clock
+[    0.490903] kvm-guest: setup async PF for cpu 1
+[    0.494613] kvm-guest: stealtime: cpu 1, msr 7fd34080
+[    0.494670] smp: Brought up 1 node, 2 CPUs
+[    0.498629] smpboot: Max logical packages: 1
+[    0.500579] smpboot: Total of 2 processors activated (12775.99 BogoMIPS)
+[    0.503118] devtmpfs: initialized
+[    0.504249] x86/mm: Memory block size: 128MB
+[    0.507123] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.510674] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.513671] pinctrl core: initialized pinctrl subsystem
+[    0.515057] PM: RTC time: 16:37:46, date: 2026-11-27
+[    0.517417] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.518850] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.521748] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.522738] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.526233] audit: initializing netlink subsys (disabled)
+[    0.526711] audit: type=2000 audit(1795797467.407:1): state=initialized audit_enabled=0 res=1
+[    0.526893] thermal_sys: Registered thermal governor 'fair_share'
+[    0.530052] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.530630] thermal_sys: Registered thermal governor 'step_wise'
+[    0.533285] thermal_sys: Registered thermal governor 'user_space'
+[    0.534625] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.537342] cpuidle: using governor ladder
+[    0.540567] cpuidle: using governor menu
+[    0.543683] ACPI: bus type PCI registered
+[    0.544669] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.546933] PCI: MMCONFIG for domain 0000 [bus 00-ff] at [mem 0xb0000000-0xbfffffff] (base 0xb0000000)
+[    0.550634] PCI: MMCONFIG at [mem 0xb0000000-0xbfffffff] reserved in E820
+[    0.553633] PCI: Using configuration type 1 for base access
+[    0.557428] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[    0.558735] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.561330] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.562826] ACPI: Added _OSI(Module Device)
+[    0.566632] ACPI: Added _OSI(Processor Device)
+[    0.568827] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.570696] ACPI: Added _OSI(Linux-Dell-Video)
+[    0.572825] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+[    0.574640] ACPI: Added _OSI(Linux-HPI-Hybrid-Graphics)
+[    0.580943] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.585168] ACPI: Interpreter enabled
+[    0.586666] ACPI: PM: (supports S0 S3 S4 S5)
+[    0.588712] ACPI: Using IOAPIC for interrupt routing
+[    0.590755] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.594625] PCI: Using E820 reservations for host bridge windows
+[    0.597312] ACPI: Enabled 2 GPEs in block 00 to 3F
+[    0.603374] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    0.605918] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[    0.606901] acpi PNP0A08:00: _OSC: platform does not support [PCIeHotplug LTR DPC]
+[    0.610232] acpi PNP0A08:00: _OSC: OS now controls [SHPCHotplug PME AER PCIeCapability]
+[    0.611138] PCI host bridge to bus 0000:00
+[    0.612915] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    0.614628] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    0.617384] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    0.618632] pci_bus 0000:00: root bus resource [mem 0x80000000-0xafffffff window]
+[    0.621813] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]
+[    0.622632] pci_bus 0000:00: root bus resource [mem 0x100000000-0x8ffffffff window]
+[    0.625978] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.626858] pci 0000:00:00.0: [8086:29c0] type 00 class 0x060000
+[    0.631395] pci 0000:00:01.0: [1234:1111] type 00 class 0x030000
+[    0.635734] pci 0000:00:01.0: reg 0x10: [mem 0xfd000000-0xfdffffff pref]
+[    0.638460] pci 0000:00:01.0: reg 0x18: [mem 0xfeb90000-0xfeb90fff]
+[    0.638725] pci 0000:00:01.0: reg 0x30: [mem 0xfeb80000-0xfeb8ffff pref]
+[    0.641913] pci 0000:00:01.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[    0.644052] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000
+[    0.648909] pci 0000:00:02.0: reg 0x10: [io  0xc140-0xc15f]
+[    0.650675] pci 0000:00:02.0: reg 0x14: [mem 0xfeb91000-0xfeb91fff]
+[    0.653778] pci 0000:00:02.0: reg 0x20: [mem 0xfe000000-0xfe003fff 64bit pref]
+[    0.654647] pci 0000:00:02.0: reg 0x30: [mem 0xfeb00000-0xfeb7ffff pref]
+[    0.659526] pci 0000:00:03.0: [1af4:1005] type 00 class 0x00ff00
+[    0.663571] pci 0000:00:03.0: reg 0x10: [io  0xc160-0xc17f]
+[    0.665976] pci 0000:00:03.0: reg 0x14: [mem 0xfeb92000-0xfeb92fff]
+[    0.666699] pci 0000:00:03.0: reg 0x20: [mem 0xfe004000-0xfe007fff 64bit pref]
+[    0.672161] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    0.677761] pci 0000:00:04.0: reg 0x10: [io  0xc000-0xc07f]
+[    0.678660] pci 0000:00:04.0: reg 0x14: [mem 0xfeb93000-0xfeb93fff]
+[    0.681649] pci 0000:00:04.0: reg 0x20: [mem 0xfe008000-0xfe00bfff 64bit pref]
+[    0.685343] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+[    0.689820] pci 0000:00:05.0: reg 0x10: [io  0xc080-0xc0ff]
+[    0.690651] pci 0000:00:05.0: reg 0x14: [mem 0xfeb94000-0xfeb94fff]
+[    0.693716] pci 0000:00:05.0: reg 0x20: [mem 0xfe00c000-0xfe00ffff 64bit pref]
+[    0.708955] pci 0000:00:1f.0: [8086:2918] type 00 class 0x060100
+[    0.711531] pci 0000:00:1f.0: quirk: [io  0x0600-0x067f] claimed by ICH6 ACPI/GPIO/TCO
+[    0.715292] pci 0000:00:1f.2: [8086:2922] type 00 class 0x010601
+[    0.719008] pci 0000:00:1f.2: reg 0x20: [io  0xc180-0xc19f]
+[    0.721338] pci 0000:00:1f.2: reg 0x24: [mem 0xfeb95000-0xfeb95fff]
+[    0.723616] pci 0000:00:1f.3: [8086:2930] type 00 class 0x0c0500
+[    0.727359] pci 0000:00:1f.3: reg 0x20: [io  0x0700-0x073f]
+[    0.731237] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+[    0.734141] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[    0.734900] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[    0.738045] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[    0.738923] ACPI: PCI: Interrupt link LNKE configured for IRQ 10
+[    0.742014] ACPI: PCI: Interrupt link LNKF configured for IRQ 10
+[    0.742916] ACPI: PCI: Interrupt link LNKG configured for IRQ 11
+[    0.746029] ACPI: PCI: Interrupt link LNKH configured for IRQ 11
+[    0.746816] ACPI: PCI: Interrupt link GSIA configured for IRQ 16
+[    0.749494] ACPI: PCI: Interrupt link GSIB configured for IRQ 17
+[    0.750678] ACPI: PCI: Interrupt link GSIC configured for IRQ 18
+[    0.753250] ACPI: PCI: Interrupt link GSID configured for IRQ 19
+[    0.754692] ACPI: PCI: Interrupt link GSIE configured for IRQ 20
+[    0.757409] ACPI: PCI: Interrupt link GSIF configured for IRQ 21
+[    0.758670] ACPI: PCI: Interrupt link GSIG configured for IRQ 22
+[    0.761175] ACPI: PCI: Interrupt link GSIH configured for IRQ 23
+[    0.763643] iommu: Default domain type: Translated 
+[    0.764798] iommu: DMA domain TLB invalidation policy: lazy mode 
+[    0.767189] SCSI subsystem initialized
+[    0.770740] pci 0000:00:01.0: vgaarb: setting as boot VGA device
+[    0.773546] pci 0000:00:01.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[    0.774636] pci 0000:00:01.0: vgaarb: bridge control possible
+[    0.777360] vgaarb: loaded
+[    0.778695] ACPI: bus type USB registered
+[    0.780588] usbcore: registered new interface driver usbfs
+[    0.782662] usbcore: registered new interface driver hub
+[    0.784865] usbcore: registered new device driver usb
+[    0.786685] pps_core: LinuxPPS API ver. 1 registered
+[    0.788734] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.790664] PTP clock support registered
+[    0.792425] EDAC MC: Ver: 3.0.0
+[    0.794946] NetLabel: Initializing
+[    0.796555] NetLabel:  domain hash size = 128
+[    0.798626] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.800959] NetLabel:  unlabeled traffic allowed by default
+[    0.802759] PCI: Using ACPI for IRQ routing
+[    1.034777] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+[    1.036955] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+[    1.042068] clocksource: Switched to clocksource kvm-clock
+[    1.077823] VFS: Disk quotas dquot_6.6.0
+[    1.079919] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.083617] AppArmor: AppArmor Filesystem Enabled
+[    1.085952] pnp: PnP ACPI init
+[    1.088082] system 00:05: [mem 0xb0000000-0xbfffffff window] has been reserved
+[    1.092341] pnp: PnP ACPI: found 6 devices
+[    1.102065] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    1.106557] NET: Registered PF_INET protocol family
+[    1.109390] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.116689] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.121210] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.125339] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.129722] TCP bind hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[    1.133521] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.137047] MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+[    1.140810] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.144019] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.147477] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.150254] NET: Registered PF_XDP protocol family
+[    1.152646] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[    1.171674] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[    1.174459] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[    1.177264] pci_bus 0000:00: resource 7 [mem 0x80000000-0xafffffff window]
+[    1.180112] pci_bus 0000:00: resource 8 [mem 0xc0000000-0xfebfffff window]
+[    1.182924] pci_bus 0000:00: resource 9 [mem 0x100000000-0x8ffffffff window]
+[    1.185999] PCI: CLS 0 bytes, default 64
+[    1.187952] Trying to unpack rootfs image as initramfs...
+[    1.191414] Initialise system trusted keyrings
+[    1.193435] Key type blacklist registered
+[    1.195458] workingset: timestamp_bits=36 max_order=19 bucket_order=0
+[    1.201436] zbud: loaded
+[    1.203436] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.206354] fuse: init (API version 7.34)
+[    1.208829] integrity: Platform Keyring initialized
+[    1.216876] Key type asymmetric registered
+[    1.218988] Asymmetric key parser 'x509' registered
+[    1.221337] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[    1.224866] io scheduler mq-deadline registered
+[    1.231207] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    1.234985] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    1.238577] ACPI: button: Power Button [PWRF]
+[    1.242903] ACPI: \_SB_.GSIG: Enabled at IRQ 22
+[    1.248412] ACPI: \_SB_.GSIH: Enabled at IRQ 23
+[    1.253266] ACPI: \_SB_.GSIE: Enabled at IRQ 20
+[    1.259013] ACPI: \_SB_.GSIF: Enabled at IRQ 21
+[    1.264261] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[    1.294478] 00:03: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    1.301350] Linux agpgart interface v0.103
+[    1.307763] loop: module loaded
+[    1.310158] tun: Universal TUN/TAP device driver, 1.6
+[    1.312668] PPP generic driver version 2.4.2
+[    1.314677] VFIO - User Level meta-driver version: 0.3
+[    1.317135] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    1.319952] ehci-pci: EHCI PCI platform driver
+[    1.322118] ehci-platform: EHCI generic platform driver
+[    1.324710] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    1.327604] ohci-pci: OHCI PCI platform driver
+[    1.329858] ohci-platform: OHCI generic platform driver
+[    1.332178] uhci_hcd: USB Universal Host Controller Interface driver
+[    1.335004] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    1.340005] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    1.342217] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    1.344694] mousedev: PS/2 mouse device common for all mice
+[    1.347815] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+[    1.351955] rtc_cmos 00:04: RTC can wake from S4
+[    1.355581] rtc_cmos 00:04: registered as rtc0
+[    1.358019] rtc_cmos 00:04: setting system clock to 2026-11-27T16:37:47 UTC (1795797467)
+[    1.361900] rtc_cmos 00:04: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+[    1.365258] i2c_dev: i2c /dev entries driver
+[    1.367357] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    1.372708] device-mapper: uevent: version 1.0.3
+[    1.375209] device-mapper: ioctl: 4.45.0-ioctl (2021-03-22) initialised: dm-devel@redhat.com
+[    1.379360] ledtrig-cpu: registered to indicate activity on CPUs
+[    1.382540] drop_monitor: Initializing network drop monitor service
+[    1.385829] NET: Registered PF_INET6 protocol family
+[    1.464497] Freeing initrd memory: 33016K
+[    1.475804] Segment Routing with IPv6
+[    1.477467] In-situ OAM (IOAM) with IPv6
+[    1.479171] NET: Registered PF_PACKET protocol family
+[    1.481525] Key type dns_resolver registered
+[    1.484128] IPI shorthand broadcast: enabled
+[    1.486186] sched_clock: Marking stable (1193256093, 290739165)->(1599933134, -115937876)
+[    1.489966] registered taskstats version 1
+[    1.491984] Loading compiled-in X.509 certificates
+[    1.494529] Loaded X.509 cert 'Build time autogenerated kernel key: 40ce02a1debd55469d42c0aa40c6f0052f9ba757'
+[    1.498834] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+[    1.503335] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[    1.507604] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+[    1.512146] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[    1.516248] blacklist: Loading compiled-in revocation X.509 certificates
+[    1.518949] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[    1.522872] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[    1.526923] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[    1.531098] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[    1.535128] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[    1.539391] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[    1.543646] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[    1.547951] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[    1.552774] zswap: loaded using pool lzo/zbud
+[    1.555051] Key type .fscrypt registered
+[    1.556761] Key type fscrypt-provisioning registered
+[    1.563189] Key type encrypted registered
+[    1.565271] AppArmor: AppArmor sha1 policy hashing enabled
+[    1.567553] ima: No TPM chip found, activating TPM-bypass!
+[    1.569690] Loading compiled-in module X.509 certificates
+[    1.572274] Loaded X.509 cert 'Build time autogenerated kernel key: 40ce02a1debd55469d42c0aa40c6f0052f9ba757'
+[    1.576193] ima: Allocated hash algorithm: sha1
+[    1.578128] ima: No architecture policies found
+[    1.580074] evm: Initialising EVM extended attributes:
+[    1.582277] evm: security.selinux
+[    1.583791] evm: security.SMACK64
+[    1.585321] evm: security.SMACK64EXEC
+[    1.586892] evm: security.SMACK64TRANSMUTE
+[    1.588581] evm: security.SMACK64MMAP
+[    1.590129] evm: security.apparmor
+[    1.591639] evm: security.ima
+[    1.592969] evm: security.capability
+[    1.594483] evm: HMAC attrs: 0x1
+[    1.596374] PM:   Magic number: 2:340:642
+[    1.598555] RAS: Correctable Errors collector initialized.
+[    1.600942] clk: Disabling unused clocks
+[    1.605050] Freeing unused decrypted memory: 2036K
+[    1.608065] Freeing unused kernel image (initmem) memory: 3296K
+[    1.610473] Write protecting the kernel read-only data: 30720k
+[    1.613602] Freeing unused kernel image (text/rodata gap) memory: 2036K
+[    1.616702] Freeing unused kernel image (rodata/data gap) memory: 1276K
+[    1.677330] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[    1.679928] Run /init as init process
+Loading, please wait...
+Starting version 249.11-0ubuntu3.23
+[    1.820154] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input4
+[    1.825332] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input3
+[    1.829828] virtio_blk virtio2: [vda] 25165824 512-byte logical blocks (12.9 GB/12.0 GiB)
+[    1.838555] ACPI: \_SB_.GSIA: Enabled at IRQ 16
+[    1.842869] ahci 0000:00:1f.2: AHCI 0001.0000 32 slots 6 ports 1.5 Gbps 0x3f impl SATA mode
+[    1.846779] ahci 0000:00:1f.2: flags: 64bit ncq only 
+[    1.848298]  vda: vda1 vda14 vda15
+[    1.855376] cryptd: max_cpu_qlen set to 1000
+[    1.861896] virtio_blk virtio3: [vdb] 732 512-byte logical blocks (375 kB/366 KiB)
+[    1.862015] AVX2 version of gcm_enc/dec engaged.
+[    1.873441] scsi host0: ahci
+[    1.875204] AES CTR mode by8 optimization enabled
+[    1.894771] scsi host1: ahci
+[    1.907990] scsi host2: ahci
+[    1.914222] scsi host3: ahci
+[    1.916325] scsi host4: ahci
+[    1.918215] scsi host5: ahci
+[    1.919678] ata1: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95100 irq 32
+[    1.923337] ata2: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95180 irq 32
+[    1.924757] virtio_net virtio0 enp0s2: renamed from eth0
+[    1.927170] ata3: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95200 irq 32
+[    1.933810] ata4: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95280 irq 32
+[    1.938185] ata5: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95300 irq 32
+[    1.942197] ata6: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95380 irq 32
+[    2.262135] ata2: SATA link down (SStatus 0 SControl 300)
+[    2.265048] ata1: SATA link down (SStatus 0 SControl 300)
+[    2.267846] ata3: SATA link up 1.5 Gbps (SStatus 113 SControl 300)
+[    2.270788] ata5: SATA link down (SStatus 0 SControl 300)
+[    2.273293] ata4: SATA link down (SStatus 0 SControl 300)
+[    2.275887] ata3.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+[    2.278205] ata3.00: applying bridge limits
+[    2.280368] ata6: SATA link down (SStatus 0 SControl 300)
+[    2.282877] ata3.00: configured for UDMA/100
+[    2.285399] scsi 2:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+[    2.319272] sr 2:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+[    2.375066] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    2.420304] sr 2:0:0:0: Attached scsi generic sg0 type 5
+Begin: Loading essential drivers ... [    3.822748] raid6: avx2x4   gen() 31737 MB/s
+[    3.890754] raid6: avx2x4   xor()  3704 MB/s
+[    3.958753] raid6: avx2x2   gen() 30374 MB/s
+[    4.026755] raid6: avx2x2   xor() 31704 MB/s
+[    4.094746] raid6: avx2x1   gen() 24151 MB/s
+[    4.162755] raid6: avx2x1   xor() 24380 MB/s
+[    4.230756] raid6: sse2x4   gen() 19426 MB/s
+[    4.298757] raid6: sse2x4   xor()  1893 MB/s
+[    4.366747] raid6: sse2x2   gen() 16944 MB/s
+[    4.434746] raid6: sse2x2   xor() 15971 MB/s
+[    4.502752] raid6: sse2x1   gen()  1069 MB/s
+[    4.570747] raid6: sse2x1   xor() 14055 MB/s
+[    4.572648] raid6: using algorithm avx2x4 gen() 31737 MB/s
+[    4.574887] raid6: .... xor() 3704 MB/s, rmw enabled
+[    4.576860] raid6: using avx2x2 recovery algorithm
+[    4.579600] xor: automatically using best checksumming function   avx       
+[    4.582985] async_tx: api initialized (async)
+done.
+Begin: Running /scripts/init-premount ... done.
+Begin: Mounting root file system ... Begin: Running /scripts/local-top ... done.
+Begin: Running /scripts/local-premount ... [    4.645115] Btrfs loaded, crc32c=crc32c-intel, zoned=yes, fsverity=yes
+Scanning for Btrfs filesystems
+done.
+Warning: fsck not present, so skipping root file system
+[    4.727296] EXT4-fs (vda1): INFO: recovery required on readonly filesystem
+[    4.729668] EXT4-fs (vda1): write access will be enabled during recovery
+[    4.751022] EXT4-fs (vda1): recovery complete
+[    4.753763] EXT4-fs (vda1): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+done.
+Begin: Running /scripts/local-bottom ... done.
+Begin: Running /scripts/init-bottom ... done.
+[    4.936856] systemd[1]: Inserted module 'autofs4'
+[    4.958067] systemd[1]: systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    4.969867] systemd[1]: Detected virtualization kvm.
+[    4.972014] systemd[1]: Detected architecture x86-64.
+
+Welcome to [1mUbuntu 22.04.5 LTS[0m!
+
+[    4.976954] systemd[1]: Hostname set to <veloos-ubuntu-22>.
+[    5.188856] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[    5.214626] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[    5.286411] systemd[1]: Queued start job for default target Graphical Interface.
+[    5.291909] systemd[1]: Created slice Slice /system/modprobe.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/modprobe[0m.
+[    5.296863] systemd[1]: Created slice Slice /system/serial-getty.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/serial-getty[0m.
+[    5.302303] systemd[1]: Created slice Slice /system/systemd-fsck.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/systemd-fsck[0m.
+[    5.307875] systemd[1]: Created slice User and Session Slice.
+[[0;32m  OK  [0m] Created slice [0;1;39mUser and Session Slice[0m.
+[    5.312114] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[[0;32m  OK  [0m] Started [0;1;39mForward Password R…uests to Wall Directory Watch[0m.
+[    5.317819] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[[0;32m  OK  [0m] Set up automount [0;1;39mArbitrary…s File System Automount Point[0m.
+[    5.323866] systemd[1]: Reached target Slice Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mSlice Units[0m.
+[    5.327441] systemd[1]: Reached target Mounting snaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounting snaps[0m.
+[    5.331424] systemd[1]: Reached target Swaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mSwaps[0m.
+[    5.334992] systemd[1]: Reached target Local Verity Protected Volumes.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Verity Protected Volumes[0m.
+[    5.339793] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[[0;32m  OK  [0m] Listening on [0;1;39mDevice-mapper event daemon FIFOs[0m.
+[    5.344727] systemd[1]: Listening on LVM2 poll daemon socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mLVM2 poll daemon socket[0m.
+[    5.349279] systemd[1]: Listening on multipathd control socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mmultipathd control socket[0m.
+[    5.353929] systemd[1]: Listening on Syslog Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mSyslog Socket[0m.
+[    5.357893] systemd[1]: Listening on fsck to fsckd communication Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mfsck to fsckd communication Socket[0m.
+[    5.363483] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[[0;32m  OK  [0m] Listening on [0;1;39minitctl Compatibility Named Pipe[0m.
+[    5.368786] systemd[1]: Listening on Journal Audit Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Audit Socket[0m.
+[    5.373483] systemd[1]: Listening on Journal Socket (/dev/log).
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket (/dev/log)[0m.
+[    5.378385] systemd[1]: Listening on Journal Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket[0m.
+[    5.382842] systemd[1]: Listening on Network Service Netlink Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mNetwork Service Netlink Socket[0m.
+[    5.388297] systemd[1]: Listening on udev Control Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Control Socket[0m.
+[    5.393228] systemd[1]: Listening on udev Kernel Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Kernel Socket[0m.
+[    5.399380] systemd[1]: Mounting Huge Pages File System...
+         Mounting [0;1;39mHuge Pages File System[0m...
+[    5.405609] systemd[1]: Mounting POSIX Message Queue File System...
+         Mounting [0;1;39mPOSIX Message Queue File System[0m...
+[    5.411528] systemd[1]: Mounting Kernel Debug File System...
+         Mounting [0;1;39mKernel Debug File System[0m...
+[    5.417272] systemd[1]: Mounting Kernel Trace File System...
+         Mounting [0;1;39mKernel Trace File System[0m...
+[    5.423754] systemd[1]: Starting Journal Service...
+         Starting [0;1;39mJournal Service[0m...
+[    5.429077] systemd[1]: Starting Set the console keyboard layout...
+         Starting [0;1;39mSet the console keyboard layout[0m...
+[    5.436199] systemd[1]: Starting Create List of Static Device Nodes...
+         Starting [0;1;39mCreate List of Static Device Nodes[0m...
+[    5.443864] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+         Starting [0;1;39mMonitoring of LVM…meventd or progress polling[0m...
+[    5.454671] systemd[1]: Condition check resulted in LXD - agent being skipped.
+[    5.459767] systemd[1]: Starting Load Kernel Module configfs...
+         Starting [0;1;39mLoad Kernel Module configfs[0m...
+[    5.471449] systemd[1]: Starting Load Kernel Module drm...
+         Starting [0;1;39mLoad Kernel Module drm[0m...
+[    5.480434] systemd[1]: Starting Load Kernel Module efi_pstore...
+         Starting [0;1;39mLoad Kernel Module efi_pstore[0m...
+[    5.490880] systemd[1]: Starting Load Kernel Module fuse...
+         Starting [0;1;39mLoad Kernel Module fuse[0m...
+[    5.496273] systemd[1]: Condition check resulted in OpenVSwitch configuration for cleanup being skipped.
+[    5.507714] systemd[1]: Starting File System Check on Root Device...
+         Starting [0;1;39mFile System Check on Root Device[0m...
+[    5.520490] systemd[1]: Starting Load Kernel Modules...
+         Starting [0;1;39mLoad Kernel Modules[0m...
+[    5.530999] systemd[1]: Starting Coldplug All udev Devices...
+         Starting [0;1;39mColdplug All udev Devices[0m...
+[    5.537037] systemd[1]: Started Journal Service.
+[[0;32m  OK  [0m] Started [0;1;39mJournal Service[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mHuge Pages File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mPOSIX Message Queue File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Debug File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Trace File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate List of Static Device Nodes[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mMonitoring of LVM… dmeventd or progress polling[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module configfs[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module drm[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module efi_pstore[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module fuse[0m.
+         Mounting [0;1;39mFUSE Control File System[0m...
+         Mounting [0;1;39mKernel Configuration File System[0m...
+[[0;32m  OK  [0m] Started [0;1;39mFile System Check Daemon to report status[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mFUSE Control File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on Root Device[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Configuration File System[0m.
+         Starting [0;1;39mRemount Root and Kernel File Systems[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Modules[0m.
+         Starting [0;1;39mApply Kernel Variables[0m...
+[    5.614798] EXT4-fs (vda1): re-mounted. Opts: discard,errors=remount-ro. Quota mode: none.
+[[0;32m  OK  [0m] Finished [0;1;39mRemount Root and Kernel File Systems[0m.
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+         Starting [0;1;39mFlush Journal to Persistent Storage[0m...
+         Starting [0;1;39mLoad/Save Random Seed[0m...
+         Starting [0;1;39mCreate System Users[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet the console keyboard layout[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mApply Kernel Variables[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad/Save Random Seed[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate System Users[0m.
+         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mFlush Journal to Persistent Storage[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mColdplug All udev Devices[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
+         Starting [0;1;39mRule-based Manage…for Device Events and Files[0m...
+[[0;32m  OK  [0m] Started [0;1;39mDevice-Mapper Multipath Device Controller[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Local File Systems[0m.
+         Mounting [0;1;39mMount unit for core22, revision 2987[0m...
+         Mounting [0;1;39mMount unit for lxd, revision 41283[0m...
+         Mounting [0;1;39mMount unit for snapd, revision 28332[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for core22, revision 2987[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for lxd, revision 41283[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for snapd, revision 28332[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounted snaps[0m.
+[[0;32m  OK  [0m] Started [0;1;39mRule-based Manager for Device Events and Files[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDispatch Password …ts to Console Directory Watch[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Encrypted Volumes[0m.
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/disk/by-label/UEFI[0m.
+         Starting [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m...
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/ttyS0[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m.
+         Mounting [0;1;39m/boot/efi[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39m/boot/efi[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
+         Starting [0;1;39mLoad AppArmor profiles[0m...
+         Starting [0;1;39mSet console font and keymap[0m...
+         Starting [0;1;39mCreate final runt…dir for shutdown pivot root[0m...
+         Starting [0;1;39mTell Plymouth To Write Out Runtime Data[0m...
+         Starting [0;1;39mSet Up Additional Binary Formats[0m...
+         Starting [0;1;39mCreate Volatile Files and Directories[0m...
+         Starting [0;1;39mUncomplicated firewall[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet console font and keymap[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate final runt…e dir for shutdown pivot root[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mTell Plymouth To Write Out Runtime Data[0m.
+         Mounting [0;1;39mArbitrary Executable File Formats File System[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Volatile Files and Directories[0m.
+         Starting [0;1;39mNetwork Time Synchronization[0m...
+         Starting [0;1;39mRecord System Boot/Shutdown in UTMP[0m...
+         Starting [0;1;39mCloud-init: Local Stage (pre-network)[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mArbitrary Executable File Formats File System[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mLoad/Save RF …itch Status /dev/rfkill Watch[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet Up Additional Binary Formats[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord System Boot/Shutdown in UTMP[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor profiles[0m.
+         Starting [0;1;39mLoad AppArmor pro…managed internally by snapd[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Time Synchronization[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Set[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mUncomplicated firewall[0m.
+[    7.425012] cloud-init[601]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init-local' at Fri, 27 Nov 2026 16:37:53 +0000. Up 7.37 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor pro…s managed internally by snapd[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Local Stage (pre-network)[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Network[0m.
+         Starting [0;1;39mNetwork Configuration[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Configuration[0m.
+         Starting [0;1;39mWait for Network to be Configured[0m...
+         Starting [0;1;39mNetwork Name Resolution[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Name Resolution[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait for Network to be Configured[0m.
+         Starting [0;1;39mCloud-init: Network Stage[0m...
+[    9.541451] cloud-init[638]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init' at Fri, 27 Nov 2026 16:37:55 +0000. Up 9.51 seconds.
+[    9.552065] cloud-init[638]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info++++++++++++++++++++++++++++++++++++++
+[    9.555557] cloud-init[638]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    9.559141] cloud-init[638]: ci-info: | Device |  Up  |          Address           |      Mask     | Scope  |     Hw-Address    |
+[    9.562645] cloud-init[638]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    9.566190] cloud-init[638]: ci-info: | enp0s2 | True |         10.0.2.15          | 255.255.255.0 | global | 52:54:00:12:34:56 |
+[    9.569592] cloud-init[638]: ci-info: | enp0s2 | True | fe80::5054:ff:fe12:3456/64 |       .       |  link  | 52:54:00:12:34:56 |
+[    9.573137] cloud-init[638]: ci-info: |   lo   | True |         127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[    9.577132] cloud-init[638]: ci-info: |   lo   | True |          ::1/128           |       .       |  host  |         .         |
+[    9.580923] cloud-init[638]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    9.584477] cloud-init[638]: ci-info: ++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++
+[    9.587420] cloud-init[638]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[    9.590683] cloud-init[638]: ci-info: | Route | Destination | Gateway  |     Genmask     | Interface | Flags |
+[    9.593702] cloud-init[638]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[    9.596784] cloud-init[638]: ci-info: |   0   |   0.0.0.0   | 10.0.2.2 |     0.0.0.0     |   enp0s2  |   UG  |
+[    9.600149] cloud-init[638]: ci-info: |   1   |   10.0.2.0  | 0.0.0.0  |  255.255.255.0  |   enp0s2  |   U   |
+[    9.603406] cloud-init[638]: ci-info: |   2   |   10.0.2.2  | 0.0.0.0  | 255.255.255.255 |   enp0s2  |   UH  |
+[    9.606665] cloud-init[638]: ci-info: |   3   |   10.0.2.3  | 0.0.0.0  | 255.255.255.255 |   enp0s2  |   UH  |
+[    9.610012] cloud-init[638]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[    9.613426] cloud-init[638]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[    9.616388] cloud-init[638]: ci-info: +-------+-------------+---------+-----------+-------+
+[    9.619180] cloud-init[638]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[    9.621969] cloud-init[638]: ci-info: +-------+-------------+---------+-----------+-------+
+[    9.624794] cloud-init[638]: ci-info: |   1   |  fe80::/64  |    ::   |   enp0s2  |   U   |
+[    9.627478] cloud-init[638]: ci-info: |   3   |    local    |    ::   |   enp0s2  |   U   |
+[    9.630286] cloud-init[638]: ci-info: |   4   |  multicast  |    ::   |   enp0s2  |   U   |
+[    9.633155] cloud-init[638]: ci-info: +-------+-------------+---------+-----------+-------+
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Network Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-config availability[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork is Online[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt download activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt upgrade and clean activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily dpkg database backup timer[0m.
+[[0;32m  OK  [0m] Started [0;1;39mPeriodic ext4 Onli…ata Check for All Filesystems[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDiscard unused blocks once a week[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily rotation of log files[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily man-db regeneration[0m.
+[[0;32m  OK  [0m] Started [0;1;39mMessage of the Day[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily Cleanup of Temporary Directories[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDownload data for …ailed at package install time[0m.
+[[0;32m  OK  [0m] Started [0;1;39mCheck to see wheth…w version of Ubuntu available[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPath Units[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mTimer Units[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mcloud-init hotplug hook socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mOpen-iSCSI iscsid Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket unix for snap application lxd.daemon[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket unix f…p application lxd.user-daemon[0m.
+         Starting [0;1;39mSocket activation for snappy daemon[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mUUID daemon activation socket[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Remote File Systems[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mRemote File Systems[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mAvailability of block devices[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket activation for snappy daemon[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSocket Units[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
+         Starting [0;1;39mLSB: automatic crash report generation[0m...
+         Starting [0;1;39mcontainerd container runtime[0m...
+[[0;32m  OK  [0m] Started [0;1;39mRegular background program processing daemon[0m.
+[[0;32m  OK  [0m] Started [0;1;39mD-Bus System Message Bus[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSave initial kernel messages after boot[0m.
+         Starting [0;1;39mRemove Stale Onli…t4 Metadata Check Snapshots[0m...
+         Starting [0;1;39mRecord successful boot for GRUB[0m...
+[[0;32m  OK  [0m] Started [0;1;39mirqbalance daemon[0m.
+         Starting [0;1;39mDispatcher daemon for systemd-networkd[0m...
+         Starting [0;1;39mSystem Logging Service[0m...
+         Starting [0;1;39mService for snap application lxd.activate[0m...
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Logins[0m.
+         Starting [0;1;39mWait until snapd is fully seeded[0m...
+         Starting [0;1;39mSnap Daemon[0m...
+         Starting [0;1;39mOpenBSD Secure Shell server[0m...
+         Starting [0;1;39mUser Login Management[0m...
+         Starting [0;1;39mPermit User Sessions[0m...
+[[0;32m  OK  [0m] Started [0;1;39mSystem Logging Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRemove Stale Onli…ext4 Metadata Check Snapshots[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mPermit User Sessions[0m.
+         Starting [0;1;39mHold until boot process finishes up[0m...
+         Starting [0;1;39mTerminate Plymouth Boot Screen[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mHold until boot process finishes up[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSerial Getty on ttyS0[0m.
+         Starting [0;1;39mSet console scheme[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mTerminate Plymouth Boot Screen[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet console scheme[0m.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/getty[0m.
+[[0;32m  OK  [0m] Started [0;1;39mGetty on tty1[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLogin Prompts[0m.
+[[0;32m  OK  [0m] Started [0;1;39mLSB: automatic crash report generation[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord successful boot for GRUB[0m.
+         Starting [0;1;39mGRUB failed boot detection[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mGRUB failed boot detection[0m.
+[[0;32m  OK  [0m] Started [0;1;39mOpenBSD Secure Shell server[0m.
+[[0;32m  OK  [0m] Started [0;1;39mUser Login Management[0m.
+[[0;32m  OK  [0m] Started [0;1;39mUnattended Upgrades Shutdown[0m.
+[   10.844385] overlayfs: idmapped layers are currently not supported
+[[0;32m  OK  [0m] Started [0;1;39mDispatcher daemon for systemd-networkd[0m.
+[[0;32m  OK  [0m] Started [0;1;39mcontainerd container runtime[0m.
+[[0;32m  OK  [0m] Started [0;1;39mVeloOS single-host container service[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSnap Daemon[0m.
+         Starting [0;1;39mTime & Date Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mTime & Date Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait until snapd is fully seeded[0m.
+         Starting [0;1;39mCloud-init: Config Stage[0m...
+[   11.782525] cloud-init[900]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:config' at Fri, 27 Nov 2026 16:37:58 +0000. Up 11.72 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Config Stage[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mService for snap application lxd.activate[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mMulti-User System[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mGraphical Interface[0m.
+         Starting [0;1;39mCloud-init: Final Stage[0m...
+         Starting [0;1;39mRecord Runlevel Change in UTMP[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mRecord Runlevel Change in UTMP[0m.
+[   12.518334] cloud-init[934]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:final' at Fri, 27 Nov 2026 16:37:58 +0000. Up 12.46 seconds.
+[   12.556749] cloud-init[934]: Cloud-init v. 26.1-0ubuntu1~22.04.1 finished at Fri, 27 Nov 2026 16:37:58 +0000. Datasource DataSourceNoCloud [seed=/dev/vdb].  Up 12.55 seconds
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Final Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-init target[0m.
+
+Ubuntu 22.04.5 LTS veloos-ubuntu-22 ttyS0
+
+veloos-ubuntu-22 login:          Stopping [0;1;39mSession 6 of User root[0m...
+[[0;32m  OK  [0m] Removed slice [0;1;39mSlice /system/modprobe[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mCloud-init target[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mGraphical Interface[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mHost and Network Name Lookups[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mTimer Units[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDaily apt upgrade and clean activities[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDaily apt download activities[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDaily dpkg database backup timer[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mPeriodic ext4 Onli…ata Check for All Filesystems[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDiscard unused blocks once a week[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDaily rotation of log files[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDaily man-db regeneration[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mMessage of the Day[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDaily Cleanup of Temporary Directories[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDownload data for …ailed at package install time[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mCheck to see wheth…w version of Ubuntu available[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mcloud-init hotplug hook socket[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mLVM2 poll daemon socket[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mLoad/Save RF Kill Switch Status /dev/rfkill Watch[0m.
+         Stopping [0;1;39mAvailability of block devices[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mCloud-init: Final Stage[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mMulti-User System[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mLogin Prompts[0m.
+         Stopping [0;1;39mLSB: automatic crash report generation[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mCloud-init: Config Stage[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mCloud-config availability[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mNetwork is Online[0m.
+         Stopping [0;1;39mRegular background program processing daemon[0m...
+         Stopping [0;1;39mCreate final runt…dir for shutdown pivot root[0m...
+         Stopping [0;1;39mGetty on tty1[0m...
+         Stopping [0;1;39mirqbalance daemon[0m...
+         Stopping [0;1;39mDispatcher daemon for systemd-networkd[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mTerminate Plymouth Boot Screen[0m.
+         Stopping [0;1;39mSystem Logging Service[0m...
+         Stopping [0;1;39mSerial Getty on ttyS0[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mWait until snapd is fully seeded[0m.
+         Stopping [0;1;39mSnap Daemon[0m...
+         Stopping [0;1;39mOpenBSD Secure Shell server[0m...
+         Stopping [0;1;39mLoad/Save Random Seed[0m...
+         Stopping [0;1;39mTime & Date Service[0m...
+         Stopping [0;1;39mUnattended Upgrades Shutdown[0m...
+         Stopping [0;1;39mVeloOS single-host container service[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mRegular background program processing daemon[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mirqbalance daemon[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDispatcher daemon for systemd-networkd[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mSystem Logging Service[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mSerial Getty on ttyS0[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mGetty on tty1[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mOpenBSD Secure Shell server[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mVeloOS single-host container service[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mUnattended Upgrades Shutdown[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mTime & Date Service[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mAvailability of block devices[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mLoad/Save Random Seed[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mSession 6 of User root[0m.
+[[0;32m  OK  [0m] Removed slice [0;1;39mSlice /system/getty[0m.
+[[0;32m  OK  [0m] Removed slice [0;1;39mSlice /system/serial-getty[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mPreparation for Logins[0m.
+         Stopping [0;1;39mcontainerd container runtime[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mHold until boot process finishes up[0m.
+         Stopping [0;1;39mUser Login Management[0m...
+         Stopping [0;1;39mUser Manager for UID 0[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mLSB: automatic crash report generation[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mUser Manager for UID 0[0m.
+         Stopping [0;1;39mUser Runtime Directory /run/user/0[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mUser Login Management[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/user/0[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mcontainerd container runtime[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mUser Runtime Directory /run/user/0[0m.
+[[0;32m  OK  [0m] Removed slice [0;1;39mUser Slice of UID 0[0m.
+         Stopping [0;1;39mPermit User Sessions[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mPermit User Sessions[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mNetwork[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mRemote File Systems[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mPreparation for Remote File Systems[0m.
+         Stopping [0;1;39mNetwork Name Resolution[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mNetwork Name Resolution[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mCreate final runtime dir for shutdown pivot root[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mSnap Daemon[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mBasic System[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mPath Units[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mSlice Units[0m.
+[[0;32m  OK  [0m] Removed slice [0;1;39mUser and Session Slice[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mSocket Units[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mSystem Time Set[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mOpen-iSCSI iscsid Socket[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mSocket unix for snap application lxd.daemon[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mSocket unix for snap application lxd.user-daemon[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mSocket activation for snappy daemon[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mSyslog Socket[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mUUID daemon activation socket[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mSystem Initialization[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mLocal Encrypted Volumes[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDispatch Password …ts to Console Directory Watch[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mForward Password R…uests to Wall Directory Watch[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mLocal Verity Protected Volumes[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mCloud-init: Network Stage[0m.
+         Stopping [0;1;39mSet Up Additional Binary Formats[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mWait for Network to be Configured[0m.
+         Stopping [0;1;39mNetwork Configuration[0m...
+         Stopping [0;1;39mNetwork Time Synchronization[0m...
+         Stopping [0;1;39mRecord System Boot/Shutdown in UTMP[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mSet Up Additional Binary Formats[0m.
+[[0;32m  OK  [0m] Unset automount [0;1;39mArbitrary …s File System Automount Point[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mRecord System Boot/Shutdown in UTMP[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mNetwork Configuration[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mPreparation for Network[0m.
+[[0;32m  OK  [0m] Closed [0;1;39mNetwork Service Netlink Socket[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mCloud-init: Local Stage (pre-network)[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mApply Kernel Variables[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mLoad Kernel Modules[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mNetwork Time Synchronization[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mCreate Volatile Files and Directories[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mLocal File Systems[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mMounted snaps[0m.
+         Unmounting [0;1;39m/boot/efi[0m...
+         Unmounting [0;1;39m/run/containerd…oos/matrix-keepalive/rootfs[0m...
+         Unmounting [0;1;39m/run/containerd…/matrix-power-writer/rootfs[0m...
+         Unmounting [0;1;39m/run/credentials/systemd-sysusers.service[0m...
+         Unmounting [0;1;39m/run/snapd/ns/lxd.mnt[0m...
+         Unmounting [0;1;39m/run/veloos/net…f937-7626-f9cd-738c5f686fdd[0m...
+         Unmounting [0;1;39m/run/veloos/net…8291-c0de-67ef-4e06b14ccef9[0m...
+         Unmounting [0;1;39mMount unit for core22, revision 2987[0m...
+         Unmounting [0;1;39mMount unit for lxd, revision 41283[0m...
+         Unmounting [0;1;39mMount unit for snapd, revision 28332[0m...
+         Unmounting [0;1;39m/var/lib/veloos…torage/mounts/matrix-backup[0m...
+         Unmounting [0;1;39m/var/lib/veloos/storage/mounts/matrix-power[0m...
+[[0;32m  OK  [0m] Unmounted [0;1;39m/boot/efi[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/containerd/…eloos/matrix-keepalive/rootfs[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/containerd/…os/matrix-power-writer/rootfs[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/credentials/systemd-sysusers.service[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/snapd/ns/lxd.mnt[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/veloos/netn…5-f937-7626-f9cd-738c5f686fdd[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/veloos/netn…7-8291-c0de-67ef-4e06b14ccef9[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39mMount unit for core22, revision 2987[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39mMount unit for lxd, revision 41283[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39mMount unit for snapd, revision 28332[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/var/lib/veloos/storage/mounts/matrix-backup[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/var/lib/veloos/storage/mounts/matrix-power[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mMounting snaps[0m.
+         Unmounting [0;1;39m/run/snapd/ns[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m.
+[[0;32m  OK  [0m] Removed slice [0;1;39mSlice /system/systemd-fsck[0m.
+[[0;32m  OK  [0m] Unmounted [0;1;39m/run/snapd/ns[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mPreparation for Local File Systems[0m.
+[[0;32m  OK  [0m] Stopped target [0;1;39mSwaps[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mUnmount All Filesystems[0m.
+         Stopping [0;1;39mMonitoring of LVM…meventd or progress polling[0m...
+         Stopping [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+[[0;32m  OK  [0m] Stopped [0;1;39mCreate Static Device Nodes in /dev[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mCreate System Users[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mDevice-Mapper Multipath Device Controller[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mRemount Root and Kernel File Systems[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mFile System Check on Root Device[0m.
+[[0;32m  OK  [0m] Stopped [0;1;39mMonitoring of LVM2… dmeventd or progress polling[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Shutdown[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLate Shutdown Services[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSystem Reboot[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Reboot[0m.
+[   41.142147] systemd-shutdown[1]: Waiting for process: sh, sleep
+[  121.450577] reboot: Restarting system
+[    0.000000] Linux version 5.15.0-203-generic (buildd@lcy02-amd64-100) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #213-Ubuntu SMP Fri Oct 23 13:21:06 UTC 2026 (Ubuntu 5.15.0-203.213-generic 5.15.223)
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-5.15.0-203-generic root=LABEL=cloudimg-rootfs ro console=tty1 console=ttyS0
+[    0.000000] KERNEL supported cpus:
+[    0.000000]   Intel GenuineIntel
+[    0.000000]   AMD AuthenticAMD
+[    0.000000]   Hygon HygonGenuine
+[    0.000000]   Centaur CentaurHauls
+[    0.000000]   zhaoxin   Shanghai  
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffd8fff] usable
+[    0.000000] BIOS-e820: [mem 0x000000007ffd9000-0x000000007fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000b0000000-0x00000000bfffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fed1c000-0x00000000fed1ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 3.0.0 present.
+[    0.000000] DMI: QEMU Standard PC (Q35 + ICH9, 2009), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+[    0.000000] Hypervisor detected: KVM
+[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[    0.000000] kvm-clock: cpu 0, msr 2dc01001, primary cpu clock
+[    0.000002] kvm-clock: using sched offset of 125882789549 cycles
+[    0.000005] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000019] tsc: Detected 3193.998 MHz processor
+[    0.001339] last_pfn = 0x7ffd9 max_arch_pfn = 0x400000000
+[    0.001425] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.003748] found SMP MP-table at [mem 0x000f5460-0x000f546f]
+[    0.003807] Using GB pages for direct mapping
+[    0.004068] RAMDISK: [mem 0x33f73000-0x35fb0fff]
+[    0.004074] ACPI: Early table checksum verification disabled
+[    0.004082] ACPI: RSDP 0x00000000000F52A0 000014 (v00 BOCHS )
+[    0.004089] ACPI: RSDT 0x000000007FFE239C 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004097] ACPI: FACP 0x000000007FFE218C 0000F4 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004105] ACPI: DSDT 0x000000007FFE0040 00214C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004109] ACPI: FACS 0x000000007FFE0000 000040
+[    0.004112] ACPI: APIC 0x000000007FFE2280 000080 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004116] ACPI: HPET 0x000000007FFE2300 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004119] ACPI: MCFG 0x000000007FFE2338 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004123] ACPI: WAET 0x000000007FFE2374 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.004126] ACPI: Reserving FACP table memory at [mem 0x7ffe218c-0x7ffe227f]
+[    0.004128] ACPI: Reserving DSDT table memory at [mem 0x7ffe0040-0x7ffe218b]
+[    0.004129] ACPI: Reserving FACS table memory at [mem 0x7ffe0000-0x7ffe003f]
+[    0.004131] ACPI: Reserving APIC table memory at [mem 0x7ffe2280-0x7ffe22ff]
+[    0.004132] ACPI: Reserving HPET table memory at [mem 0x7ffe2300-0x7ffe2337]
+[    0.004133] ACPI: Reserving MCFG table memory at [mem 0x7ffe2338-0x7ffe2373]
+[    0.004134] ACPI: Reserving WAET table memory at [mem 0x7ffe2374-0x7ffe239b]
+[    0.004961] No NUMA configuration found
+[    0.004965] Faking a node at [mem 0x0000000000000000-0x000000007ffd8fff]
+[    0.004975] NODE_DATA(0) allocated [mem 0x7ffaf000-0x7ffd8fff]
+[    0.005313] Zone ranges:
+[    0.005314]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.005317]   DMA32    [mem 0x0000000001000000-0x000000007ffd8fff]
+[    0.005319]   Normal   empty
+[    0.005320]   Device   empty
+[    0.005321] Movable zone start for each node
+[    0.005324] Early memory node ranges
+[    0.005325]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.005327]   node   0: [mem 0x0000000000100000-0x000000007ffd8fff]
+[    0.005328] Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffd8fff]
+[    0.005335] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.005373] On node 0, zone DMA: 97 pages in unavailable ranges
+[    0.011596] On node 0, zone DMA32: 39 pages in unavailable ranges
+[    0.012505] ACPI: PM-Timer IO Port: 0x608
+[    0.012527] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.012575] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[    0.012579] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.012582] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.012584] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.012585] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.012586] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.012590] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.012592] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.012599] TSC deadline timer available
+[    0.012606] smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+[    0.012642] kvm-guest: KVM setup pv remote TLB flush
+[    0.012647] kvm-guest: setup PV sched yield
+[    0.012661] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.012665] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+[    0.012667] [mem 0xc0000000-0xfed1bfff] available for PCI devices
+[    0.012669] Booting paravirtualized kernel on KVM
+[    0.012673] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.012684] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:2 nr_cpu_ids:2 nr_node_ids:1
+[    0.013120] percpu: Embedded 62 pages/cpu s217088 r8192 d28672 u1048576
+[    0.013164] kvm-guest: setup async PF for cpu 0
+[    0.013171] kvm-guest: stealtime: cpu 0, msr 7dc34080
+[    0.013176] kvm-guest: PV spinlocks enabled
+[    0.013179] PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.013191] Built 1 zonelists, mobility grouping on.  Total pages: 515801
+[    0.013194] Policy zone: DMA32
+[    0.013196] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.15.0-203-generic root=LABEL=cloudimg-rootfs ro console=tty1 console=ttyS0
+[    0.013687] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.013922] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.013990] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.021447] Memory: 1968716K/2096604K available (16393K kernel code, 4403K rwdata, 11012K rodata, 3296K init, 18764K bss, 127628K reserved, 0K cma-reserved)
+[    0.022234] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.022314] ftrace: allocating 50958 entries in 200 pages
+[    0.053531] ftrace: allocated 200 pages with 3 groups
+[    0.053811] rcu: Hierarchical RCU implementation.
+[    0.053813] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=2.
+[    0.053817] 	Rude variant of Tasks RCU enabled.
+[    0.053818] 	Tracing variant of Tasks RCU enabled.
+[    0.053820] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.053822] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.059650] NR_IRQS: 524544, nr_irqs: 440, preallocated irqs: 16
+[    0.059909] random: crng init done
+[    0.085884] Console: colour VGA+ 80x25
+[    0.146774] printk: console [tty1] enabled
+[    0.422133] printk: console [ttyS0] enabled
+[    0.424299] ACPI: Core revision 20210730
+[    0.426469] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.430616] APIC: Switch to symmetric I/O mode setup
+[    0.433375] x2apic enabled
+[    0.435183] Switched APIC routing to physical x2apic.
+[    0.437454] kvm-guest: setup PV IPIs
+[    0.441539] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.444786] tsc: Marking TSC unstable due to TSCs unsynchronized
+[    0.447978] Calibrating delay loop (skipped) preset value.. 6387.99 BogoMIPS (lpj=12775992)
+[    0.452111] AMD Zen1 FPDSS bug detected, enabling mitigation.
+[    0.456009] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[    0.460152] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+[    0.462730] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+[    0.463990] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.467987] Spectre V2 : Mitigation: Retpolines
+[    0.471966] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+[    0.475972] Spectre V2 : Enabling Restricted Speculation for firmware calls
+[    0.478962] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[    0.479970] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl and seccomp
+[    0.483973] active return thunk: srso_alias_return_thunk
+[    0.487970] Speculative Return Stack Overflow: Mitigation: safe RET
+[    0.491968] Transient Scheduler Attacks: Forcing mitigation on in a VM
+[    0.494964] Transient Scheduler Attacks: Vulnerable: Clear CPU buffers attempted, no microcode
+[    0.496051] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.499977] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.503967] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.507970] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+[    0.511988] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.514696] x86/fpu: xstate_offset[9]:  832, xstate_sizes[9]:    8
+[    0.515974] x86/fpu: Enabled xstate features 0x207, context size is 840 bytes, using 'compacted' format.
+[    0.560578] Freeing SMP alternatives memory: 44K
+[    0.562775] pid_max: default: 32768 minimum: 301
+[    0.564039] LSM: Security Framework initializing
+[    0.566269] landlock: Up and running.
+[    0.567968] Yama: becoming mindful.
+[    0.569730] AppArmor: AppArmor initialized
+[    0.572024] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.575988] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.580415] smpboot: CPU0: AMD Ryzen 7 5800HS with Radeon Graphics (family: 0x19, model: 0x50, stepping: 0x0)
+[    0.584328] Performance Events: Fam17h+ core perfctr, AMD PMU driver.
+[    0.587226] ... version:                0
+[    0.587977] ... bit width:              48
+[    0.589996] ... generic registers:      6
+[    0.591978] ... value mask:             0000ffffffffffff
+[    0.594504] ... max period:             00007fffffffffff
+[    0.595984] ... fixed-purpose events:   0
+[    0.597991] ... event mask:             000000000000003f
+[    0.600080] signal: max sigframe size: 3376
+[    0.604184] rcu: Hierarchical SRCU implementation.
+[    0.607280] smp: Bringing up secondary CPUs ...
+[    0.608267] x86: Booting SMP configuration:
+[    0.610152] .... node  #0, CPUs:      #1
+[    0.376072] kvm-clock: cpu 1, msr 2dc01041, secondary cpu clock
+[    0.612298] kvm-guest: setup async PF for cpu 1
+[    0.615962] kvm-guest: stealtime: cpu 1, msr 7dd34080
+[    0.616013] smp: Brought up 1 node, 2 CPUs
+[    0.619984] smpboot: Max logical packages: 1
+[    0.622031] smpboot: Total of 2 processors activated (12775.99 BogoMIPS)
+[    0.624621] devtmpfs: initialized
+[    0.625966] x86/mm: Memory block size: 128MB
+[    0.628757] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.631996] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.635514] pinctrl core: initialized pinctrl subsystem
+[    0.636407] PM: RTC time: 16:39:51, date: 2026-11-27
+[    0.639048] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.640298] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.643843] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.644085] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.647898] audit: initializing netlink subsys (disabled)
+[    0.648134] audit: type=2000 audit(1795797591.038:1): state=initialized audit_enabled=0 res=1
+[    0.648505] thermal_sys: Registered thermal governor 'fair_share'
+[    0.651982] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.654596] thermal_sys: Registered thermal governor 'step_wise'
+[    0.655980] thermal_sys: Registered thermal governor 'user_space'
+[    0.659682] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.660030] cpuidle: using governor ladder
+[    0.664018] cpuidle: using governor menu
+[    0.667666] ACPI: bus type PCI registered
+[    0.667982] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.671217] PCI: MMCONFIG for domain 0000 [bus 00-ff] at [mem 0xb0000000-0xbfffffff] (base 0xb0000000)
+[    0.671994] PCI: MMCONFIG at [mem 0xb0000000-0xbfffffff] reserved in E820
+[    0.675409] PCI: Using configuration type 1 for base access
+[    0.679357] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[    0.680114] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.683290] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.684158] ACPI: Added _OSI(Module Device)
+[    0.688017] ACPI: Added _OSI(Processor Device)
+[    0.690019] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.691997] ACPI: Added _OSI(Linux-Dell-Video)
+[    0.694091] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+[    0.695987] ACPI: Added _OSI(Linux-HPI-Hybrid-Graphics)
+[    0.702373] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.705921] ACPI: Interpreter enabled
+[    0.707676] ACPI: PM: (supports S0 S3 S4 S5)
+[    0.707996] ACPI: Using IOAPIC for interrupt routing
+[    0.710412] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.711999] PCI: Using E820 reservations for host bridge windows
+[    0.715323] ACPI: Enabled 2 GPEs in block 00 to 3F
+[    0.721219] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    0.723956] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[    0.728332] acpi PNP0A08:00: _OSC: platform does not support [PCIeHotplug LTR DPC]
+[    0.732050] acpi PNP0A08:00: _OSC: OS now controls [SHPCHotplug PME AER PCIeCapability]
+[    0.736752] PCI host bridge to bus 0000:00
+[    0.738857] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    0.739983] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    0.743253] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    0.743988] pci_bus 0000:00: root bus resource [mem 0x80000000-0xafffffff window]
+[    0.747592] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]
+[    0.747978] pci_bus 0000:00: root bus resource [mem 0x100000000-0x8ffffffff window]
+[    0.751555] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.752188] pci 0000:00:00.0: [8086:29c0] type 00 class 0x060000
+[    0.756413] pci 0000:00:01.0: [1234:1111] type 00 class 0x030000
+[    0.763621] pci 0000:00:01.0: reg 0x10: [mem 0xfd000000-0xfdffffff pref]
+[    0.764028] pci 0000:00:01.0: reg 0x18: [mem 0xfeb90000-0xfeb90fff]
+[    0.766910] pci 0000:00:01.0: reg 0x30: [mem 0xfeb80000-0xfeb8ffff pref]
+[    0.768194] pci 0000:00:01.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[    0.773581] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000
+[    0.778445] pci 0000:00:02.0: reg 0x10: [io  0xc140-0xc15f]
+[    0.780000] pci 0000:00:02.0: reg 0x14: [mem 0xfeb91000-0xfeb91fff]
+[    0.783302] pci 0000:00:02.0: reg 0x20: [mem 0xfe000000-0xfe003fff 64bit pref]
+[    0.783996] pci 0000:00:02.0: reg 0x30: [mem 0xfeb00000-0xfeb7ffff pref]
+[    0.789204] pci 0000:00:03.0: [1af4:1005] type 00 class 0x00ff00
+[    0.794180] pci 0000:00:03.0: reg 0x10: [io  0xc160-0xc17f]
+[    0.796006] pci 0000:00:03.0: reg 0x14: [mem 0xfeb92000-0xfeb92fff]
+[    0.799545] pci 0000:00:03.0: reg 0x20: [mem 0xfe004000-0xfe007fff 64bit pref]
+[    0.802372] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    0.806023] pci 0000:00:04.0: reg 0x10: [io  0xc000-0xc07f]
+[    0.808006] pci 0000:00:04.0: reg 0x14: [mem 0xfeb93000-0xfeb93fff]
+[    0.810820] pci 0000:00:04.0: reg 0x20: [mem 0xfe008000-0xfe00bfff 64bit pref]
+[    0.814163] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+[    0.817922] pci 0000:00:05.0: reg 0x10: [io  0xc080-0xc0ff]
+[    0.820009] pci 0000:00:05.0: reg 0x14: [mem 0xfeb94000-0xfeb94fff]
+[    0.822802] pci 0000:00:05.0: reg 0x20: [mem 0xfe00c000-0xfe00ffff 64bit pref]
+[    0.836666] pci 0000:00:1f.0: [8086:2918] type 00 class 0x060100
+[    0.840180] pci 0000:00:1f.0: quirk: [io  0x0600-0x067f] claimed by ICH6 ACPI/GPIO/TCO
+[    0.844860] pci 0000:00:1f.2: [8086:2922] type 00 class 0x010601
+[    0.848940] pci 0000:00:1f.2: reg 0x20: [io  0xc180-0xc19f]
+[    0.851352] pci 0000:00:1f.2: reg 0x24: [mem 0xfeb95000-0xfeb95fff]
+[    0.852960] pci 0000:00:1f.3: [8086:2930] type 00 class 0x0c0500
+[    0.856764] pci 0000:00:1f.3: reg 0x20: [io  0x0700-0x073f]
+[    0.860857] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+[    0.863687] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[    0.864238] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[    0.867319] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[    0.868315] ACPI: PCI: Interrupt link LNKE configured for IRQ 10
+[    0.871384] ACPI: PCI: Interrupt link LNKF configured for IRQ 10
+[    0.872225] ACPI: PCI: Interrupt link LNKG configured for IRQ 11
+[    0.875297] ACPI: PCI: Interrupt link LNKH configured for IRQ 11
+[    0.876069] ACPI: PCI: Interrupt link GSIA configured for IRQ 16
+[    0.878998] ACPI: PCI: Interrupt link GSIB configured for IRQ 17
+[    0.880028] ACPI: PCI: Interrupt link GSIC configured for IRQ 18
+[    0.882870] ACPI: PCI: Interrupt link GSID configured for IRQ 19
+[    0.884045] ACPI: PCI: Interrupt link GSIE configured for IRQ 20
+[    0.886948] ACPI: PCI: Interrupt link GSIF configured for IRQ 21
+[    0.888019] ACPI: PCI: Interrupt link GSIG configured for IRQ 22
+[    0.890911] ACPI: PCI: Interrupt link GSIH configured for IRQ 23
+[    0.893160] iommu: Default domain type: Translated 
+[    0.894087] iommu: DMA domain TLB invalidation policy: lazy mode 
+[    0.896640] SCSI subsystem initialized
+[    0.900127] pci 0000:00:01.0: vgaarb: setting as boot VGA device
+[    0.902920] pci 0000:00:01.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[    0.904002] pci 0000:00:01.0: vgaarb: bridge control possible
+[    0.906732] vgaarb: loaded
+[    0.908092] ACPI: bus type USB registered
+[    0.910023] usbcore: registered new interface driver usbfs
+[    0.912035] usbcore: registered new interface driver hub
+[    0.914529] usbcore: registered new device driver usb
+[    0.916070] pps_core: LinuxPPS API ver. 1 registered
+[    0.918379] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.920005] PTP clock support registered
+[    0.921870] EDAC MC: Ver: 3.0.0
+[    0.924368] NetLabel: Initializing
+[    0.924368] NetLabel:  domain hash size = 128
+[    0.925907] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.928029] NetLabel:  unlabeled traffic allowed by default
+[    0.932059] PCI: Using ACPI for IRQ routing
+[    1.180131] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+[    1.183977] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+[    1.191308] clocksource: Switched to clocksource kvm-clock
+[    1.223257] VFS: Disk quotas dquot_6.6.0
+[    1.225398] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.228530] AppArmor: AppArmor Filesystem Enabled
+[    1.230743] pnp: PnP ACPI init
+[    1.232961] system 00:05: [mem 0xb0000000-0xbfffffff window] has been reserved
+[    1.236879] pnp: PnP ACPI: found 6 devices
+[    1.247325] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    1.251550] NET: Registered PF_INET protocol family
+[    1.254128] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.260313] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.264472] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.268363] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.272917] TCP bind hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[    1.276929] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.280778] MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+[    1.284804] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.288322] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.291904] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.294574] NET: Registered PF_XDP protocol family
+[    1.296892] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[    1.318273] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[    1.321532] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[    1.325101] pci_bus 0000:00: resource 7 [mem 0x80000000-0xafffffff window]
+[    1.328610] pci_bus 0000:00: resource 8 [mem 0xc0000000-0xfebfffff window]
+[    1.332137] pci_bus 0000:00: resource 9 [mem 0x100000000-0x8ffffffff window]
+[    1.335975] PCI: CLS 0 bytes, default 64
+[    1.338328] Trying to unpack rootfs image as initramfs...
+[    1.341870] Initialise system trusted keyrings
+[    1.344399] Key type blacklist registered
+[    1.346815] workingset: timestamp_bits=36 max_order=19 bucket_order=0
+[    1.354247] zbud: loaded
+[    1.356627] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.360300] fuse: init (API version 7.34)
+[    1.363036] integrity: Platform Keyring initialized
+[    1.376741] Key type asymmetric registered
+[    1.378946] Asymmetric key parser 'x509' registered
+[    1.381435] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[    1.384911] io scheduler mq-deadline registered
+[    1.388407] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    1.391948] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    1.395650] ACPI: button: Power Button [PWRF]
+[    1.399437] ACPI: \_SB_.GSIG: Enabled at IRQ 22
+[    1.405045] ACPI: \_SB_.GSIH: Enabled at IRQ 23
+[    1.410195] ACPI: \_SB_.GSIE: Enabled at IRQ 20
+[    1.415940] ACPI: \_SB_.GSIF: Enabled at IRQ 21
+[    1.420918] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[    1.451891] 00:03: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    1.460000] Linux agpgart interface v0.103
+[    1.466234] loop: module loaded
+[    1.468671] tun: Universal TUN/TAP device driver, 1.6
+[    1.471207] PPP generic driver version 2.4.2
+[    1.473787] VFIO - User Level meta-driver version: 0.3
+[    1.476824] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    1.480163] ehci-pci: EHCI PCI platform driver
+[    1.482558] ehci-platform: EHCI generic platform driver
+[    1.485391] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    1.488540] ohci-pci: OHCI PCI platform driver
+[    1.490959] ohci-platform: OHCI generic platform driver
+[    1.493744] uhci_hcd: USB Universal Host Controller Interface driver
+[    1.497230] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    1.502903] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    1.505604] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    1.508563] mousedev: PS/2 mouse device common for all mice
+[    1.512215] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+[    1.516938] rtc_cmos 00:04: RTC can wake from S4
+[    1.520762] rtc_cmos 00:04: registered as rtc0
+[    1.523308] rtc_cmos 00:04: setting system clock to 2026-11-27T16:39:52 UTC (1795797592)
+[    1.527615] rtc_cmos 00:04: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+[    1.531321] i2c_dev: i2c /dev entries driver
+[    1.533561] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    1.539302] device-mapper: uevent: version 1.0.3
+[    1.541742] device-mapper: ioctl: 4.45.0-ioctl (2021-03-22) initialised: dm-devel@redhat.com
+[    1.545865] ledtrig-cpu: registered to indicate activity on CPUs
+[    1.548975] drop_monitor: Initializing network drop monitor service
+[    1.552284] NET: Registered PF_INET6 protocol family
+[    1.603636] Freeing initrd memory: 33016K
+[    1.612819] Segment Routing with IPv6
+[    1.614491] In-situ OAM (IOAM) with IPv6
+[    1.616144] NET: Registered PF_PACKET protocol family
+[    1.618218] Key type dns_resolver registered
+[    1.620244] IPI shorthand broadcast: enabled
+[    1.621984] sched_clock: Marking stable (1248004586, 372072749)->(1755026992, -134949657)
+[    1.625673] registered taskstats version 1
+[    1.627556] Loading compiled-in X.509 certificates
+[    1.630464] Loaded X.509 cert 'Build time autogenerated kernel key: 40ce02a1debd55469d42c0aa40c6f0052f9ba757'
+[    1.634710] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+[    1.639002] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[    1.643307] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+[    1.647950] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[    1.651883] blacklist: Loading compiled-in revocation X.509 certificates
+[    1.654604] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[    1.658501] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[    1.662551] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[    1.666727] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[    1.670765] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[    1.674884] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[    1.678984] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[    1.683028] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[    1.687169] zswap: loaded using pool lzo/zbud
+[    1.689172] Key type .fscrypt registered
+[    1.690708] Key type fscrypt-provisioning registered
+[    1.696239] Key type encrypted registered
+[    1.698338] AppArmor: AppArmor sha1 policy hashing enabled
+[    1.700616] ima: No TPM chip found, activating TPM-bypass!
+[    1.702790] Loading compiled-in module X.509 certificates
+[    1.705379] Loaded X.509 cert 'Build time autogenerated kernel key: 40ce02a1debd55469d42c0aa40c6f0052f9ba757'
+[    1.709233] ima: Allocated hash algorithm: sha1
+[    1.711098] ima: No architecture policies found
+[    1.712996] evm: Initialising EVM extended attributes:
+[    1.715139] evm: security.selinux
+[    1.716665] evm: security.SMACK64
+[    1.718116] evm: security.SMACK64EXEC
+[    1.719665] evm: security.SMACK64TRANSMUTE
+[    1.721396] evm: security.SMACK64MMAP
+[    1.723043] evm: security.apparmor
+[    1.724583] evm: security.ima
+[    1.725893] evm: security.capability
+[    1.727410] evm: HMAC attrs: 0x1
+[    1.729245] PM:   Magic number: 2:890:692
+[    1.731499] RAS: Correctable Errors collector initialized.
+[    1.733723] clk: Disabling unused clocks
+[    1.737126] Freeing unused decrypted memory: 2036K
+[    1.739756] Freeing unused kernel image (initmem) memory: 3296K
+[    1.741918] Write protecting the kernel read-only data: 30720k
+[    1.744681] Freeing unused kernel image (text/rodata gap) memory: 2036K
+[    1.747218] Freeing unused kernel image (rodata/data gap) memory: 1276K
+[    1.801754] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[    1.804702] Run /init as init process
+Loading, please wait...
+Starting version 249.11-0ubuntu3.23
+[    2.010022] cryptd: max_cpu_qlen set to 1000
+[    2.017042] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input4
+[    2.023657] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input3
+[    2.030238] virtio_blk virtio2: [vda] 25165824 512-byte logical blocks (12.9 GB/12.0 GiB)
+[    2.046866] ACPI: \_SB_.GSIA: Enabled at IRQ 16
+[    2.054035] ahci 0000:00:1f.2: AHCI 0001.0000 32 slots 6 ports 1.5 Gbps 0x3f impl SATA mode
+[    2.058809] ahci 0000:00:1f.2: flags: 64bit ncq only 
+[    2.062255] AVX2 version of gcm_enc/dec engaged.
+[    2.071301] AES CTR mode by8 optimization enabled
+[    2.074671] scsi host0: ahci
+[    2.085832] scsi host1: ahci
+[    2.090972]  vda: vda1 vda14 vda15
+[    2.091094] scsi host2: ahci
+[    2.100815] virtio_blk virtio3: [vdb] 732 512-byte logical blocks (375 kB/366 KiB)
+[    2.112035] scsi host3: ahci
+[    2.113040] virtio_net virtio0 enp0s2: renamed from eth0
+[    2.118711] scsi host4: ahci
+[    2.123633] scsi host5: ahci
+[    2.125734] ata1: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95100 irq 29
+[    2.129507] ata2: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95180 irq 29
+[    2.133294] ata3: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95200 irq 29
+[    2.137100] ata4: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95280 irq 29
+[    2.140860] ata5: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95300 irq 29
+[    2.144674] ata6: SATA max UDMA/133 abar m4096@0xfeb95000 port 0xfeb95380 irq 29
+[    2.464325] ata3: SATA link up 1.5 Gbps (SStatus 113 SControl 300)
+[    2.467736] ata2: SATA link down (SStatus 0 SControl 300)
+[    2.470576] ata1: SATA link down (SStatus 0 SControl 300)
+[    2.473565] ata3.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+[    2.476405] ata3.00: applying bridge limits
+[    2.478840] ata5: SATA link down (SStatus 0 SControl 300)
+[    2.482081] ata4: SATA link down (SStatus 0 SControl 300)
+[    2.485105] ata3.00: configured for UDMA/100
+[    2.487896] ata6: SATA link down (SStatus 0 SControl 300)
+[    2.491365] scsi 2:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+[    2.520566] sr 2:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+[    2.576486] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    2.621712] sr 2:0:0:0: Attached scsi generic sg0 type 5
+Begin: Loading essential drivers ... [    4.064097] raid6: avx2x4   gen() 28026 MB/s
+[    4.132092] raid6: avx2x4   xor()  3578 MB/s
+[    4.200104] raid6: avx2x2   gen() 27369 MB/s
+[    4.268090] raid6: avx2x2   xor() 27662 MB/s
+[    4.336112] raid6: avx2x1   gen() 18037 MB/s
+[    4.404096] raid6: avx2x1   xor() 20503 MB/s
+[    4.472120] raid6: sse2x4   gen() 15647 MB/s
+[    4.540105] raid6: sse2x4   xor()  1990 MB/s
+[    4.608242] raid6: sse2x2   gen() 12804 MB/s
+[    4.676124] raid6: sse2x2   xor() 12667 MB/s
+[    4.744119] raid6: sse2x1   gen()   860 MB/s
+[    4.812086] raid6: sse2x1   xor() 12636 MB/s
+[    4.814002] raid6: using algorithm avx2x4 gen() 28026 MB/s
+[    4.816400] raid6: .... xor() 3578 MB/s, rmw enabled
+[    4.818625] raid6: using avx2x2 recovery algorithm
+[    4.821742] xor: automatically using best checksumming function   avx       
+[    4.825426] async_tx: api initialized (async)
+done.
+Begin: Running /scripts/init-premount ... done.
+Begin: Mounting root file system ... Begin: Running /scripts/local-top ... done.
+Begin: Running /scripts/local-premount ... [    4.906612] Btrfs loaded, crc32c=crc32c-intel, zoned=yes, fsverity=yes
+Scanning for Btrfs filesystems
+done.
+Warning: fsck not present, so skipping root file system
+[    5.006947] EXT4-fs (vda1): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+done.
+Begin: Running /scripts/local-bottom ... done.
+Begin: Running /scripts/init-bottom ... done.
+[    5.208257] systemd[1]: Inserted module 'autofs4'
+[    5.229244] systemd[1]: systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    5.242926] systemd[1]: Detected virtualization kvm.
+[    5.245241] systemd[1]: Detected architecture x86-64.
+
+Welcome to [1mUbuntu 22.04.5 LTS[0m!
+
+[    5.249862] systemd[1]: Hostname set to <veloos-ubuntu-22>.
+[    5.476143] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[    5.503992] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[    5.590507] systemd[1]: Queued start job for default target Graphical Interface.
+[    5.595980] systemd[1]: Created slice Slice /system/modprobe.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/modprobe[0m.
+[    5.601594] systemd[1]: Created slice Slice /system/serial-getty.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/serial-getty[0m.
+[    5.607362] systemd[1]: Created slice Slice /system/systemd-fsck.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/systemd-fsck[0m.
+[    5.612568] systemd[1]: Created slice User and Session Slice.
+[[0;32m  OK  [0m] Created slice [0;1;39mUser and Session Slice[0m.
+[    5.617376] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[[0;32m  OK  [0m] Started [0;1;39mForward Password R…uests to Wall Directory Watch[0m.
+[    5.624134] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[[0;32m  OK  [0m] Set up automount [0;1;39mArbitrary…s File System Automount Point[0m.
+[    5.630976] systemd[1]: Reached target Slice Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mSlice Units[0m.
+[    5.635367] systemd[1]: Reached target Mounting snaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounting snaps[0m.
+[    5.639669] systemd[1]: Reached target Swaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mSwaps[0m.
+[    5.643740] systemd[1]: Reached target Local Verity Protected Volumes.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Verity Protected Volumes[0m.
+[    5.649476] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[[0;32m  OK  [0m] Listening on [0;1;39mDevice-mapper event daemon FIFOs[0m.
+[    5.654780] systemd[1]: Listening on LVM2 poll daemon socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mLVM2 poll daemon socket[0m.
+[    5.659947] systemd[1]: Listening on multipathd control socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mmultipathd control socket[0m.
+[    5.665445] systemd[1]: Listening on Syslog Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mSyslog Socket[0m.
+[    5.670192] systemd[1]: Listening on fsck to fsckd communication Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mfsck to fsckd communication Socket[0m.
+[    5.676297] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[[0;32m  OK  [0m] Listening on [0;1;39minitctl Compatibility Named Pipe[0m.
+[    5.682377] systemd[1]: Listening on Journal Audit Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Audit Socket[0m.
+[    5.687258] systemd[1]: Listening on Journal Socket (/dev/log).
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket (/dev/log)[0m.
+[    5.692349] systemd[1]: Listening on Journal Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket[0m.
+[    5.696546] systemd[1]: Listening on Network Service Netlink Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mNetwork Service Netlink Socket[0m.
+[    5.702158] systemd[1]: Listening on udev Control Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Control Socket[0m.
+[    5.706929] systemd[1]: Listening on udev Kernel Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Kernel Socket[0m.
+[    5.713256] systemd[1]: Mounting Huge Pages File System...
+         Mounting [0;1;39mHuge Pages File System[0m...
+[    5.719359] systemd[1]: Mounting POSIX Message Queue File System...
+         Mounting [0;1;39mPOSIX Message Queue File System[0m...
+[    5.726061] systemd[1]: Mounting Kernel Debug File System...
+         Mounting [0;1;39mKernel Debug File System[0m...
+[    5.732164] systemd[1]: Mounting Kernel Trace File System...
+         Mounting [0;1;39mKernel Trace File System[0m...
+[    5.739865] systemd[1]: Starting Journal Service...
+         Starting [0;1;39mJournal Service[0m...
+[    5.745978] systemd[1]: Starting Set the console keyboard layout...
+         Starting [0;1;39mSet the console keyboard layout[0m...
+[    5.754100] systemd[1]: Starting Create List of Static Device Nodes...
+         Starting [0;1;39mCreate List of Static Device Nodes[0m...
+[    5.763772] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+         Starting [0;1;39mMonitoring of LVM…meventd or progress polling[0m...
+[    5.780272] systemd[1]: Condition check resulted in LXD - agent being skipped.
+[    5.785666] systemd[1]: Starting Load Kernel Module configfs...
+         Starting [0;1;39mLoad Kernel Module configfs[0m...
+[    5.797547] systemd[1]: Starting Load Kernel Module drm...
+         Starting [0;1;39mLoad Kernel Module drm[0m...
+[    5.806710] systemd[1]: Starting Load Kernel Module efi_pstore...
+         Starting [0;1;39mLoad Kernel Module efi_pstore[0m...
+[    5.819364] systemd[1]: Starting Load Kernel Module fuse...
+         Starting [0;1;39mLoad Kernel Module fuse[0m...
+[    5.826211] systemd[1]: Condition check resulted in OpenVSwitch configuration for cleanup being skipped.
+[    5.833094] systemd[1]: Starting File System Check on Root Device...
+         Starting [0;1;39mFile System Check on Root Device[0m...
+[    5.846142] systemd[1]: Starting Load Kernel Modules...
+         Starting [0;1;39mLoad Kernel Modules[0m...
+[    5.856520] systemd[1]: Starting Coldplug All udev Devices...
+         Starting [0;1;39mColdplug All udev Devices[0m...
+[    5.863530] systemd[1]: Started Journal Service.
+[[0;32m  OK  [0m] Started [0;1;39mJournal Service[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mHuge Pages File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mPOSIX Message Queue File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Debug File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Trace File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate List of Static Device Nodes[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mMonitoring of LVM… dmeventd or progress polling[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module configfs[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module drm[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module efi_pstore[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module fuse[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Modules[0m.
+         Mounting [0;1;39mFUSE Control File System[0m...
+         Mounting [0;1;39mKernel Configuration File System[0m...
+[[0;32m  OK  [0m] Started [0;1;39mFile System Check Daemon to report status[0m.
+         Starting [0;1;39mApply Kernel Variables[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet the console keyboard layout[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on Root Device[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mFUSE Control File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Configuration File System[0m.
+         Starting [0;1;39mRemount Root and Kernel File Systems[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mApply Kernel Variables[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRemount Root and Kernel File Systems[0m.
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+         Starting [0;1;39mFlush Journal to Persistent Storage[0m...
+         Starting [0;1;39mLoad/Save Random Seed[0m...
+         Starting [0;1;39mCreate System Users[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mLoad/Save Random Seed[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate System Users[0m.
+         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mColdplug All udev Devices[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFlush Journal to Persistent Storage[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
+         Starting [0;1;39mRule-based Manage…for Device Events and Files[0m...
+[[0;32m  OK  [0m] Started [0;1;39mDevice-Mapper Multipath Device Controller[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Local File Systems[0m.
+         Mounting [0;1;39mMount unit for core22, revision 2987[0m...
+         Mounting [0;1;39mMount unit for lxd, revision 41283[0m...
+         Mounting [0;1;39mMount unit for snapd, revision 28332[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for core22, revision 2987[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for lxd, revision 41283[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for snapd, revision 28332[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounted snaps[0m.
+[[0;32m  OK  [0m] Started [0;1;39mRule-based Manager for Device Events and Files[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDispatch Password …ts to Console Directory Watch[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Encrypted Volumes[0m.
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/ttyS0[0m.
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/disk/by-label/UEFI[0m.
+         Starting [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mLoad/Save RF …itch Status /dev/rfkill Watch[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m.
+         Mounting [0;1;39m/boot/efi[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39m/boot/efi[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
+         Starting [0;1;39mLoad AppArmor profiles[0m...
+         Starting [0;1;39mSet console font and keymap[0m...
+         Starting [0;1;39mCreate final runt…dir for shutdown pivot root[0m...
+         Starting [0;1;39mTell Plymouth To Write Out Runtime Data[0m...
+         Starting [0;1;39mSet Up Additional Binary Formats[0m...
+         Starting [0;1;39mCreate Volatile Files and Directories[0m...
+         Starting [0;1;39mUncomplicated firewall[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet console font and keymap[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate final runt…e dir for shutdown pivot root[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mTell Plymouth To Write Out Runtime Data[0m.
+         Mounting [0;1;39mArbitrary Executable File Formats File System[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Volatile Files and Directories[0m.
+         Starting [0;1;39mNetwork Time Synchronization[0m...
+         Starting [0;1;39mRecord System Boot/Shutdown in UTMP[0m...
+         Starting [0;1;39mCloud-init: Local Stage (pre-network)[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mArbitrary Executable File Formats File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet Up Additional Binary Formats[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord System Boot/Shutdown in UTMP[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor profiles[0m.
+         Starting [0;1;39mLoad AppArmor pro…managed internally by snapd[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Time Synchronization[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Set[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mUncomplicated firewall[0m.
+[    7.557369] cloud-init[602]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init-local' at Fri, 27 Nov 2026 16:39:58 +0000. Up 7.51 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor pro…s managed internally by snapd[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Local Stage (pre-network)[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Network[0m.
+         Starting [0;1;39mNetwork Configuration[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Configuration[0m.
+         Starting [0;1;39mWait for Network to be Configured[0m...
+         Starting [0;1;39mNetwork Name Resolution[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Name Resolution[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait for Network to be Configured[0m.
+         Starting [0;1;39mCloud-init: Network Stage[0m...
+[   10.549274] cloud-init[638]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init' at Fri, 27 Nov 2026 16:40:01 +0000. Up 10.52 seconds.
+[   10.568777] cloud-init[638]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info++++++++++++++++++++++++++++++++++++++
+[   10.572557] cloud-init[638]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[   10.576149] cloud-init[638]: ci-info: | Device |  Up  |          Address           |      Mask     | Scope  |     Hw-Address    |
+[   10.579807] cloud-init[638]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[   10.583529] cloud-init[638]: ci-info: | enp0s2 | True |         10.0.2.15          | 255.255.255.0 | global | 52:54:00:12:34:56 |
+[   10.587345] cloud-init[638]: ci-info: | enp0s2 | True | fe80::5054:ff:fe12:3456/64 |       .       |  link  | 52:54:00:12:34:56 |
+[   10.591116] cloud-init[638]: ci-info: |   lo   | True |         127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[   10.594984] cloud-init[638]: ci-info: |   lo   | True |          ::1/128           |       .       |  host  |         .         |
+[   10.598782] cloud-init[638]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[   10.602675] cloud-init[638]: ci-info: ++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++
+[   10.606066] cloud-init[638]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[   10.609281] cloud-init[638]: ci-info: | Route | Destination | Gateway  |     Genmask     | Interface | Flags |
+[   10.612766] cloud-init[638]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[   10.616059] cloud-init[638]: ci-info: |   0   |   0.0.0.0   | 10.0.2.2 |     0.0.0.0     |   enp0s2  |   UG  |
+[   10.619386] cloud-init[638]: ci-info: |   1   |   10.0.2.0  | 0.0.0.0  |  255.255.255.0  |   enp0s2  |   U   |
+[   10.622625] cloud-init[638]: ci-info: |   2   |   10.0.2.2  | 0.0.0.0  | 255.255.255.255 |   enp0s2  |   UH  |
+[   10.626038] cloud-init[638]: ci-info: |   3   |   10.0.2.3  | 0.0.0.0  | 255.255.255.255 |   enp0s2  |   UH  |
+[   10.629389] cloud-init[638]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[   10.632684] cloud-init[638]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[   10.635450] cloud-init[638]: ci-info: +-------+-------------+---------+-----------+-------+
+[   10.638043] cloud-init[638]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[   10.640606] cloud-init[638]: ci-info: +-------+-------------+---------+-----------+-------+
+[   10.643240] cloud-init[638]: ci-info: |   1   |  fe80::/64  |    ::   |   enp0s2  |   U   |
+[   10.646012] cloud-init[638]: ci-info: |   3   |    local    |    ::   |   enp0s2  |   U   |
+[   10.648667] cloud-init[638]: ci-info: |   4   |  multicast  |    ::   |   enp0s2  |   U   |
+[   10.651441] cloud-init[638]: ci-info: +-------+-------------+---------+-----------+-------+
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Network Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-config availability[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork is Online[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt download activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt upgrade and clean activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily dpkg database backup timer[0m.
+[[0;32m  OK  [0m] Started [0;1;39mPeriodic ext4 Onli…ata Check for All Filesystems[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDiscard unused blocks once a week[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily rotation of log files[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily man-db regeneration[0m.
+[[0;32m  OK  [0m] Started [0;1;39mMessage of the Day[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily Cleanup of Temporary Directories[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDownload data for …ailed at package install time[0m.
+[[0;32m  OK  [0m] Started [0;1;39mCheck to see wheth…w version of Ubuntu available[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPath Units[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mTimer Units[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mcloud-init hotplug hook socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mOpen-iSCSI iscsid Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket unix for snap application lxd.daemon[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket unix f…p application lxd.user-daemon[0m.
+         Starting [0;1;39mSocket activation for snappy daemon[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mUUID daemon activation socket[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Remote File Systems[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mRemote File Systems[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mAvailability of block devices[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket activation for snappy daemon[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSocket Units[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
+         Starting [0;1;39mLSB: automatic crash report generation[0m...
+         Starting [0;1;39mcontainerd container runtime[0m...
+[[0;32m  OK  [0m] Started [0;1;39mRegular background program processing daemon[0m.
+[[0;32m  OK  [0m] Started [0;1;39mD-Bus System Message Bus[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSave initial kernel messages after boot[0m.
+         Starting [0;1;39mRemove Stale Onli…t4 Metadata Check Snapshots[0m...
+         Starting [0;1;39mRecord successful boot for GRUB[0m...
+[[0;32m  OK  [0m] Started [0;1;39mirqbalance daemon[0m.
+         Starting [0;1;39mDispatcher daemon for systemd-networkd[0m...
+         Starting [0;1;39mSystem Logging Service[0m...
+         Starting [0;1;39mService for snap application lxd.activate[0m...
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Logins[0m.
+         Starting [0;1;39mWait until snapd is fully seeded[0m...
+         Starting [0;1;39mSnap Daemon[0m...
+         Starting [0;1;39mOpenBSD Secure Shell server[0m...
+         Starting [0;1;39mUser Login Management[0m...
+         Starting [0;1;39mPermit User Sessions[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mRemove Stale Onli…ext4 Metadata Check Snapshots[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSystem Logging Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord successful boot for GRUB[0m.
+         Starting [0;1;39mGRUB failed boot detection[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mPermit User Sessions[0m.
+         Starting [0;1;39mHold until boot process finishes up[0m...
+         Starting [0;1;39mTerminate Plymouth Boot Screen[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mHold until boot process finishes up[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSerial Getty on ttyS0[0m.
+         Starting [0;1;39mSet console scheme[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mTerminate Plymouth Boot Screen[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mGRUB failed boot detection[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet console scheme[0m.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/getty[0m.
+[[0;32m  OK  [0m] Started [0;1;39mGetty on tty1[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLogin Prompts[0m.
+[[0;32m  OK  [0m] Started [0;1;39mLSB: automatic crash report generation[0m.
+[[0;32m  OK  [0m] Started [0;1;39mOpenBSD Secure Shell server[0m.
+[[0;32m  OK  [0m] Started [0;1;39mUser Login Management[0m.
+[[0;32m  OK  [0m] Started [0;1;39mUnattended Upgrades Shutdown[0m.
+[   11.857532] overlayfs: idmapped layers are currently not supported
+[[0;32m  OK  [0m] Started [0;1;39mDispatcher daemon for systemd-networkd[0m.
+[[0;32m  OK  [0m] Started [0;1;39mcontainerd container runtime[0m.
+[[0;32m  OK  [0m] Started [0;1;39mVeloOS single-host container service[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSnap Daemon[0m.
+         Starting [0;1;39mTime & Date Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mTime & Date Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait until snapd is fully seeded[0m.
+         Starting [0;1;39mCloud-init: Config Stage[0m...
+[   13.242585] cloud-init[918]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:config' at Fri, 27 Nov 2026 16:40:04 +0000. Up 13.16 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mService for snap application lxd.activate[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mMulti-User System[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mGraphical Interface[0m.
+         Starting [0;1;39mRecord Runlevel Change in UTMP[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mRecord Runlevel Change in UTMP[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Config Stage[0m.
+         Starting [0;1;39mCloud-init: Final Stage[0m...
+[   13.885767] cloud-init[935]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:final' at Fri, 27 Nov 2026 16:40:05 +0000. Up 13.82 seconds.
+[   13.929787] cloud-init[935]: Cloud-init v. 26.1-0ubuntu1~22.04.1 finished at Fri, 27 Nov 2026 16:40:05 +0000. Datasource DataSourceNoCloud [seed=/dev/vdb].  Up 13.92 seconds
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Final Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-init target[0m.
+
+Ubuntu 22.04.5 LTS veloos-ubuntu-22 ttyS0
+
+veloos-ubuntu-22 login: 

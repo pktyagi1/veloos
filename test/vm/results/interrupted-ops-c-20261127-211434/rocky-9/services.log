@@ -1,0 +1,575 @@
+Nov 27 15:45:47 localhost systemd[1]: Starting containerd container runtime...
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.295673923Z" level=info msg="starting containerd" revision=dea7da592f5d1d2b7755e3a161be07f43fad8f75 version=v2.2.1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.307838338Z" level=info msg="loading plugin" id=io.containerd.content.v1.content type=io.containerd.content.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.307940900Z" level=info msg="loading plugin" id=io.containerd.image-verifier.v1.bindir type=io.containerd.image-verifier.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.307957048Z" level=info msg="loading plugin" id=io.containerd.internal.v1.opt type=io.containerd.internal.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308159619Z" level=info msg="loading plugin" id=io.containerd.warning.v1.deprecations type=io.containerd.warning.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308177000Z" level=info msg="loading plugin" id=io.containerd.mount-handler.v1.erofs type=io.containerd.mount-handler.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308189913Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.blockfile type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308255981Z" level=info msg="skip loading plugin" error="no scratch file generator: skip plugin" id=io.containerd.snapshotter.v1.blockfile type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308275205Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.btrfs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308595856Z" level=info msg="skip loading plugin" error="path /var/lib/containerd/io.containerd.snapshotter.v1.btrfs (xfs) must be a btrfs filesystem to be used with the btrfs snapshotter: skip plugin" id=io.containerd.snapshotter.v1.btrfs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308625248Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.devmapper type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308641346Z" level=info msg="skip loading plugin" error="devmapper not configured: skip plugin" id=io.containerd.snapshotter.v1.devmapper type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308650733Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.erofs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.308954884Z" level=info msg="skip loading plugin" error="EROFS unsupported, please `modprobe erofs`: skip plugin" id=io.containerd.snapshotter.v1.erofs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.309026421Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.native type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.309378448Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.overlayfs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.323150423Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.zfs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.323261130Z" level=info msg="skip loading plugin" error="lstat /var/lib/containerd/io.containerd.snapshotter.v1.zfs: no such file or directory: skip plugin" id=io.containerd.snapshotter.v1.zfs type=io.containerd.snapshotter.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.323300109Z" level=info msg="loading plugin" id=io.containerd.event.v1.exchange type=io.containerd.event.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.323389358Z" level=info msg="loading plugin" id=io.containerd.monitor.task.v1.cgroups type=io.containerd.monitor.task.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.324178703Z" level=info msg="loading plugin" id=io.containerd.metadata.v1.bolt type=io.containerd.metadata.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.324331916Z" level=info msg="metadata content store policy set" policy=shared
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.329886819Z" level=info msg="loading plugin" id=io.containerd.gc.v1.scheduler type=io.containerd.gc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.329990294Z" level=info msg="loading plugin" id=io.containerd.nri.v1.nri type=io.containerd.nri.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330051573Z" level=info msg="built-in NRI default validator is disabled"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330062622Z" level=info msg="runtime interface created"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330074514Z" level=info msg="created NRI interface"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330089430Z" level=info msg="loading plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330189729Z" level=info msg="skip loading plugin" error="failed to check mkfs.erofs availability: failed to run mkfs.erofs --help: exec: \"mkfs.erofs\": executable file not found in $PATH: skip plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330756467Z" level=info msg="loading plugin" id=io.containerd.differ.v1.walking type=io.containerd.differ.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330805263Z" level=info msg="loading plugin" id=io.containerd.lease.v1.manager type=io.containerd.lease.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.330823567Z" level=info msg="loading plugin" id=io.containerd.mount-manager.v1.bolt type=io.containerd.mount-manager.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331105447Z" level=info msg="loading plugin" id=io.containerd.service.v1.containers-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331137194Z" level=info msg="loading plugin" id=io.containerd.service.v1.content-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331168329Z" level=info msg="loading plugin" id=io.containerd.service.v1.diff-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331191972Z" level=info msg="loading plugin" id=io.containerd.service.v1.images-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331208131Z" level=info msg="loading plugin" id=io.containerd.service.v1.introspection-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331225742Z" level=info msg="loading plugin" id=io.containerd.service.v1.namespaces-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331245477Z" level=info msg="loading plugin" id=io.containerd.service.v1.snapshots-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331265412Z" level=info msg="loading plugin" id=io.containerd.shim.v1.manager type=io.containerd.shim.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331281731Z" level=info msg="loading plugin" id=io.containerd.runtime.v2.task type=io.containerd.runtime.v2
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331489581Z" level=info msg="loading plugin" id=io.containerd.service.v1.tasks-service type=io.containerd.service.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331527950Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.containers type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331551541Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.content type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331570406Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.diff type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331585532Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.events type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331599748Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.images type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331621707Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.introspection type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331640400Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.leases type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331656518Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.mounts type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331670263Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.namespaces type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331705897Z" level=info msg="loading plugin" id=io.containerd.sandbox.store.v1.local type=io.containerd.sandbox.store.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331730109Z" level=info msg="loading plugin" id=io.containerd.transfer.v1.local type=io.containerd.transfer.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331781581Z" level=info msg="loading plugin" id=io.containerd.cri.v1.images type=io.containerd.cri.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331857386Z" level=info msg="Get image filesystem path \"/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs\" for snapshotter \"overlayfs\""
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331880207Z" level=info msg="Start snapshots syncer"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.331907094Z" level=info msg="loading plugin" id=io.containerd.cri.v1.runtime type=io.containerd.cri.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333034981Z" level=info msg="starting cri plugin" config="{\"containerd\":{\"defaultRuntimeName\":\"runc\",\"runtimes\":{\"runc\":{\"runtimeType\":\"io.containerd.runc.v2\",\"runtimePath\":\"\",\"PodAnnotations\":null,\"ContainerAnnotations\":null,\"options\":{\"BinaryName\":\"\",\"CriuImagePath\":\"\",\"CriuWorkPath\":\"\",\"IoGid\":0,\"IoUid\":0,\"NoNewKeyring\":false,\"Root\":\"\",\"ShimCgroup\":\"\",\"SystemdCgroup\":false},\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"}},\"ignoreBlockIONotEnabledErrors\":false,\"ignoreRdtNotEnabledErrors\":false},\"cni\":{\"binDir\":\"\",\"binDirs\":[\"/opt/cni/bin\"],\"confDir\":\"/etc/cni/net.d\",\"maxConfNum\":1,\"setupSerially\":false,\"confTemplate\":\"\",\"ipPref\":\"\",\"useInternalLoopback\":false},\"enableSelinux\":false,\"selinuxCategoryRange\":1024,\"maxContainerLogLineSize\":16384,\"disableApparmor\":false,\"restrictOOMScoreAdj\":false,\"disableProcMount\":false,\"unsetSeccompProfile\":\"\",\"tolerateMissingHugetlbController\":true,\"disableHugetlbController\":true,\"device_ownership_from_security_context\":false,\"ignoreImageDefinedVolumes\":false,\"netnsMountsUnderStateDir\":false,\"enableUnprivilegedPorts\":true,\"enableUnprivilegedICMP\":true,\"enableCDI\":true,\"cdiSpecDirs\":[\"/etc/cdi\",\"/var/run/cdi\"],\"drainExecSyncIOTimeout\":\"0s\",\"ignoreDeprecationWarnings\":null,\"containerdRootDir\":\"/var/lib/containerd\",\"containerdEndpoint\":\"/run/containerd/containerd.sock\",\"rootDir\":\"/var/lib/containerd/io.containerd.grpc.v1.cri\",\"stateDir\":\"/run/containerd/io.containerd.grpc.v1.cri\"}"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333330768Z" level=info msg="loading plugin" id=io.containerd.podsandbox.controller.v1.podsandbox type=io.containerd.podsandbox.controller.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333770329Z" level=info msg="loading plugin" id=io.containerd.sandbox.controller.v1.shim type=io.containerd.sandbox.controller.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333909086Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandbox-controllers type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333941164Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandboxes type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333954758Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.snapshots type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333965758Z" level=info msg="loading plugin" id=io.containerd.streaming.v1.manager type=io.containerd.streaming.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333985413Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.streaming type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.333997605Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.tasks type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334009435Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.transfer type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334022378Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.version type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334033768Z" level=info msg="loading plugin" id=io.containerd.monitor.container.v1.restart type=io.containerd.monitor.container.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334079580Z" level=info msg="loading plugin" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334100187Z" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334109694Z" level=info msg="loading plugin" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334119261Z" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334129759Z" level=info msg="loading plugin" id=io.containerd.ttrpc.v1.otelttrpc type=io.containerd.ttrpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334140108Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.healthcheck type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334152710Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.cri type=io.containerd.grpc.v1
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334161716Z" level=info msg="Connect containerd service"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.334190497Z" level=info msg="using experimental NRI integration - disable nri plugin to prevent this"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.335225318Z" level=error msg="failed to load cni during init, please check CRI plugin status before setting up network for pods" error="cni config load failed: no network config found in /etc/cni/net.d: cni plugin not initialized: failed to load cni config"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.361699515Z" level=info msg="Start subscribing containerd event"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362014586Z" level=info msg="Start recovering state"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362324147Z" level=info msg="Start event monitor"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362413796Z" level=info msg="Start cni network conf syncer for default"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362537897Z" level=info msg="Start streaming server"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362423733Z" level=info msg=serving... address=/run/containerd/containerd.sock.ttrpc
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362756045Z" level=info msg=serving... address=/run/containerd/containerd.sock
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362633387Z" level=info msg="Registered namespace \"k8s.io\" with NRI"
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362802137Z" level=info msg="runtime interface starting up..."
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362808819Z" level=info msg="starting plugins..."
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.362831980Z" level=info msg="Synchronizing NRI (plugin) with current runtime state"
+Nov 27 15:45:47 localhost systemd[1]: Started containerd container runtime.
+Nov 27 15:45:47 localhost containerd[15898]: time="2026-11-27T15:45:47.367133494Z" level=info msg="containerd successfully booted in 0.072230s"
+Nov 27 15:45:49 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:45:49 localhost velod[16166]: {"time":"2026-11-27T15:45:49.554491276Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:45:56 localhost containerd[15898]: time="2026-11-27T15:45:56.481304758Z" level=info msg="connecting to shim matrix-keepalive" address="unix:///run/containerd/s/249f166cc7771165b5af8a5876fba61f09003db2b0d88d0367bfb09558c40fa2" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:29 localhost containerd[15898]: time="2026-11-27T15:46:29.820524009Z" level=info msg="connecting to shim fp-test-1" address="unix:///run/containerd/s/dc681c958ebfae675a48782c19a9e9697bcce4698ba998862ff6fa5c5f33c693" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:31 localhost containerd[15898]: time="2026-11-27T15:46:31.413906799Z" level=info msg="connecting to shim fp-test-2" address="unix:///run/containerd/s/e704ca6925b44889561af05f030fdd1701d22f7f83d2a345ded5421075a5cdb8" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:32 localhost containerd[15898]: time="2026-11-27T15:46:32.994748112Z" level=info msg="connecting to shim fp-test-3" address="unix:///run/containerd/s/53aa1fd67ff3178b04af2273d8ad42046b736f0cb48860d40ec8330544fa43f3" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:34 localhost containerd[15898]: time="2026-11-27T15:46:34.541030736Z" level=info msg="connecting to shim fp-test-4" address="unix:///run/containerd/s/b825ad00f91900b635e466520ff7669dd8f794a0f5ccdf22b92fc9add5e4d29f" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:36 localhost containerd[15898]: time="2026-11-27T15:46:36.187222029Z" level=info msg="connecting to shim fp-test-5" address="unix:///run/containerd/s/da2a8f7026751a26722235ea0de2f7dfa3762629acbf557e012ea2446cb33a5e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:37 localhost containerd[15898]: time="2026-11-27T15:46:37.714238610Z" level=info msg="connecting to shim fp-test-6" address="unix:///run/containerd/s/787c202ebcca1aef7066c8b72774f63f038682ab9b2306f9932cc27b369766ee" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:39 localhost containerd[15898]: time="2026-11-27T15:46:39.347951873Z" level=info msg="connecting to shim fp-test-7" address="unix:///run/containerd/s/683bc3312330996fe57f637b9004d24bbd3d149185c864287a948c097cad5805" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:41 localhost containerd[15898]: time="2026-11-27T15:46:41.040047066Z" level=info msg="connecting to shim fp-test-8" address="unix:///run/containerd/s/2fb03983f6eb886573ad2c21a3007245b7784a13741a6a3bcd909e5db4c87cd3" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:42 localhost containerd[15898]: time="2026-11-27T15:46:42.617164963Z" level=info msg="connecting to shim fp-test-9" address="unix:///run/containerd/s/1d35eac8e954b18de627203d35e5f92d6ecc532aa7a4449693ee82df88cb715c" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:46:44 localhost containerd[15898]: time="2026-11-27T15:46:44.237464087Z" level=info msg="connecting to shim fp-test-10" address="unix:///run/containerd/s/c631afd55ea6b51d8caf607b8f5dfcabb2c21bf5c7426489f905a3fef4fee903" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:47:24 localhost containerd[15898]: time="2026-11-27T15:47:24.549272385Z" level=info msg="shim disconnected" id=fp-test-1 namespace=veloos
+Nov 27 15:47:24 localhost containerd[15898]: time="2026-11-27T15:47:24.549459837Z" level=info msg="cleaning up after shim disconnected" id=fp-test-1 namespace=veloos
+Nov 27 15:47:24 localhost containerd[15898]: time="2026-11-27T15:47:24.549469105Z" level=info msg="cleaning up dead shim" id=fp-test-1 namespace=veloos
+Nov 27 15:47:34 localhost containerd[15898]: time="2026-11-27T15:47:34.662373580Z" level=info msg="shim disconnected" id=fp-test-2 namespace=veloos
+Nov 27 15:47:34 localhost containerd[15898]: time="2026-11-27T15:47:34.662400250Z" level=info msg="cleaning up after shim disconnected" id=fp-test-2 namespace=veloos
+Nov 27 15:47:34 localhost containerd[15898]: time="2026-11-27T15:47:34.662407473Z" level=info msg="cleaning up dead shim" id=fp-test-2 namespace=veloos
+Nov 27 15:47:44 localhost containerd[15898]: time="2026-11-27T15:47:44.755660403Z" level=info msg="shim disconnected" id=fp-test-3 namespace=veloos
+Nov 27 15:47:44 localhost containerd[15898]: time="2026-11-27T15:47:44.755707682Z" level=info msg="cleaning up after shim disconnected" id=fp-test-3 namespace=veloos
+Nov 27 15:47:44 localhost containerd[15898]: time="2026-11-27T15:47:44.755717551Z" level=info msg="cleaning up dead shim" id=fp-test-3 namespace=veloos
+Nov 27 15:47:54 localhost containerd[15898]: time="2026-11-27T15:47:54.861300390Z" level=info msg="shim disconnected" id=fp-test-4 namespace=veloos
+Nov 27 15:47:54 localhost containerd[15898]: time="2026-11-27T15:47:54.861750617Z" level=info msg="cleaning up after shim disconnected" id=fp-test-4 namespace=veloos
+Nov 27 15:47:54 localhost containerd[15898]: time="2026-11-27T15:47:54.861805179Z" level=info msg="cleaning up dead shim" id=fp-test-4 namespace=veloos
+Nov 27 15:48:04 localhost containerd[15898]: time="2026-11-27T15:48:04.948351703Z" level=info msg="shim disconnected" id=fp-test-5 namespace=veloos
+Nov 27 15:48:04 localhost containerd[15898]: time="2026-11-27T15:48:04.948385175Z" level=info msg="cleaning up after shim disconnected" id=fp-test-5 namespace=veloos
+Nov 27 15:48:04 localhost containerd[15898]: time="2026-11-27T15:48:04.948395294Z" level=info msg="cleaning up dead shim" id=fp-test-5 namespace=veloos
+Nov 27 15:48:15 localhost containerd[15898]: time="2026-11-27T15:48:15.055378370Z" level=info msg="shim disconnected" id=fp-test-6 namespace=veloos
+Nov 27 15:48:15 localhost containerd[15898]: time="2026-11-27T15:48:15.056205479Z" level=info msg="cleaning up after shim disconnected" id=fp-test-6 namespace=veloos
+Nov 27 15:48:15 localhost containerd[15898]: time="2026-11-27T15:48:15.056221689Z" level=info msg="cleaning up dead shim" id=fp-test-6 namespace=veloos
+Nov 27 15:48:25 localhost containerd[15898]: time="2026-11-27T15:48:25.149011466Z" level=info msg="shim disconnected" id=fp-test-7 namespace=veloos
+Nov 27 15:48:25 localhost containerd[15898]: time="2026-11-27T15:48:25.149547787Z" level=info msg="cleaning up after shim disconnected" id=fp-test-7 namespace=veloos
+Nov 27 15:48:25 localhost containerd[15898]: time="2026-11-27T15:48:25.149618170Z" level=info msg="cleaning up dead shim" id=fp-test-7 namespace=veloos
+Nov 27 15:48:35 localhost containerd[15898]: time="2026-11-27T15:48:35.237872787Z" level=info msg="shim disconnected" id=fp-test-8 namespace=veloos
+Nov 27 15:48:35 localhost containerd[15898]: time="2026-11-27T15:48:35.238367931Z" level=info msg="cleaning up after shim disconnected" id=fp-test-8 namespace=veloos
+Nov 27 15:48:35 localhost containerd[15898]: time="2026-11-27T15:48:35.238455224Z" level=info msg="cleaning up dead shim" id=fp-test-8 namespace=veloos
+Nov 27 15:48:45 localhost containerd[15898]: time="2026-11-27T15:48:45.355817853Z" level=info msg="shim disconnected" id=fp-test-9 namespace=veloos
+Nov 27 15:48:45 localhost containerd[15898]: time="2026-11-27T15:48:45.355849924Z" level=info msg="cleaning up after shim disconnected" id=fp-test-9 namespace=veloos
+Nov 27 15:48:45 localhost containerd[15898]: time="2026-11-27T15:48:45.355859592Z" level=info msg="cleaning up dead shim" id=fp-test-9 namespace=veloos
+Nov 27 15:48:55 localhost containerd[15898]: time="2026-11-27T15:48:55.435780414Z" level=info msg="shim disconnected" id=fp-test-10 namespace=veloos
+Nov 27 15:48:55 localhost containerd[15898]: time="2026-11-27T15:48:55.435813236Z" level=info msg="cleaning up after shim disconnected" id=fp-test-10 namespace=veloos
+Nov 27 15:48:55 localhost containerd[15898]: time="2026-11-27T15:48:55.435820209Z" level=info msg="cleaning up dead shim" id=fp-test-10 namespace=veloos
+Nov 27 15:48:55 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:48:55 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:48:55 localhost systemd[1]: velod.service: Consumed 1.288s CPU time, 83.1M memory peak.
+Nov 27 15:49:00 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 1.
+Nov 27 15:49:00 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:00 localhost systemd[1]: velod.service: Consumed 1.288s CPU time, 83.1M memory peak.
+Nov 27 15:49:00 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:00 localhost velod[17572]: {"time":"2026-11-27T15:49:00.569066797Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:01 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:49:01 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:49:06 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 2.
+Nov 27 15:49:06 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:06 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:06 localhost velod[17660]: {"time":"2026-11-27T15:49:06.105045784Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:07 localhost containerd[15898]: time="2026-11-27T15:49:07.973362039Z" level=info msg="connecting to shim int-run" address="unix:///run/containerd/s/684a4a3e3fd9d55d16e65d98b7d445da7e4f124ed0ad597a25250807c2a7d26d" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:49:09 localhost containerd[15898]: time="2026-11-27T15:49:09.154515735Z" level=info msg="shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:09 localhost containerd[15898]: time="2026-11-27T15:49:09.155398479Z" level=info msg="cleaning up after shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:09 localhost containerd[15898]: time="2026-11-27T15:49:09.155421522Z" level=info msg="cleaning up dead shim" id=int-run namespace=veloos
+Nov 27 15:49:09 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:49:09 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:49:14 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 3.
+Nov 27 15:49:14 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:14 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:14 localhost velod[17858]: {"time":"2026-11-27T15:49:14.481727056Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:16 localhost containerd[15898]: time="2026-11-27T15:49:16.321739920Z" level=info msg="connecting to shim int-run" address="unix:///run/containerd/s/684a4a3e3fd9d55d16e65d98b7d445da7e4f124ed0ad597a25250807c2a7d26d" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:49:17 localhost containerd[15898]: time="2026-11-27T15:49:17.471205151Z" level=info msg="shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:17 localhost containerd[15898]: time="2026-11-27T15:49:17.471246548Z" level=info msg="cleaning up after shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:17 localhost containerd[15898]: time="2026-11-27T15:49:17.471257258Z" level=info msg="cleaning up dead shim" id=int-run namespace=veloos
+Nov 27 15:49:17 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:49:17 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:49:22 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 4.
+Nov 27 15:49:22 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:22 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:22 localhost velod[18058]: {"time":"2026-11-27T15:49:22.949118318Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:24 localhost containerd[15898]: time="2026-11-27T15:49:24.829316121Z" level=info msg="connecting to shim int-run" address="unix:///run/containerd/s/684a4a3e3fd9d55d16e65d98b7d445da7e4f124ed0ad597a25250807c2a7d26d" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:49:25 localhost containerd[15898]: time="2026-11-27T15:49:25.981129413Z" level=info msg="shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:25 localhost containerd[15898]: time="2026-11-27T15:49:25.981161282Z" level=info msg="cleaning up after shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:25 localhost containerd[15898]: time="2026-11-27T15:49:25.981171582Z" level=info msg="cleaning up dead shim" id=int-run namespace=veloos
+Nov 27 15:49:26 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:49:26 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:49:31 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 5.
+Nov 27 15:49:31 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:31 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:31 localhost velod[18259]: {"time":"2026-11-27T15:49:31.711590006Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:33 localhost containerd[15898]: time="2026-11-27T15:49:33.527962276Z" level=info msg="connecting to shim int-run" address="unix:///run/containerd/s/684a4a3e3fd9d55d16e65d98b7d445da7e4f124ed0ad597a25250807c2a7d26d" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:49:34 localhost containerd[15898]: time="2026-11-27T15:49:34.690311476Z" level=info msg="shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:34 localhost containerd[15898]: time="2026-11-27T15:49:34.690341713Z" level=info msg="cleaning up after shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:34 localhost containerd[15898]: time="2026-11-27T15:49:34.690350229Z" level=info msg="cleaning up dead shim" id=int-run namespace=veloos
+Nov 27 15:49:35 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:49:35 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:49:41 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 6.
+Nov 27 15:49:41 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:41 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:41 localhost velod[18461]: {"time":"2026-11-27T15:49:41.056425969Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:42 localhost containerd[15898]: time="2026-11-27T15:49:42.964771506Z" level=info msg="connecting to shim int-run" address="unix:///run/containerd/s/684a4a3e3fd9d55d16e65d98b7d445da7e4f124ed0ad597a25250807c2a7d26d" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:49:44 localhost containerd[15898]: time="2026-11-27T15:49:44.103227888Z" level=info msg="shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:44 localhost containerd[15898]: time="2026-11-27T15:49:44.103255680Z" level=info msg="cleaning up after shim disconnected" id=int-run namespace=veloos
+Nov 27 15:49:44 localhost containerd[15898]: time="2026-11-27T15:49:44.103263264Z" level=info msg="cleaning up dead shim" id=int-run namespace=veloos
+Nov 27 15:49:45 localhost containerd[15898]: time="2026-11-27T15:49:45.598614846Z" level=info msg="connecting to shim int-stop" address="unix:///run/containerd/s/b458798bf3bfe21bffcf00c402bcd083784ebef24ca88c62ea6166621c0fbcae" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:49:46 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:49:46 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:49:51 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 7.
+Nov 27 15:49:51 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:49:51 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:49:51 localhost velod[18739]: {"time":"2026-11-27T15:49:51.309182918Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:49:53 localhost velod[18739]: {"time":"2026-11-27T15:49:53.524813618Z","level":"WARN","msg":"request failed","method":"POST","path":"/api/v1/containers/int-stop/start","status":409,"error":"failed precondition: container already has an active task"}
+Nov 27 15:50:03 localhost containerd[15898]: time="2026-11-27T15:50:03.570897985Z" level=error msg="ttrpc: received message on inactive stream" stream=21
+Nov 27 15:50:03 localhost containerd[15898]: time="2026-11-27T15:50:03.596324311Z" level=info msg="shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:03 localhost containerd[15898]: time="2026-11-27T15:50:03.596630844Z" level=info msg="cleaning up after shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:03 localhost containerd[15898]: time="2026-11-27T15:50:03.596741932Z" level=info msg="cleaning up dead shim" id=int-stop namespace=veloos
+Nov 27 15:50:05 localhost containerd[15898]: time="2026-11-27T15:50:05.292348314Z" level=info msg="connecting to shim int-stop" address="unix:///run/containerd/s/b458798bf3bfe21bffcf00c402bcd083784ebef24ca88c62ea6166621c0fbcae" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:50:06 localhost containerd[15898]: time="2026-11-27T15:50:06.439032651Z" level=info msg="shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:06 localhost containerd[15898]: time="2026-11-27T15:50:06.439572211Z" level=info msg="cleaning up after shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:06 localhost containerd[15898]: time="2026-11-27T15:50:06.439588821Z" level=info msg="cleaning up dead shim" id=int-stop namespace=veloos
+Nov 27 15:50:08 localhost containerd[15898]: time="2026-11-27T15:50:08.046726568Z" level=info msg="connecting to shim int-stop" address="unix:///run/containerd/s/b458798bf3bfe21bffcf00c402bcd083784ebef24ca88c62ea6166621c0fbcae" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:50:11 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:50:11 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:50:16 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 8.
+Nov 27 15:50:16 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:50:16 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:50:16 localhost velod[19092]: {"time":"2026-11-27T15:50:16.293636788Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:50:18 localhost velod[19092]: {"time":"2026-11-27T15:50:18.531073553Z","level":"WARN","msg":"request failed","method":"POST","path":"/api/v1/containers/int-stop/start","status":409,"error":"failed precondition: container already has an active task"}
+Nov 27 15:50:28 localhost containerd[15898]: time="2026-11-27T15:50:28.581312246Z" level=error msg="ttrpc: received message on inactive stream" stream=21
+Nov 27 15:50:28 localhost containerd[15898]: time="2026-11-27T15:50:28.607994178Z" level=info msg="shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:28 localhost containerd[15898]: time="2026-11-27T15:50:28.608583280Z" level=info msg="cleaning up after shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:28 localhost containerd[15898]: time="2026-11-27T15:50:28.608609970Z" level=info msg="cleaning up dead shim" id=int-stop namespace=veloos
+Nov 27 15:50:30 localhost containerd[15898]: time="2026-11-27T15:50:30.337135386Z" level=info msg="connecting to shim int-stop" address="unix:///run/containerd/s/b458798bf3bfe21bffcf00c402bcd083784ebef24ca88c62ea6166621c0fbcae" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:50:31 localhost containerd[15898]: time="2026-11-27T15:50:31.507836177Z" level=info msg="shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:31 localhost containerd[15898]: time="2026-11-27T15:50:31.507882012Z" level=info msg="cleaning up after shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:31 localhost containerd[15898]: time="2026-11-27T15:50:31.507898593Z" level=info msg="cleaning up dead shim" id=int-stop namespace=veloos
+Nov 27 15:50:33 localhost containerd[15898]: time="2026-11-27T15:50:33.202290437Z" level=info msg="connecting to shim int-stop" address="unix:///run/containerd/s/b458798bf3bfe21bffcf00c402bcd083784ebef24ca88c62ea6166621c0fbcae" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:50:40 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:50:40 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:50:45 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 9.
+Nov 27 15:50:45 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:50:45 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:50:45 localhost velod[19431]: {"time":"2026-11-27T15:50:45.464545583Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:50:45 localhost velod[19431]: {"time":"2026-11-27T15:50:45.701428507Z","level":"WARN","msg":"request failed","method":"POST","path":"/api/v1/containers/int-stop/start","status":409,"error":"failed precondition: container already has an active task"}
+Nov 27 15:50:55 localhost containerd[15898]: time="2026-11-27T15:50:55.744504148Z" level=error msg="ttrpc: received message on inactive stream" stream=21
+Nov 27 15:50:55 localhost containerd[15898]: time="2026-11-27T15:50:55.769190599Z" level=info msg="shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:55 localhost containerd[15898]: time="2026-11-27T15:50:55.769254307Z" level=info msg="cleaning up after shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:55 localhost containerd[15898]: time="2026-11-27T15:50:55.769268303Z" level=info msg="cleaning up dead shim" id=int-stop namespace=veloos
+Nov 27 15:50:57 localhost containerd[15898]: time="2026-11-27T15:50:57.494522626Z" level=info msg="connecting to shim int-stop" address="unix:///run/containerd/s/b458798bf3bfe21bffcf00c402bcd083784ebef24ca88c62ea6166621c0fbcae" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:50:58 localhost containerd[15898]: time="2026-11-27T15:50:58.620951640Z" level=info msg="shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:58 localhost containerd[15898]: time="2026-11-27T15:50:58.620982538Z" level=info msg="cleaning up after shim disconnected" id=int-stop namespace=veloos
+Nov 27 15:50:58 localhost containerd[15898]: time="2026-11-27T15:50:58.620990723Z" level=info msg="cleaning up dead shim" id=int-stop namespace=veloos
+Nov 27 15:51:00 localhost containerd[15898]: time="2026-11-27T15:51:00.149087177Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:00 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:51:00 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:51:01 localhost containerd[15898]: time="2026-11-27T15:51:01.250851402Z" level=error msg="ttrpc: received message on inactive stream" stream=23
+Nov 27 15:51:05 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 10.
+Nov 27 15:51:05 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:51:05 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:51:05 localhost velod[19774]: {"time":"2026-11-27T15:51:05.459112025Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:51:05 localhost containerd[15898]: time="2026-11-27T15:51:05.666517130Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:05 localhost containerd[15898]: time="2026-11-27T15:51:05.667428663Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:05 localhost containerd[15898]: time="2026-11-27T15:51:05.667446026Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:05 localhost containerd[15898]: time="2026-11-27T15:51:05.686178546Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:06 localhost containerd[15898]: time="2026-11-27T15:51:06.821418734Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:06 localhost containerd[15898]: time="2026-11-27T15:51:06.821462787Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:06 localhost containerd[15898]: time="2026-11-27T15:51:06.821471662Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:08 localhost containerd[15898]: time="2026-11-27T15:51:08.460849307Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:09 localhost containerd[15898]: time="2026-11-27T15:51:09.581809408Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:09 localhost containerd[15898]: time="2026-11-27T15:51:09.582046291Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:09 localhost containerd[15898]: time="2026-11-27T15:51:09.582055227Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:11 localhost containerd[15898]: time="2026-11-27T15:51:11.241162365Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:11 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:51:11 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:51:12 localhost containerd[15898]: time="2026-11-27T15:51:12.342178831Z" level=error msg="ttrpc: received message on inactive stream" stream=23
+Nov 27 15:51:16 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 11.
+Nov 27 15:51:16 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:51:16 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:51:16 localhost velod[20187]: {"time":"2026-11-27T15:51:16.854481252Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:51:17 localhost containerd[15898]: time="2026-11-27T15:51:17.069394023Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:17 localhost containerd[15898]: time="2026-11-27T15:51:17.070316477Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:17 localhost containerd[15898]: time="2026-11-27T15:51:17.070413589Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:17 localhost containerd[15898]: time="2026-11-27T15:51:17.088286382Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:18 localhost containerd[15898]: time="2026-11-27T15:51:18.224060808Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:18 localhost containerd[15898]: time="2026-11-27T15:51:18.224122644Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:18 localhost containerd[15898]: time="2026-11-27T15:51:18.224134706Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:20 localhost containerd[15898]: time="2026-11-27T15:51:20.136105093Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:21 localhost containerd[15898]: time="2026-11-27T15:51:21.269091687Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:21 localhost containerd[15898]: time="2026-11-27T15:51:21.269651002Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:21 localhost containerd[15898]: time="2026-11-27T15:51:21.269674506Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:23 localhost containerd[15898]: time="2026-11-27T15:51:23.293327274Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:24 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:51:24 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:51:24 localhost containerd[15898]: time="2026-11-27T15:51:24.398513687Z" level=error msg="ttrpc: received message on inactive stream" stream=23
+Nov 27 15:51:29 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 12.
+Nov 27 15:51:29 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:51:29 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:51:29 localhost velod[20601]: {"time":"2026-11-27T15:51:29.305520348Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:51:29 localhost containerd[15898]: time="2026-11-27T15:51:29.532638561Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:29 localhost containerd[15898]: time="2026-11-27T15:51:29.532728209Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:29 localhost containerd[15898]: time="2026-11-27T15:51:29.532741233Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:29 localhost containerd[15898]: time="2026-11-27T15:51:29.554652118Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:30 localhost containerd[15898]: time="2026-11-27T15:51:30.708273001Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:30 localhost containerd[15898]: time="2026-11-27T15:51:30.709160170Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:30 localhost containerd[15898]: time="2026-11-27T15:51:30.709188673Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:32 localhost containerd[15898]: time="2026-11-27T15:51:32.315479494Z" level=info msg="connecting to shim int-restart" address="unix:///run/containerd/s/41a06a8ac681c753ef2e5c58536af7f5a64a6901671a1bb3b9997f8fa6ad790e" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:33 localhost containerd[15898]: time="2026-11-27T15:51:33.449167019Z" level=info msg="shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:33 localhost containerd[15898]: time="2026-11-27T15:51:33.449230678Z" level=info msg="cleaning up after shim disconnected" id=int-restart namespace=veloos
+Nov 27 15:51:33 localhost containerd[15898]: time="2026-11-27T15:51:33.449244083Z" level=info msg="cleaning up dead shim" id=int-restart namespace=veloos
+Nov 27 15:51:34 localhost containerd[15898]: time="2026-11-27T15:51:34.976308272Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:36 localhost containerd[15898]: time="2026-11-27T15:51:36.133718561Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:36 localhost containerd[15898]: time="2026-11-27T15:51:36.133751733Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:36 localhost containerd[15898]: time="2026-11-27T15:51:36.133761350Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:51:36 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:51:36 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:51:41 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 13.
+Nov 27 15:51:41 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:51:41 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:51:41 localhost velod[21041]: {"time":"2026-11-27T15:51:41.27731244Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:51:42 localhost containerd[15898]: time="2026-11-27T15:51:42.911017236Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:44 localhost containerd[15898]: time="2026-11-27T15:51:44.049862568Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:44 localhost containerd[15898]: time="2026-11-27T15:51:44.050203415Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:44 localhost containerd[15898]: time="2026-11-27T15:51:44.050213183Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:51:45 localhost containerd[15898]: time="2026-11-27T15:51:45.717837443Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:46 localhost containerd[15898]: time="2026-11-27T15:51:46.847990980Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:46 localhost containerd[15898]: time="2026-11-27T15:51:46.848050621Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:46 localhost containerd[15898]: time="2026-11-27T15:51:46.848061331Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:51:46 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:51:46 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:51:52 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 14.
+Nov 27 15:51:52 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:51:52 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:51:52 localhost velod[21351]: {"time":"2026-11-27T15:51:52.033140773Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:51:55 localhost containerd[15898]: time="2026-11-27T15:51:55.842137957Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:56 localhost containerd[15898]: time="2026-11-27T15:51:56.971182179Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:56 localhost containerd[15898]: time="2026-11-27T15:51:56.971233855Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:56 localhost containerd[15898]: time="2026-11-27T15:51:56.971246188Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:51:58 localhost containerd[15898]: time="2026-11-27T15:51:58.526804513Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:51:59 localhost containerd[15898]: time="2026-11-27T15:51:59.645855938Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:59 localhost containerd[15898]: time="2026-11-27T15:51:59.645896384Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:51:59 localhost containerd[15898]: time="2026-11-27T15:51:59.645904870Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:51:59 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:51:59 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:52:04 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 15.
+Nov 27 15:52:04 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:52:04 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:52:04 localhost velod[21658]: {"time":"2026-11-27T15:52:04.884399683Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:52:06 localhost containerd[15898]: time="2026-11-27T15:52:06.615530476Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:07 localhost containerd[15898]: time="2026-11-27T15:52:07.753338147Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:52:07 localhost containerd[15898]: time="2026-11-27T15:52:07.753573427Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:52:07 localhost containerd[15898]: time="2026-11-27T15:52:07.753585880Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:52:09 localhost containerd[15898]: time="2026-11-27T15:52:09.220446952Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:10 localhost containerd[15898]: time="2026-11-27T15:52:10.364777531Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:52:10 localhost containerd[15898]: time="2026-11-27T15:52:10.364806475Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:52:10 localhost containerd[15898]: time="2026-11-27T15:52:10.364814571Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:52:10 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:52:10 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:52:15 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 16.
+Nov 27 15:52:15 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:52:15 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:52:15 localhost velod[21963]: {"time":"2026-11-27T15:52:15.694949761Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:52:19 localhost containerd[15898]: time="2026-11-27T15:52:19.431556698Z" level=info msg="connecting to shim int-delete" address="unix:///run/containerd/s/85429fbf5e8f1ba845866b4ac4d3b8d068e4321bde4e22cb61b73d4de830efff" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:20 localhost containerd[15898]: time="2026-11-27T15:52:20.573442225Z" level=info msg="shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:52:20 localhost containerd[15898]: time="2026-11-27T15:52:20.574739251Z" level=info msg="cleaning up after shim disconnected" id=int-delete namespace=veloos
+Nov 27 15:52:20 localhost containerd[15898]: time="2026-11-27T15:52:20.574833687Z" level=info msg="cleaning up dead shim" id=int-delete namespace=veloos
+Nov 27 15:52:20 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:52:20 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:52:25 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 17.
+Nov 27 15:52:25 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:52:25 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:52:25 localhost velod[22177]: {"time":"2026-11-27T15:52:25.714201083Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:52:27 localhost containerd[15898]: time="2026-11-27T15:52:27.511364443Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:28 localhost containerd[15898]: time="2026-11-27T15:52:28.645817079Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:28 localhost containerd[15898]: time="2026-11-27T15:52:28.645982027Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:28 localhost containerd[15898]: time="2026-11-27T15:52:28.645989221Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:52:30 localhost containerd[15898]: time="2026-11-27T15:52:30.275442256Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:31 localhost containerd[15898]: time="2026-11-27T15:52:31.408090258Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:31 localhost containerd[15898]: time="2026-11-27T15:52:31.408120966Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:31 localhost containerd[15898]: time="2026-11-27T15:52:31.408128811Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:52:31 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:52:31 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:52:36 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 18.
+Nov 27 15:52:36 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:52:36 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:52:36 localhost velod[22618]: {"time":"2026-11-27T15:52:36.670369436Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:52:38 localhost containerd[15898]: time="2026-11-27T15:52:38.477471483Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:39 localhost containerd[15898]: time="2026-11-27T15:52:39.610875466Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:39 localhost containerd[15898]: time="2026-11-27T15:52:39.610908668Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:39 localhost containerd[15898]: time="2026-11-27T15:52:39.610916524Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:52:41 localhost containerd[15898]: time="2026-11-27T15:52:41.236119485Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:42 localhost containerd[15898]: time="2026-11-27T15:52:42.362065855Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:42 localhost containerd[15898]: time="2026-11-27T15:52:42.362098897Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:42 localhost containerd[15898]: time="2026-11-27T15:52:42.362108115Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:52:42 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:52:42 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:52:47 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 19.
+Nov 27 15:52:47 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:52:47 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:52:47 localhost velod[23056]: {"time":"2026-11-27T15:52:47.668406333Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:52:49 localhost containerd[15898]: time="2026-11-27T15:52:49.538760899Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:50 localhost containerd[15898]: time="2026-11-27T15:52:50.681078620Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:50 localhost containerd[15898]: time="2026-11-27T15:52:50.681696149Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:50 localhost containerd[15898]: time="2026-11-27T15:52:50.681767745Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:52:52 localhost containerd[15898]: time="2026-11-27T15:52:52.370097026Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:52:53 localhost containerd[15898]: time="2026-11-27T15:52:53.501813341Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:53 localhost containerd[15898]: time="2026-11-27T15:52:53.502877430Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:52:53 localhost containerd[15898]: time="2026-11-27T15:52:53.502907386Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:52:53 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:52:53 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:52:58 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 20.
+Nov 27 15:52:58 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:52:58 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:52:58 localhost velod[23487]: {"time":"2026-11-27T15:52:58.966127389Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:00 localhost containerd[15898]: time="2026-11-27T15:53:00.680492638Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:01 localhost containerd[15898]: time="2026-11-27T15:53:01.822945733Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:01 localhost containerd[15898]: time="2026-11-27T15:53:01.823569099Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:01 localhost containerd[15898]: time="2026-11-27T15:53:01.823585330Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:53:03 localhost containerd[15898]: time="2026-11-27T15:53:03.548877630Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:04 localhost containerd[15898]: time="2026-11-27T15:53:04.681234930Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:04 localhost containerd[15898]: time="2026-11-27T15:53:04.681260878Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:04 localhost containerd[15898]: time="2026-11-27T15:53:04.681275665Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:53:04 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:04 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:53:09 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 21.
+Nov 27 15:53:09 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:53:09 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:53:09 localhost velod[23936]: {"time":"2026-11-27T15:53:09.944604574Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:12 localhost containerd[15898]: time="2026-11-27T15:53:12.248032676Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:13 localhost containerd[15898]: time="2026-11-27T15:53:13.382218639Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:13 localhost containerd[15898]: time="2026-11-27T15:53:13.382250708Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:13 localhost containerd[15898]: time="2026-11-27T15:53:13.382259846Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:53:13 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:13 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:53:18 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 22.
+Nov 27 15:53:18 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:53:18 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:53:18 localhost velod[24217]: {"time":"2026-11-27T15:53:18.658310883Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:20 localhost containerd[15898]: time="2026-11-27T15:53:20.441492324Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:21 localhost containerd[15898]: time="2026-11-27T15:53:21.568530960Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:21 localhost containerd[15898]: time="2026-11-27T15:53:21.569715256Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:21 localhost containerd[15898]: time="2026-11-27T15:53:21.569745633Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:53:21 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:21 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:53:26 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 23.
+Nov 27 15:53:26 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:53:26 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:53:26 localhost velod[24493]: {"time":"2026-11-27T15:53:26.897731207Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:30 localhost containerd[15898]: time="2026-11-27T15:53:30.705115815Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:31 localhost containerd[15898]: time="2026-11-27T15:53:31.838451536Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:31 localhost containerd[15898]: time="2026-11-27T15:53:31.838482173Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:31 localhost containerd[15898]: time="2026-11-27T15:53:31.838490208Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:53:32 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:32 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:53:37 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 24.
+Nov 27 15:53:37 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:53:37 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:53:37 localhost velod[24770]: {"time":"2026-11-27T15:53:37.362538358Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:39 localhost containerd[15898]: time="2026-11-27T15:53:39.291175922Z" level=info msg="connecting to shim int-net-user" address="unix:///run/containerd/s/889d0d5fa1bed04ca83449c9b0e50462a0045d565320531ccd473bdbc9c44e03" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:40 localhost containerd[15898]: time="2026-11-27T15:53:40.426182831Z" level=info msg="shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:40 localhost containerd[15898]: time="2026-11-27T15:53:40.426223567Z" level=info msg="cleaning up after shim disconnected" id=int-net-user namespace=veloos
+Nov 27 15:53:40 localhost containerd[15898]: time="2026-11-27T15:53:40.426232384Z" level=info msg="cleaning up dead shim" id=int-net-user namespace=veloos
+Nov 27 15:53:40 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:40 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:53:45 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 25.
+Nov 27 15:53:45 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:53:45 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:53:45 localhost velod[25037]: {"time":"2026-11-27T15:53:45.718520319Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:47 localhost containerd[15898]: time="2026-11-27T15:53:47.481828065Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:47 localhost containerd[15898]: time="2026-11-27T15:53:47.620562299Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:53:47 localhost containerd[15898]: time="2026-11-27T15:53:47.620609488Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:53:47 localhost containerd[15898]: time="2026-11-27T15:53:47.620618615Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:53:47 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:47 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:53:52 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 26.
+Nov 27 15:53:52 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:53:52 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:53:52 localhost velod[25237]: {"time":"2026-11-27T15:53:52.958502063Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:53:54 localhost containerd[15898]: time="2026-11-27T15:53:54.756333672Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:54 localhost containerd[15898]: time="2026-11-27T15:53:54.879733237Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:53:54 localhost containerd[15898]: time="2026-11-27T15:53:54.879999225Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:53:54 localhost containerd[15898]: time="2026-11-27T15:53:54.880051012Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:53:56 localhost containerd[15898]: time="2026-11-27T15:53:56.480746787Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:53:56 localhost containerd[15898]: time="2026-11-27T15:53:56.613344707Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:53:56 localhost containerd[15898]: time="2026-11-27T15:53:56.613383869Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:53:56 localhost containerd[15898]: time="2026-11-27T15:53:56.613391002Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:53:57 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:53:57 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:54:02 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 27.
+Nov 27 15:54:02 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:54:02 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:54:02 localhost velod[25561]: {"time":"2026-11-27T15:54:02.215490377Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:54:04 localhost containerd[15898]: time="2026-11-27T15:54:04.063555340Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:04 localhost containerd[15898]: time="2026-11-27T15:54:04.181866907Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:04 localhost containerd[15898]: time="2026-11-27T15:54:04.182717079Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:04 localhost containerd[15898]: time="2026-11-27T15:54:04.182734942Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:05 localhost containerd[15898]: time="2026-11-27T15:54:05.924789979Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:06 localhost containerd[15898]: time="2026-11-27T15:54:06.047354206Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:06 localhost containerd[15898]: time="2026-11-27T15:54:06.047497293Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:06 localhost containerd[15898]: time="2026-11-27T15:54:06.047550914Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:07 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:54:07 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:54:12 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 28.
+Nov 27 15:54:12 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:54:12 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:54:12 localhost velod[25885]: {"time":"2026-11-27T15:54:12.194515425Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:54:25 localhost containerd[15898]: time="2026-11-27T15:54:25.995677611Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:26 localhost containerd[15898]: time="2026-11-27T15:54:26.121659273Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:26 localhost containerd[15898]: time="2026-11-27T15:54:26.121710940Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:26 localhost containerd[15898]: time="2026-11-27T15:54:26.121719035Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:27 localhost containerd[15898]: time="2026-11-27T15:54:27.731068244Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:27 localhost containerd[15898]: time="2026-11-27T15:54:27.877631329Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:27 localhost containerd[15898]: time="2026-11-27T15:54:27.877662016Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:27 localhost containerd[15898]: time="2026-11-27T15:54:27.877671654Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:28 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:54:28 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:54:33 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 29.
+Nov 27 15:54:33 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:54:33 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:54:33 localhost velod[26221]: {"time":"2026-11-27T15:54:33.119394253Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:54:34 localhost containerd[15898]: time="2026-11-27T15:54:34.905799058Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:35 localhost containerd[15898]: time="2026-11-27T15:54:35.040432354Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:35 localhost containerd[15898]: time="2026-11-27T15:54:35.040476155Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:35 localhost containerd[15898]: time="2026-11-27T15:54:35.040484531Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:36 localhost containerd[15898]: time="2026-11-27T15:54:36.735126859Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:36 localhost containerd[15898]: time="2026-11-27T15:54:36.860658570Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:36 localhost containerd[15898]: time="2026-11-27T15:54:36.860972837Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:36 localhost containerd[15898]: time="2026-11-27T15:54:36.861055512Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:37 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:54:37 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:54:42 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 30.
+Nov 27 15:54:42 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:54:42 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:54:42 localhost velod[26551]: {"time":"2026-11-27T15:54:42.211267897Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:54:44 localhost containerd[15898]: time="2026-11-27T15:54:44.004513174Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:44 localhost containerd[15898]: time="2026-11-27T15:54:44.144746561Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:44 localhost containerd[15898]: time="2026-11-27T15:54:44.144928742Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:44 localhost containerd[15898]: time="2026-11-27T15:54:44.144981851Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:45 localhost containerd[15898]: time="2026-11-27T15:54:45.735332162Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:45 localhost containerd[15898]: time="2026-11-27T15:54:45.885104652Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:45 localhost containerd[15898]: time="2026-11-27T15:54:45.885172038Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:45 localhost containerd[15898]: time="2026-11-27T15:54:45.885186806Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:46 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:54:46 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:54:51 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 31.
+Nov 27 15:54:51 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:54:51 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:54:51 localhost velod[26889]: {"time":"2026-11-27T15:54:51.573170277Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:54:53 localhost containerd[15898]: time="2026-11-27T15:54:53.319047679Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:53 localhost containerd[15898]: time="2026-11-27T15:54:53.470418140Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:53 localhost containerd[15898]: time="2026-11-27T15:54:53.470775910Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:53 localhost containerd[15898]: time="2026-11-27T15:54:53.470793713Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:55 localhost containerd[15898]: time="2026-11-27T15:54:55.178420243Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:54:55 localhost containerd[15898]: time="2026-11-27T15:54:55.330524037Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:55 localhost containerd[15898]: time="2026-11-27T15:54:55.330755561Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:54:55 localhost containerd[15898]: time="2026-11-27T15:54:55.330765399Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:54:55 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:54:55 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:55:00 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 32.
+Nov 27 15:55:00 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:55:00 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:55:00 localhost velod[27222]: {"time":"2026-11-27T15:55:00.591858384Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:55:02 localhost containerd[15898]: time="2026-11-27T15:55:02.510458961Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:55:02 localhost containerd[15898]: time="2026-11-27T15:55:02.656391104Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:55:02 localhost containerd[15898]: time="2026-11-27T15:55:02.656718787Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:55:02 localhost containerd[15898]: time="2026-11-27T15:55:02.656786374Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:55:02 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:55:02 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:55:07 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 33.
+Nov 27 15:55:07 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:55:07 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:55:07 localhost velod[27428]: {"time":"2026-11-27T15:55:07.964912861Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:55:09 localhost containerd[15898]: time="2026-11-27T15:55:09.814192338Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:55:09 localhost containerd[15898]: time="2026-11-27T15:55:09.961277837Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:55:09 localhost containerd[15898]: time="2026-11-27T15:55:09.961848776Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:55:09 localhost containerd[15898]: time="2026-11-27T15:55:09.961945035Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos
+Nov 27 15:55:10 localhost systemd[1]: velod.service: Main process exited, code=killed, status=9/KILL
+Nov 27 15:55:10 localhost systemd[1]: velod.service: Failed with result 'signal'.
+Nov 27 15:55:15 localhost systemd[1]: velod.service: Scheduled restart job, restart counter is at 34.
+Nov 27 15:55:15 localhost systemd[1]: Stopped VeloOS single-host container service.
+Nov 27 15:55:15 localhost systemd[1]: Started VeloOS single-host container service.
+Nov 27 15:55:15 localhost velod[27634]: {"time":"2026-11-27T15:55:15.462022382Z","level":"INFO","msg":"console listening","data_dir":"/var/lib/veloos","version":"1.0.0","url":"http://127.0.0.1:8080","namespace":"veloos"}
+Nov 27 15:55:17 localhost containerd[15898]: time="2026-11-27T15:55:17.251189138Z" level=info msg="connecting to shim int-vol-user" address="unix:///run/containerd/s/8def4dfbdbada27c802d08a5c695670a38c4a9ecc40fc51e9b2fabee29fab9f0" namespace=veloos protocol=ttrpc version=3
+Nov 27 15:55:17 localhost containerd[15898]: time="2026-11-27T15:55:17.364614286Z" level=info msg="shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:55:17 localhost containerd[15898]: time="2026-11-27T15:55:17.365991694Z" level=info msg="cleaning up after shim disconnected" id=int-vol-user namespace=veloos
+Nov 27 15:55:17 localhost containerd[15898]: time="2026-11-27T15:55:17.366116607Z" level=info msg="cleaning up dead shim" id=int-vol-user namespace=veloos

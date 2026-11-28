@@ -1,0 +1,234 @@
+guest[interrupted-ops]: testing SIGKILL of velod during mutations
+guest[interrupted-ops]: SIGKILL velod 0.05s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.15s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.3s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.6s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 1.2s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.5s into: container stop int-stop
+container stop: int-stop
+container delete: int-stop
+container stop: int-stop
+container delete: int-stop
+guest[interrupted-ops]: SIGKILL velod 3s into: container stop int-stop
+container stop: int-stop
+container delete: int-stop
+container stop: int-stop
+container delete: int-stop
+guest[interrupted-ops]: SIGKILL velod 7s into: container stop int-stop
+container stop: int-stop
+container delete: int-stop
+container stop: int-stop
+container delete: int-stop
+guest[interrupted-ops]: SIGKILL velod 0.1s into: container restart int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-restart
+container delete: int-restart
+guest[interrupted-ops]: SIGKILL velod 0.4s into: container restart int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-restart
+container delete: int-restart
+guest[interrupted-ops]: SIGKILL velod 0.8s into: container restart int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.02s into: container delete int-delete
+container stop: int-delete
+container delete: int-delete
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.05s into: container delete int-delete
+container stop: int-delete
+container delete: int-delete
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.1s into: container delete int-delete
+container stop: int-delete
+container delete: int-delete
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.2s into: container delete int-delete
+container stop: int-delete
+container delete: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.02s into: network create int-net --subnet 10.199.0.0/24
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+guest[interrupted-ops]: SIGKILL velod 0.05s into: network create int-net --subnet 10.199.0.0/24
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+guest[interrupted-ops]: SIGKILL velod 0.1s into: network create int-net --subnet 10.199.0.0/24
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+guest[interrupted-ops]: SIGKILL velod 0.3s into: network create int-net --subnet 10.199.0.0/24
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+guest[interrupted-ops]: SIGKILL velod 0.02s into: network delete int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+guest[interrupted-ops]: SIGKILL velod 0.05s into: network delete int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+guest[interrupted-ops]: SIGKILL velod 0.1s into: network delete int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+network create: int-net
+guest[interrupted-ops]: SIGKILL velod 0.3s into: network delete int-net
+network create: int-net
+container stop: int-net-user
+container delete: int-net-user
+network delete: int-net
+guest[interrupted-ops]: SIGKILL velod 0.05s into: volume create int-vol --size-mib 256
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+guest[interrupted-ops]: SIGKILL velod 0.2s into: volume create int-vol --size-mib 256
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+guest[interrupted-ops]: SIGKILL velod 0.5s into: volume create int-vol --size-mib 256
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+guest[interrupted-ops]: SIGKILL velod 1s into: volume create int-vol --size-mib 256
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: SIGKILL velod 0.02s into: volume resize int-vol --size-mib 512
+guest[interrupted-ops]: volume int-vol after the interruption: ready, 512 MiB
+container delete: int-vol-user
+volume resize: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: SIGKILL velod 0.05s into: volume resize int-vol --size-mib 512
+guest[interrupted-ops]: volume int-vol after the interruption: ready, 512 MiB
+container delete: int-vol-user
+volume resize: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: SIGKILL velod 0.1s into: volume resize int-vol --size-mib 512
+guest[interrupted-ops]: volume int-vol after the interruption: ready, 512 MiB
+container delete: int-vol-user
+volume resize: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: SIGKILL velod 0.2s into: volume resize int-vol --size-mib 512
+guest[interrupted-ops]: volume int-vol after the interruption: ready, 512 MiB
+container delete: int-vol-user
+volume resize: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: SIGKILL velod 0.5s into: volume resize int-vol --size-mib 512
+guest[interrupted-ops]: volume int-vol after the interruption: ready, 512 MiB
+container delete: int-vol-user
+volume resize: int-vol
+container delete: int-vol-user
+guest[interrupted-ops]: volume int-vol after the interruption: ready
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+guest[interrupted-ops]: SIGKILL velod 0.02s into: volume delete int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+guest[interrupted-ops]: SIGKILL velod 0.1s into: volume delete int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+volume create: int-vol
+guest[interrupted-ops]: SIGKILL velod 0.3s into: volume delete int-vol
+volume create: int-vol
+container delete: int-vol-user
+volume delete: int-vol
+guest[interrupted-ops]: checking for leaked host and containerd state
+NAME                  STATE    IP         NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+matrix-keepalive      running  10.42.0.9  default  docker.io/library/busybox:1.37  128          0     always
+matrix-volume-reader  stopped  -          none     docker.io/library/busybox:1.37  128          0     no
+guest[interrupted-ops]: ok

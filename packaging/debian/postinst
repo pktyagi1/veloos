@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if [ -d /run/systemd/system ]; then
+	systemctl daemon-reload
+	if systemctl is-active --quiet velod.service; then
+		systemctl restart velod.service
+	fi
+fi

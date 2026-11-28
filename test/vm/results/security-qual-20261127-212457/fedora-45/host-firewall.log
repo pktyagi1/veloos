@@ -1,0 +1,52 @@
+Package               Arch   Version         Repository      Size
+Installing:
+ firewalld            noarch 0:2.5.2-1.fc45  fedora       2.1 MiB
+Installing dependencies:
+ firewalld-filesystem noarch 0:2.5.2-1.fc45  fedora     239.0   B
+ ipset-libs           x86_64 0:7.24-4.fc45   fedora     212.7 KiB
+ python3-firewall     noarch 0:2.5.2-1.fc45  fedora       2.9 MiB
+ python3-gobject-base x86_64 0:3.58.1-6.fc45 updates      1.6 MiB
+ python3-nftables     noarch 1:1.1.6-4.fc45  fedora      43.8 KiB
+Installing weak dependencies:
+ ipset                x86_64 0:7.24-4.fc45   fedora      72.5 KiB
+ iptables-nft         x86_64 0:1.8.13-3.fc45 fedora     461.6 KiB
+ libcap-ng-python3    x86_64 0:0.9.6-1.fc45  fedora      90.1 KiB
+
+Transaction Summary:
+ Installing:         9 packages
+
+Importing OpenPGP key 0xF577861E:
+ UserID     : "Fedora (45) <fedora-45-primary@fedoraproject.org>"
+ Fingerprint: 4F50A6114CD5C6976A7F1179655A4B02F577861E
+ From       : file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-45-x86_64
+The key was successfully imported.
+[ 1/11] Verify package files            100% | 900.0   B/s |   9.0   B |  00m00s
+[ 2/11] Prepare transaction             100% | 116.0   B/s |   9.0   B |  00m00s
+[ 3/11] Installing ipset-libs-0:7.24-4. 100% |  17.4 MiB/s | 213.8 KiB |  00m00s
+[ 4/11] Installing python3-gobject-base 100% |  16.5 MiB/s |   1.6 MiB |  00m00s
+[ 5/11] Installing python3-nftables-1:1 100% |   5.0 MiB/s |  46.4 KiB |  00m00s
+[ 6/11] Installing python3-firewall-0:2 100% |  29.3 MiB/s |   2.9 MiB |  00m00s
+[ 7/11] Installing firewalld-filesystem 100% | 100.9 KiB/s |   1.7 KiB |  00m00s
+[ 8/11] Installing firewalld-0:2.5.2-1. 100% |  12.1 MiB/s |   2.2 MiB |  00m00s
+>>> Running %post scriptlet: firewalld-0:2.5.2-1.fc45.noarch
+>>> Finished %post scriptlet: firewalld-0:2.5.2-1.fc45.noarch
+>>> Scriptlet output:
+>>> Created symlink '/etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service' → '/usr/lib/systemd/system/firewalld.service'.
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/firewalld.service' → '/usr/lib/systemd/system/firewalld.service'.
+>>> 
+[ 9/11] Installing ipset-0:7.24-4.fc45. 100% |   2.3 MiB/s |  74.1 KiB |  00m00s
+[10/11] Installing libcap-ng-python3-0: 100% |   9.9 MiB/s |  91.7 KiB |  00m00s
+[11/11] Installing iptables-nft-0:1.8.1 100% | 620.9 KiB/s | 473.7 KiB |  00m01s
+guest[host-firewall]: firewalld 2.5.2, backend nftables, default zone public
+guest[host-firewall]: velo0 joined the trusted zone 1s after firewalld started
+container run: fw-web
+guest[host-firewall]: inbound published-port and outbound container traffic work (firewalld running)
+guest[host-firewall]: the reload removed velo0 from the trusted zone
+guest[host-firewall]: velo0 was back in the trusted zone 12s after firewall-cmd --reload
+guest[host-firewall]: inbound published-port and outbound container traffic work (after firewall-cmd --reload)
+guest[host-firewall]: inbound published-port and outbound container traffic work (firewalld stopped)
+guest[host-firewall]: velo0 was back in the trusted zone 11s after firewalld restarted
+guest[host-firewall]: inbound published-port and outbound container traffic work (after firewalld restart)
+container stop: fw-web
+container delete: fw-web
+guest[host-firewall]: ok

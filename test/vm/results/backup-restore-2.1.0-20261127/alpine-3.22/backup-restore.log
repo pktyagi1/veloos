@@ -1,0 +1,20 @@
+guest[backup-restore]: testing data-directory backup and restore
+volume create: matrix-backup
+container run: matrix-volume-writer
+container delete: matrix-volume-writer
+container stop: matrix-keepalive
+ * Stopping velod ... [ ok ]
+ * Starting velod ... [ ok ]
+{
+  "name": "matrix-backup",
+  "size_mib": 32,
+  "status": "ready",
+  "used_bytes": 48128,
+  "available_bytes": 25745408,
+  "attached_to": []
+}
+container run: matrix-volume-reader
+NAME                  STATE    IP         NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+matrix-keepalive      running  10.42.0.3  default  docker.io/library/busybox:1.37  128          0     always
+matrix-volume-reader  stopped  -          none     docker.io/library/busybox:1.37  128          0     no
+guest[backup-restore]: ok

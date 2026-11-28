@@ -1,0 +1,79 @@
+=== RUN   TestLiveContainerDNSNamespaces
+2026/11/26 16:33:46 WARN DNS upstream failed container=api error="dial udp 192.0.2.53:53: connect: network is unreachable"
+--- PASS: TestLiveContainerDNSNamespaces (0.06s)
+=== RUN   TestLiveFirewallRules
+    firewall_live_test.go:87: nft list: exit status 1
+        exec of "nft" failed: No such file or directory
+--- FAIL: TestLiveFirewallRules (0.39s)
+=== RUN   TestLiveFirewallContainerRules
+    firewall_live_test.go:135: nft list: exit status 1
+        exec of "nft" failed: No such file or directory
+--- FAIL: TestLiveFirewallContainerRules (0.01s)
+=== RUN   TestLiveImagePrune
+--- PASS: TestLiveImagePrune (0.09s)
+=== RUN   TestLiveLogRotation
+    logs_live_test.go:119: real shim kept writing across rotations; archives capped at 4096 bytes; client restart preserved the cursor
+--- PASS: TestLiveLogRotation (11.03s)
+=== RUN   TestLiveManagedVolumeStorage
+--- PASS: TestLiveManagedVolumeStorage (0.47s)
+FAIL
+=== RUN   TestCLIExecutableAgainstAPI
+--- PASS: TestCLIExecutableAgainstAPI (0.66s)
+=== RUN   TestLiveNATNetworksIsolationAndStaticIP
+    networks_live_test.go:102: connected to containerd v2.2.1
+    networks_live_test.go:106: networks vt-front-stxtoh (velo1) and vt-back-stxtoh (velo2)
+    networks_live_test.go:113: created test container veloos-web-ur5oqz4uvrn2u3c46tte7hyads
+    networks_live_test.go:124: created test container veloos-same-pxaszgvckie3xtchheif2zp6nf
+    networks_live_test.go:127: same network: reachable
+    networks_live_test.go:128: created test container veloos-other-ar54r5y6mytwimxhcr7csyubot
+    networks_live_test.go:131: other network: blocked by isolation rules
+--- PASS: TestLiveNATNetworksIsolationAndStaticIP (18.46s)
+=== RUN   TestLiveLANNetworksOnVLANs
+    networks_live_test.go:153: connected to containerd v2.2.1
+=== RUN   TestLiveLANNetworksOnVLANs/ipvlan
+    networks_live_test.go:173: created test container veloos-lan-vw7yukdrfvxsltbo2du25qmquz
+    networks_live_test.go:178: created test container veloos-lanpeer-hup5ifai6mc2d7pyjkbqabv725
+    networks_live_test.go:181: ipvlan on vtd74bz2j.42: containers talk over the VLAN
+=== RUN   TestLiveLANNetworksOnVLANs/macvlan
+    networks_live_test.go:173: created test container veloos-lan-do7b5wwivirhyqefy4nxlval7l
+    networks_live_test.go:178: created test container veloos-lanpeer-r6xad2mvonmw5bpwixkmbk33tj
+    networks_live_test.go:181: macvlan on vtd74bz2j.43: containers talk over the VLAN
+--- PASS: TestLiveLANNetworksOnVLANs (8.45s)
+    --- PASS: TestLiveLANNetworksOnVLANs/ipvlan (4.06s)
+    --- PASS: TestLiveLANNetworksOnVLANs/macvlan (4.08s)
+=== RUN   TestLiveLANNetworksIsolated
+    networks_live_test.go:255: connected to containerd v2.2.1
+    networks_live_test.go:270: created test container veloos-office-6af4f7sooss67t46gcg4que2h5
+    networks_live_test.go:289: created test container veloos-labwatch-gvskc3nbr6vxdxk2ecekysupx4
+    networks_live_test.go:291: LAN to LAN: blocked
+    networks_live_test.go:296: nsenter --net=/proc/2915/ns/net nft delete table ip veloos: exit status 127 nsenter: failed to execute nft: No such file or directory
+--- FAIL: TestLiveLANNetworksIsolated (9.59s)
+=== RUN   TestLiveContainerdLifecycle
+    server_live_test.go:265: connected to containerd v2.2.1
+    server_live_test.go:268: created test container veloos-live-tent2jjrgweqp7mjoa4i3rxbpr
+    server_live_test.go:287: started task with PID 3048 and IP 10.42.0.2
+--- PASS: TestLiveContainerdLifecycle (12.42s)
+=== RUN   TestLiveNetworkingAndRestart
+    server_live_test.go:310: connected to containerd v2.2.1
+    server_live_test.go:327: created test container veloos-web-apeywjrfm5pxyjgvpgoz6mh35e
+    server_live_test.go:361: published port 35369 served the container's page
+    server_live_test.go:375: published port 40691 answered on host address 10.0.2.15
+    server_live_test.go:382: delete firewall table: exec: "nft": executable file not found in $PATH 
+--- FAIL: TestLiveNetworkingAndRestart (2.52s)
+=== RUN   TestLiveRestartPoliciesAfterVelodRestart
+    server_live_test.go:474: connected to containerd v2.2.1
+    server_live_test.go:480: created test container veloos-always-bhm46gc73ddn25jam53esh5q4a
+    server_live_test.go:480: created test container veloos-unless-y6edreog56pjwtm5awu6wm6ynj
+    server_live_test.go:480: created test container veloos-never-lkxydr7vyicqho2rblhzvih4pu
+    server_live_test.go:498: always: the manually stopped container started again
+    server_live_test.go:507: unless-stopped and never-started containers stayed stopped
+--- PASS: TestLiveRestartPoliciesAfterVelodRestart (21.65s)
+=== RUN   TestLiveEditAndPowerOperations
+    server_live_test.go:579: connected to containerd v2.2.1
+    server_live_test.go:585: created test container veloos-edit-u7kuxewlwm4gh67nkzvwk45ph2
+--- PASS: TestLiveEditAndPowerOperations (12.77s)
+=== RUN   TestLiveStorageMappings
+    server_live_test.go:736: created test container storage-writer-f7mqkv77o3a3wapbxpt7yct3ul
+    server_live_test.go:796: created test container storage-reader-qg2fpwykimaeuwe6jhgwzcrzfl
+--- PASS: TestLiveStorageMappings (5.91s)
+FAIL

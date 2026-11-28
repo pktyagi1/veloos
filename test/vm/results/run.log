@@ -1,0 +1,73 @@
+matrix: building release artifacts 0.0.0
+dpkg-deb: building package 'veloos' in '/tmp/veloos-matrix.ivAoxt/payload/artifacts/veloos_0.0.0_amd64.deb'.
+Building the RPM in docker.io/library/almalinux:9 with podman (host is not RPM-based)
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.ie5jsL
++ umask 022
++ cd /rpm/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.pkydQ6
++ umask 022
++ cd /rpm/BUILD
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.fhmC7c
++ umask 022
++ cd /rpm/BUILD
++ '[' /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64 '!=' / ']'
++ rm -rf /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64
+++ dirname /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64
++ mkdir -p /rpm/BUILDROOT
++ mkdir /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64
++ install -D -m 0755 /rpm/SOURCES/velod /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64/usr/bin/velod
++ install -D -m 0755 /rpm/SOURCES/veloctl /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64/usr/bin/veloctl
++ install -D -m 0644 /rpm/SOURCES/velod.service /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64/usr/lib/systemd/system/velod.service
++ install -d -m 0700 /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64/var/lib/veloos
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/brp-strip /usr/bin/strip
++ /usr/lib/rpm/brp-strip-comment-note /usr/bin/strip /usr/bin/objdump
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0
++ /usr/lib/rpm/brp-python-hardlink
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
+Processing files: veloos-0.0.0-1.el9.x86_64
+Provides: veloos = 0.0.0-1.el9 veloos(x86-64) = 0.0.0-1.el9
+Requires(interp): /bin/sh /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(post): /bin/sh
+Requires(preun): /bin/sh
+Requires(postun): /bin/sh
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64
+Wrote: /rpm/RPMS/x86_64/veloos-0.0.0-1.el9.x86_64.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.2HgQoC
++ umask 022
++ cd /rpm/BUILD
++ /usr/bin/rm -rf /rpm/BUILDROOT/veloos-0.0.0-1.el9.x86_64
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Created release artifacts in /tmp/veloos-matrix.ivAoxt/payload/artifacts
+matrix: building live test binaries
+matrix: [ubuntu-24.04] booting (ssh port 22220)
+matrix: [ubuntu-24.04] install
+matrix: [ubuntu-24.04] check
+matrix: [ubuntu-24.04] live
+matrix: [ubuntu-24.04] service
+matrix: [ubuntu-24.04] reboot
+matrix: [ubuntu-24.04] verify
+matrix: [ubuntu-24.04] PASS
+# VeloOS distribution matrix
+
+Version 0.0.0, containerd 2.2.1, runc 1.3.4, 2026-11-26T12:57Z
+
+| Distribution | Package | boot | install | check | live | service | reboot | verify |
+|---|---|---|---|---|---|---|---|---|
+| ubuntu-24.04 | deb | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
+matrix: logs in /home/pankaj/velod/test/vm/results/20261126-181845

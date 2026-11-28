@@ -1,0 +1,16 @@
+[Unit]
+Description=VeloOS single-host container service
+Requires=containerd.service
+After=containerd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/velod --data-dir=/var/lib/veloos
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=15s
+KillSignal=SIGTERM
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

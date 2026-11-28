@@ -1,0 +1,12 @@
+SELinux=Enforcing
+firewalld=running
+velo0-zone=trusted
+services: active active active
+NAME              STATE    IP         NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+matrix-keepalive  running  10.42.0.2  default  docker.io/library/busybox:1.37  128          0     always
+guest[verify]: ok
+process labels:
+system_u:system_r:unconfined_service_t:s0 885 ?  00:00:01 velod
+system_u:system_r:unconfined_service_t:s0 2063 ? 00:00:00 containerd-shim
+system_u:system_r:unconfined_service_t:s0 2093 ? 00:00:00 sleep
+recent AVCs:

@@ -1,0 +1,95 @@
+guest[interrupted-ops]: testing SIGKILL of velod during mutations
+guest[interrupted-ops]: SIGKILL velod 0.05s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.15s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.3s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.6s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 1.2s into: container run int-run --image docker.io/library/busybox:1.37 --network default -- sh -c trap "exit 0" TERM; while :; do sleep 1; done
+container stop: int-run
+container delete: int-run
+guest[interrupted-ops]: SIGKILL velod 0.5s into: container stop int-stop
+container stop: int-stop
+container delete: int-stop
+container stop: int-stop
+container delete: int-stop
+guest[interrupted-ops]: SIGKILL velod 3s into: container stop int-stop
+container stop: int-stop
+container delete: int-stop
+container stop: int-stop
+container delete: int-stop
+guest[interrupted-ops]: SIGKILL velod 7s into: container stop int-stop
+container stop: int-stop
+container delete: int-stop
+container stop: int-stop
+container delete: int-stop
+guest[interrupted-ops]: SIGKILL velod 0.1s into: container restart int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-restart
+container delete: int-restart
+guest[interrupted-ops]: SIGKILL velod 0.4s into: container restart int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-restart
+container delete: int-restart
+guest[interrupted-ops]: SIGKILL velod 0.8s into: container restart int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-restart
+container delete: int-restart
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.02s into: container delete int-delete
+container stop: int-delete
+container delete: int-delete
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.05s into: container delete int-delete
+container stop: int-delete
+container delete: int-delete
+container stop: int-delete
+guest[interrupted-ops]: SIGKILL velod 0.1s into: container delete int-delete
+NAME                  STATE    IP         NETWORK  IMAGE                           MEMORY(MiB)  CPUS  RESTART
+int-delete            created  -          default  docker.io/library/busybox:1.37  128          0     no
+matrix-keepalive      running  10.42.0.9  default  docker.io/library/busybox:1.37  128          0     always
+matrix-volume-reader  stopped  -          none     docker.io/library/busybox:1.37  128          0     no
+int-delete is not running
+{
+  "id": "int-delete",
+  "image": "docker.io/library/busybox:1.37",
+  "image_reference": "docker.io/library/busybox:1.37",
+  "status": "created",
+  "pid": 0,
+  "restarts": 0,
+  "desired": "stopped",
+  "restart": "no",
+  "network": "default",
+  "ports": [],
+  "mounts": null,
+  "memory_mib": 128,
+  "cpus": 0,
+  "pids_limit": 128,
+  "args": [
+    "sh",
+    "-c",
+    "echo old-generation; trap \"exit 0\" TERM; while :; do sleep 1; done"
+  ],
+  "env": {},
+  "command": [
+    "sh",
+    "-c",
+    "echo old-generation; trap \"exit 0\" TERM; while :; do sleep 1; done"
+  ],
+  "hostname": "int-delete",
+  "created_at": "2026-11-27T17:06:16.007790608Z",
+  "updated_at": "2026-11-27T17:06:17.305513385Z",
+  "runtime": "io.containerd.runc.v2",
+  "log_path": "/var/lib/veloos/logs/int-delete.log",
+  "snapshotter": "overlayfs"
+}
+int-delete cannot be started after the interruption

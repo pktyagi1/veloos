@@ -1,0 +1,546 @@
+go test -race ./...
+?   	veloos/cmd/veloctl	[no test files]
+=== RUN   TestExplicitInitialization
+Administrator initialized in /tmp/TestExplicitInitialization1684910686/001/state. Start velod with the same -data-dir.
+--- PASS: TestExplicitInitialization (0.39s)
+=== RUN   TestDataDirectoryWithoutHome
+Administrator initialized in /tmp/TestDataDirectoryWithoutHome4067311454/001/state. Start velod with the same -data-dir.
+--- PASS: TestDataDirectoryWithoutHome (0.37s)
+=== RUN   TestListenerConfigurationRequiresTLSAndAllowedHostsRemotely
+--- PASS: TestListenerConfigurationRequiresTLSAndAllowedHostsRemotely (0.00s)
+=== RUN   TestListenerConfigurationRejectsPubliclyReadableTLSKey
+--- PASS: TestListenerConfigurationRejectsPubliclyReadableTLSKey (0.00s)
+=== RUN   TestServeConsoleHTTPS
+--- PASS: TestServeConsoleHTTPS (0.02s)
+=== RUN   TestUnsafeDataDirectoryRejected
+--- PASS: TestUnsafeDataDirectoryRejected (0.00s)
+=== RUN   TestInvalidLogLimits
+--- PASS: TestInvalidLogLimits (0.00s)
+PASS
+ok  	veloos/cmd/velod	1.893s
+=== RUN   TestCLIAuthenticatedResourceOperations
+--- PASS: TestCLIAuthenticatedResourceOperations (0.87s)
+=== RUN   TestCLIExecutableAgainstAPI
+    cli_test.go:223: set VELOOS_TEST_CLI_BINARY to the built veloctl executable
+--- SKIP: TestCLIExecutableAgainstAPI (0.00s)
+=== RUN   TestLiveNATNetworksIsolationAndStaticIP
+    networks_live_test.go:102: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveNATNetworksIsolationAndStaticIP (0.00s)
+=== RUN   TestLiveLANNetworksOnVLANs
+    networks_live_test.go:153: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveLANNetworksOnVLANs (0.00s)
+=== RUN   TestLiveLANNetworksIsolated
+    networks_live_test.go:255: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveLANNetworksIsolated (0.00s)
+=== RUN   TestLiveContainerdLifecycle
+    server_live_test.go:265: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveContainerdLifecycle (0.00s)
+=== RUN   TestLiveNetworkingAndRestart
+    server_live_test.go:310: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveNetworkingAndRestart (0.00s)
+=== RUN   TestLiveRestartPoliciesAfterVelodRestart
+    server_live_test.go:474: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveRestartPoliciesAfterVelodRestart (0.00s)
+=== RUN   TestLiveEditAndPowerOperations
+    server_live_test.go:579: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveEditAndPowerOperations (0.00s)
+=== RUN   TestLiveStorageMappings
+    server_live_test.go:707: set VELOOS_TEST_CONTAINERD_SOCKET to run the real containerd tests
+--- SKIP: TestLiveStorageMappings (0.00s)
+=== RUN   TestLogGenerationAPI
+--- PASS: TestLogGenerationAPI (0.33s)
+=== RUN   TestPruneImagesRequiresAuthCSRFAndAudit
+--- PASS: TestPruneImagesRequiresAuthCSRFAndAudit (0.29s)
+=== RUN   TestProtectedContainerLifecycle
+--- PASS: TestProtectedContainerLifecycle (0.28s)
+=== RUN   TestSessionManagementAPI
+--- PASS: TestSessionManagementAPI (0.57s)
+=== RUN   TestRequestBoundaries
+=== RUN   TestRequestBoundaries/cross_origin
+=== RUN   TestRequestBoundaries/missing_origin
+=== RUN   TestRequestBoundaries/foreign_host
+=== RUN   TestRequestBoundaries/remote_peer
+--- PASS: TestRequestBoundaries (0.27s)
+    --- PASS: TestRequestBoundaries/cross_origin (0.00s)
+    --- PASS: TestRequestBoundaries/missing_origin (0.00s)
+    --- PASS: TestRequestBoundaries/foreign_host (0.00s)
+    --- PASS: TestRequestBoundaries/remote_peer (0.00s)
+=== RUN   TestRemoteHTTPSRequiresAllowedHostAndSameOrigin
+--- PASS: TestRemoteHTTPSRequiresAllowedHostAndSameOrigin (0.29s)
+=== RUN   TestHTTPSLoginSetsSecureCookie
+--- PASS: TestHTTPSLoginSetsSecureCookie (0.27s)
+=== RUN   TestNormalizeAllowedHost
+--- PASS: TestNormalizeAllowedHost (0.00s)
+=== RUN   TestStorageMountRequestDefaults
+--- PASS: TestStorageMountRequestDefaults (0.26s)
+=== RUN   TestRuntimeFailuresDoNotHideHostMetrics
+--- PASS: TestRuntimeFailuresDoNotHideHostMetrics (0.24s)
+=== RUN   TestAuditFailurePreventsMutation
+--- PASS: TestAuditFailurePreventsMutation (0.24s)
+=== RUN   TestConsoleAssetsAreServed
+--- PASS: TestConsoleAssetsAreServed (0.01s)
+=== RUN   TestNetworkRoutes
+--- PASS: TestNetworkRoutes (0.23s)
+=== RUN   TestVolumeRoutes
+--- PASS: TestVolumeRoutes (0.23s)
+=== RUN   TestVolumeInventoryStatusAndUsage
+--- PASS: TestVolumeInventoryStatusAndUsage (0.23s)
+=== RUN   TestContainerOperationRoutes
+--- PASS: TestContainerOperationRoutes (0.24s)
+=== RUN   TestTerminalWebsocketRequiresCSRFAndUpgrade
+--- PASS: TestTerminalWebsocketRequiresCSRFAndUpgrade (0.23s)
+=== RUN   TestTerminalWebsocketStreamsOutputAndExit
+--- PASS: TestTerminalWebsocketStreamsOutputAndExit (0.24s)
+=== RUN   TestTerminalWebsocketAcceptsSameOriginHTTPS
+--- PASS: TestTerminalWebsocketAcceptsSameOriginHTTPS (0.24s)
+=== RUN   TestTerminalWebsocketRejectsForeignOrigin
+--- PASS: TestTerminalWebsocketRejectsForeignOrigin (0.24s)
+=== RUN   TestTerminalStartRejectsUnknownFields
+--- PASS: TestTerminalStartRejectsUnknownFields (0.23s)
+PASS
+ok  	veloos/internal/api	7.141s
+=== RUN   TestRecordsAndWriteErrors
+--- PASS: TestRecordsAndWriteErrors (0.00s)
+=== RUN   TestFileRotationRetainsNewestRecords
+--- PASS: TestFileRotationRetainsNewestRecords (0.04s)
+=== RUN   TestOpenFileRejectsUnsafeFiles
+--- PASS: TestOpenFileRejectsUnsafeFiles (0.00s)
+=== RUN   TestRotationRejectsUnsafeArchiveAndKeepsActiveFile
+--- PASS: TestRotationRejectsUnsafeArchiveAndKeepsActiveFile (0.00s)
+PASS
+ok  	veloos/internal/audit	1.077s
+=== RUN   TestPasswordAndSessionLifecycle
+--- PASS: TestPasswordAndSessionLifecycle (1.42s)
+=== RUN   TestSessionInventoryAndRevocation
+--- PASS: TestSessionInventoryAndRevocation (0.86s)
+=== RUN   TestLoginRateLimitExpires
+--- PASS: TestLoginRateLimitExpires (0.00s)
+=== RUN   TestInvalidCredentialsRejected
+--- PASS: TestInvalidCredentialsRejected (0.00s)
+=== RUN   TestLoginReleasesHashMemory
+=== RUN   TestLoginReleasesHashMemory/success
+=== RUN   TestLoginReleasesHashMemory/wrong-password
+=== RUN   TestLoginReleasesHashMemory/wrong-username
+--- PASS: TestLoginReleasesHashMemory (1.10s)
+    --- PASS: TestLoginReleasesHashMemory/success (0.26s)
+    --- PASS: TestLoginReleasesHashMemory/wrong-password (0.29s)
+    --- PASS: TestLoginReleasesHashMemory/wrong-username (0.29s)
+PASS
+ok  	veloos/internal/auth	4.440s
+=== RUN   TestParseAppManifestAndValidation
+=== RUN   TestParseAppManifestAndValidation/wrong_api_version
+=== RUN   TestParseAppManifestAndValidation/unknown_field
+=== RUN   TestParseAppManifestAndValidation/multiple_documents
+=== RUN   TestParseAppManifestAndValidation/duplicate_service
+=== RUN   TestParseAppManifestAndValidation/invalid_generated_ID
+--- PASS: TestParseAppManifestAndValidation (0.01s)
+    --- PASS: TestParseAppManifestAndValidation/wrong_api_version (0.00s)
+    --- PASS: TestParseAppManifestAndValidation/unknown_field (0.00s)
+    --- PASS: TestParseAppManifestAndValidation/multiple_documents (0.00s)
+    --- PASS: TestParseAppManifestAndValidation/duplicate_service (0.00s)
+    --- PASS: TestParseAppManifestAndValidation/invalid_generated_ID (0.00s)
+=== RUN   TestApplyCreatesUpdatesAndReplacesServices
+--- PASS: TestApplyCreatesUpdatesAndReplacesServices (0.03s)
+=== RUN   TestApplyReportsPartialDeployment
+--- PASS: TestApplyReportsPartialDeployment (0.01s)
+=== RUN   TestApplyRequiresManifestAndKnownFlags
+--- PASS: TestApplyRequiresManifestAndKnownFlags (0.00s)
+=== RUN   TestApplyRefusesContainerOwnedByDifferentApp
+--- PASS: TestApplyRefusesContainerOwnedByDifferentApp (0.00s)
+=== RUN   TestDownRemovesOwnedServicesInReverseOrderAndKeepsVolumes
+--- PASS: TestDownRemovesOwnedServicesInReverseOrderAndKeepsVolumes (0.01s)
+=== RUN   TestServerAndSessionBoundaries
+--- PASS: TestServerAndSessionBoundaries (0.00s)
+=== RUN   TestClientRefusesRedirectAndReportsFailures
+--- PASS: TestClientRefusesRedirectAndReportsFailures (0.00s)
+=== RUN   TestLogFollowRotation
+--- PASS: TestLogFollowRotation (1.00s)
+=== RUN   TestCommandFlagsAndHelp
+--- PASS: TestCommandFlagsAndHelp (0.00s)
+=== RUN   TestStorageAndPublishParsing
+--- PASS: TestStorageAndPublishParsing (0.00s)
+=== RUN   TestJSONConfigurationInputAndOutput
+--- PASS: TestJSONConfigurationInputAndOutput (0.00s)
+=== RUN   TestInventoryPreservesLargeByteCounts
+--- PASS: TestInventoryPreservesLargeByteCounts (0.00s)
+=== RUN   TestExpiredAndMismatchedSessionsDoNotConnect
+--- PASS: TestExpiredAndMismatchedSessionsDoNotConnect (0.01s)
+=== RUN   TestRunRetainsContainerWhenStartFails
+--- PASS: TestRunRetainsContainerWhenStartFails (0.00s)
+=== RUN   TestUnknownFlagsAndNames
+--- PASS: TestUnknownFlagsAndNames (0.00s)
+=== RUN   TestClientTrustsConfiguredServerCA
+2026/11/26 21:17:41 http: TLS handshake error from 127.0.0.1:37538: remote error: tls: bad certificate
+--- PASS: TestClientTrustsConfiguredServerCA (0.11s)
+=== RUN   TestClientRejectsInvalidServerCA
+--- PASS: TestClientRejectsInvalidServerCA (0.00s)
+=== RUN   TestTerminalWebsocketUsesHTTPSCA
+--- PASS: TestTerminalWebsocketUsesHTTPSCA (0.01s)
+PASS
+ok  	veloos/internal/cli	2.278s
+=== RUN   TestMemoryParsing
+=== RUN   TestMemoryParsing/overflow
+=== RUN   TestMemoryParsing/missing
+=== RUN   TestMemoryParsing/bad_number
+=== RUN   TestMemoryParsing/bad_unit
+=== RUN   TestMemoryParsing/inconsistent
+--- PASS: TestMemoryParsing (0.00s)
+    --- PASS: TestMemoryParsing/overflow (0.00s)
+    --- PASS: TestMemoryParsing/missing (0.00s)
+    --- PASS: TestMemoryParsing/bad_number (0.00s)
+    --- PASS: TestMemoryParsing/bad_unit (0.00s)
+    --- PASS: TestMemoryParsing/inconsistent (0.00s)
+=== RUN   TestLinuxCollector
+--- PASS: TestLinuxCollector (0.01s)
+PASS
+ok  	veloos/internal/host	1.041s
+=== RUN   TestDescribeChanges
+--- PASS: TestDescribeChanges (0.00s)
+=== RUN   TestLinuxResources
+--- PASS: TestLinuxResources (0.00s)
+=== RUN   TestBeginOperation
+--- PASS: TestBeginOperation (0.00s)
+=== RUN   TestUserChoices
+--- PASS: TestUserChoices (0.00s)
+=== RUN   TestCancelledStartCleansUpInOriginalNamespace
+--- PASS: TestCancelledStartCleansUpInOriginalNamespace (0.03s)
+=== RUN   TestClientScope
+--- PASS: TestClientScope (0.04s)
+=== RUN   TestUnavailableRuntimeAndValidation
+--- PASS: TestUnavailableRuntimeAndValidation (0.10s)
+=== RUN   TestLiveContainerDNSNamespaces
+    dns_live_test.go:19: set VELOOS_TEST_DNS=1 and run as root
+--- SKIP: TestLiveContainerDNSNamespaces (0.00s)
+=== RUN   TestDNSNetworkScopedNames
+--- PASS: TestDNSNetworkScopedNames (0.00s)
+=== RUN   TestDNSFramingAndResolverConfig
+--- PASS: TestDNSFramingAndResolverConfig (0.00s)
+=== RUN   TestValidateTerminalType
+--- PASS: TestValidateTerminalType (0.00s)
+=== RUN   TestSetEnvironmentValueReplacesExistingEntries
+--- PASS: TestSetEnvironmentValueReplacesExistingEntries (0.00s)
+=== RUN   TestLiveFirewallRules
+    firewall_live_test.go:53: run as root with VELOOS_TEST_FIREWALL=1 to load rules into the kernel
+--- SKIP: TestLiveFirewallRules (0.00s)
+=== RUN   TestLiveFirewallContainerRules
+    firewall_live_test.go:121: run as root with VELOOS_TEST_FIREWALL=1 to load rules into the kernel
+--- SKIP: TestLiveFirewallContainerRules (0.00s)
+=== RUN   TestLiveImagePrune
+    images_live_test.go:28: set VELOOS_TEST_CONTAINERD_SOCKET for the containerd image prune test
+--- SKIP: TestLiveImagePrune (0.00s)
+=== RUN   TestPruneCandidates
+--- PASS: TestPruneCandidates (0.00s)
+=== RUN   TestPruneImages
+--- PASS: TestPruneImages (0.02s)
+=== RUN   TestLiveLogRotation
+    logs_live_test.go:26: set VELOOS_TEST_CONTAINERD_SOCKET to test real shim log rotation
+--- SKIP: TestLiveLogRotation (0.00s)
+=== RUN   TestLogRotation
+--- PASS: TestLogRotation (0.02s)
+=== RUN   TestLogRotationFailure
+--- PASS: TestLogRotationFailure (0.00s)
+=== RUN   TestNetworkSpecDefaults
+--- PASS: TestNetworkSpecDefaults (0.00s)
+=== RUN   TestNetworkSpecValidation
+--- PASS: TestNetworkSpecValidation (0.00s)
+=== RUN   TestStaticIPRules
+--- PASS: TestStaticIPRules (0.00s)
+=== RUN   TestAttachConfig
+--- PASS: TestAttachConfig (0.00s)
+=== RUN   TestIPAllocator
+--- PASS: TestIPAllocator (0.00s)
+=== RUN   TestInterfaceNaming
+--- PASS: TestInterfaceNaming (0.00s)
+=== RUN   TestNetworksFile
+--- PASS: TestNetworksFile (0.00s)
+=== RUN   TestNetworkConflicts
+--- PASS: TestNetworkConflicts (0.00s)
+=== RUN   TestHostRules
+--- PASS: TestHostRules (0.00s)
+=== RUN   TestAddressRange
+--- PASS: TestAddressRange (0.00s)
+=== RUN   TestLANIsolationPlan
+--- PASS: TestLANIsolationPlan (0.00s)
+=== RUN   TestContainerRules
+--- PASS: TestContainerRules (0.00s)
+=== RUN   TestInterfaceNamesFit
+--- PASS: TestInterfaceNamesFit (0.00s)
+=== RUN   TestFirewallCompat
+--- PASS: TestFirewallCompat (0.00s)
+=== RUN   TestHostCheck
+--- PASS: TestHostCheck (0.00s)
+=== RUN   TestCreateRequestValidation
+=== RUN   TestCreateRequestValidation/defaults
+=== RUN   TestCreateRequestValidation/app_service_identity
+=== RUN   TestCreateRequestValidation/app_service_name_mismatch
+=== RUN   TestCreateRequestValidation/invalid_app_name
+=== RUN   TestCreateRequestValidation/full_settings
+=== RUN   TestCreateRequestValidation/same_port,_different_protocol
+=== RUN   TestCreateRequestValidation/bad_env_name
+=== RUN   TestCreateRequestValidation/env_name_with_equals
+=== RUN   TestCreateRequestValidation/env_value_with_NUL
+=== RUN   TestCreateRequestValidation/unknown_restart
+=== RUN   TestCreateRequestValidation/host_network_is_not_offered
+=== RUN   TestCreateRequestValidation/badly_named_network
+=== RUN   TestCreateRequestValidation/named_network
+=== RUN   TestCreateRequestValidation/legacy_bridge_means_default
+=== RUN   TestCreateRequestValidation/static_IP
+=== RUN   TestCreateRequestValidation/static_IPv6
+=== RUN   TestCreateRequestValidation/static_IP_text
+=== RUN   TestCreateRequestValidation/static_IP_without_network
+=== RUN   TestCreateRequestValidation/ports_without_network
+=== RUN   TestCreateRequestValidation/port_zero
+=== RUN   TestCreateRequestValidation/bad_protocol
+=== RUN   TestCreateRequestValidation/IPv6_host_IP
+=== RUN   TestCreateRequestValidation/duplicate_host_port
+=== RUN   TestCreateRequestValidation/memory_too_small
+=== RUN   TestCreateRequestValidation/cpus_too_small
+=== RUN   TestCreateRequestValidation/pids_too_large
+--- PASS: TestCreateRequestValidation (0.00s)
+    --- PASS: TestCreateRequestValidation/defaults (0.00s)
+    --- PASS: TestCreateRequestValidation/app_service_identity (0.00s)
+    --- PASS: TestCreateRequestValidation/app_service_name_mismatch (0.00s)
+    --- PASS: TestCreateRequestValidation/invalid_app_name (0.00s)
+    --- PASS: TestCreateRequestValidation/full_settings (0.00s)
+    --- PASS: TestCreateRequestValidation/same_port,_different_protocol (0.00s)
+    --- PASS: TestCreateRequestValidation/bad_env_name (0.00s)
+    --- PASS: TestCreateRequestValidation/env_name_with_equals (0.00s)
+    --- PASS: TestCreateRequestValidation/env_value_with_NUL (0.00s)
+    --- PASS: TestCreateRequestValidation/unknown_restart (0.00s)
+    --- PASS: TestCreateRequestValidation/host_network_is_not_offered (0.00s)
+    --- PASS: TestCreateRequestValidation/badly_named_network (0.00s)
+    --- PASS: TestCreateRequestValidation/named_network (0.00s)
+    --- PASS: TestCreateRequestValidation/legacy_bridge_means_default (0.00s)
+    --- PASS: TestCreateRequestValidation/static_IP (0.00s)
+    --- PASS: TestCreateRequestValidation/static_IPv6 (0.00s)
+    --- PASS: TestCreateRequestValidation/static_IP_text (0.00s)
+    --- PASS: TestCreateRequestValidation/static_IP_without_network (0.00s)
+    --- PASS: TestCreateRequestValidation/ports_without_network (0.00s)
+    --- PASS: TestCreateRequestValidation/port_zero (0.00s)
+    --- PASS: TestCreateRequestValidation/bad_protocol (0.00s)
+    --- PASS: TestCreateRequestValidation/IPv6_host_IP (0.00s)
+    --- PASS: TestCreateRequestValidation/duplicate_host_port (0.00s)
+    --- PASS: TestCreateRequestValidation/memory_too_small (0.00s)
+    --- PASS: TestCreateRequestValidation/cpus_too_small (0.00s)
+    --- PASS: TestCreateRequestValidation/pids_too_large (0.00s)
+=== RUN   TestDefaultsAndSettingsLabel
+--- PASS: TestDefaultsAndSettingsLabel (0.00s)
+=== RUN   TestGeneratedEtcFiles
+--- PASS: TestGeneratedEtcFiles (0.00s)
+=== RUN   TestRestartRules
+--- PASS: TestRestartRules (0.00s)
+=== RUN   TestResumeOnStartup
+--- PASS: TestResumeOnStartup (0.00s)
+=== RUN   TestUnavailableNetwork
+--- PASS: TestUnavailableNetwork (0.00s)
+=== RUN   TestHostPortProbe
+--- PASS: TestHostPortProbe (0.00s)
+=== RUN   TestValidateVolume
+=== RUN   TestValidateVolume/minimum_size
+=== RUN   TestValidateVolume/maximum_size
+=== RUN   TestValidateVolume/uppercase_name
+=== RUN   TestValidateVolume/too_small
+=== RUN   TestValidateVolume/too_large
+--- PASS: TestValidateVolume (0.00s)
+    --- PASS: TestValidateVolume/minimum_size (0.00s)
+    --- PASS: TestValidateVolume/maximum_size (0.00s)
+    --- PASS: TestValidateVolume/uppercase_name (0.00s)
+    --- PASS: TestValidateVolume/too_small (0.00s)
+    --- PASS: TestValidateVolume/too_large (0.00s)
+=== RUN   TestSparseVolumeImage
+--- PASS: TestSparseVolumeImage (0.00s)
+=== RUN   TestValidateMountDefinitions
+=== RUN   TestValidateMountDefinitions/managed_volume
+=== RUN   TestValidateMountDefinitions/host_directory
+=== RUN   TestValidateMountDefinitions/relative_host_path
+=== RUN   TestValidateMountDefinitions/container_root
+=== RUN   TestValidateMountDefinitions/unclean_target
+=== RUN   TestValidateMountDefinitions/overlapping_targets
+=== RUN   TestValidateMountDefinitions/unknown_type
+--- PASS: TestValidateMountDefinitions (0.00s)
+    --- PASS: TestValidateMountDefinitions/managed_volume (0.00s)
+    --- PASS: TestValidateMountDefinitions/host_directory (0.00s)
+    --- PASS: TestValidateMountDefinitions/relative_host_path (0.00s)
+    --- PASS: TestValidateMountDefinitions/container_root (0.00s)
+    --- PASS: TestValidateMountDefinitions/unclean_target (0.00s)
+    --- PASS: TestValidateMountDefinitions/overlapping_targets (0.00s)
+    --- PASS: TestValidateMountDefinitions/unknown_type (0.00s)
+=== RUN   TestVolumeMountJSONReadOnlyDefaults
+=== RUN   TestVolumeMountJSONReadOnlyDefaults/host_folder_defaults_to_read-only
+=== RUN   TestVolumeMountJSONReadOnlyDefaults/host_folder_can_be_explicitly_writable
+=== RUN   TestVolumeMountJSONReadOnlyDefaults/managed_volume_defaults_to_writable
+=== RUN   TestVolumeMountJSONReadOnlyDefaults/managed_volume_can_be_explicitly_read-only
+--- PASS: TestVolumeMountJSONReadOnlyDefaults (0.00s)
+    --- PASS: TestVolumeMountJSONReadOnlyDefaults/host_folder_defaults_to_read-only (0.00s)
+    --- PASS: TestVolumeMountJSONReadOnlyDefaults/host_folder_can_be_explicitly_writable (0.00s)
+    --- PASS: TestVolumeMountJSONReadOnlyDefaults/managed_volume_defaults_to_writable (0.00s)
+    --- PASS: TestVolumeMountJSONReadOnlyDefaults/managed_volume_can_be_explicitly_read-only (0.00s)
+=== RUN   TestResolveHostMountSource
+--- PASS: TestResolveHostMountSource (0.00s)
+=== RUN   TestStoredHostMountRejectsRedirectedFolder
+--- PASS: TestStoredHostMountRejectsRedirectedFolder (0.00s)
+=== RUN   TestProtectedHostPaths
+--- PASS: TestProtectedHostPaths (0.00s)
+=== RUN   TestNestedReadOnlyMountDetection
+--- PASS: TestNestedReadOnlyMountDetection (0.00s)
+=== RUN   TestVolumeManagerInitializesEmptyStorage
+--- PASS: TestVolumeManagerInitializesEmptyStorage (0.00s)
+=== RUN   TestVolumeDeleteKeepsImageWhenMetadataCannotBeSaved
+--- PASS: TestVolumeDeleteKeepsImageWhenMetadataCannotBeSaved (0.00s)
+=== RUN   TestRecoverVolumeGrowthRefusesMountedImage
+--- PASS: TestRecoverVolumeGrowthRefusesMountedImage (0.00s)
+=== RUN   TestRecoverVolumeGrowthRetriesMetadataFailure
+--- PASS: TestRecoverVolumeGrowthRetriesMetadataFailure (0.06s)
+=== RUN   TestPendingVolumeDeletionCanBeRetried
+--- PASS: TestPendingVolumeDeletionCanBeRetried (0.01s)
+=== RUN   TestInterruptedVolumeDeletionCompletesOnRestart
+=== RUN   TestInterruptedVolumeDeletionCompletesOnRestart/image_remains
+=== RUN   TestInterruptedVolumeDeletionCompletesOnRestart/image_already_removed
+=== RUN   TestInterruptedVolumeDeletionCompletesOnRestart/final_metadata_save_failed
+--- PASS: TestInterruptedVolumeDeletionCompletesOnRestart (0.02s)
+    --- PASS: TestInterruptedVolumeDeletionCompletesOnRestart/image_remains (0.01s)
+    --- PASS: TestInterruptedVolumeDeletionCompletesOnRestart/image_already_removed (0.01s)
+    --- PASS: TestInterruptedVolumeDeletionCompletesOnRestart/final_metadata_save_failed (0.01s)
+=== RUN   TestContainerMountsBuildsSafeBindOptions
+--- PASS: TestContainerMountsBuildsSafeBindOptions (0.00s)
+=== RUN   TestLiveManagedVolumeStorage
+    storage_test.go:540: set VELOOS_TEST_STORAGE=1 to exercise real loop-mounted filesystems
+--- SKIP: TestLiveManagedVolumeStorage (0.00s)
+PASS
+ok  	veloos/internal/runtime	1.411s
+=== RUN   TestTerminalProtocolFrames
+--- PASS: TestTerminalProtocolFrames (0.00s)
+=== RUN   TestDecodeRejectsMalformedFrames
+--- PASS: TestDecodeRejectsMalformedFrames (0.00s)
+PASS
+ok  	veloos/internal/terminal	1.032s
+?   	veloos/ui	[no test files]
+npm test
+
+> test
+> node --test ui/*.test.js
+
+TAP version 13
+# Subtest: memory units and uptime remain explicit
+ok 1 - memory units and uptime remain explicit
+  ---
+  duration_ms: 0.928273
+  type: 'test'
+  ...
+# Subtest: mutating requests attach CSRF, and runtime failures are not empty success
+ok 2 - mutating requests attach CSRF, and runtime failures are not empty success
+  ---
+  duration_ms: 26.706857
+  type: 'test'
+  ...
+# Subtest: task durations are short and readable
+ok 3 - task durations are short and readable
+  ---
+  duration_ms: 0.164008
+  type: 'test'
+  ...
+# Subtest: storage defaults make host folders read-only and managed volumes writable
+ok 4 - storage defaults make host folders read-only and managed volumes writable
+  ---
+  duration_ms: 1.77869
+  type: 'test'
+  ...
+# Subtest: volume actions reflect recovery, deletion and attachment states
+ok 5 - volume actions reflect recovery, deletion and attachment states
+  ---
+  duration_ms: 0.874201
+  type: 'test'
+  ...
+# Subtest: environment lines become an object, and mistakes name the line
+ok 6 - environment lines become an object, and mistakes name the line
+  ---
+  duration_ms: 0.675368
+  type: 'test'
+  ...
+# Subtest: port entries accept the Docker short form
+ok 7 - port entries accept the Docker short form
+  ---
+  duration_ms: 0.566053
+  type: 'test'
+  ...
+# Subtest: formatPorts is the reverse of parsePorts
+ok 8 - formatPorts is the reverse of parsePorts
+  ---
+  duration_ms: 0.24523
+  type: 'test'
+  ...
+# Subtest: state combines containerd's status with the desired state
+ok 9 - state combines containerd's status with the desired state
+  ---
+  duration_ms: 0.182373
+  type: 'test'
+  ...
+# Subtest: IPv4 text and numbers convert both ways
+ok 10 - IPv4 text and numbers convert both ways
+  ---
+  duration_ms: 0.259688
+  type: 'test'
+  ...
+# Subtest: CIDR parsing finds the canonical subnet and usable range
+ok 11 - CIDR parsing finds the canonical subnet and usable range
+  ---
+  duration_ms: 0.31981
+  type: 'test'
+  ...
+# Subtest: addressing hint shows the pool and where static IPs may go
+ok 12 - addressing hint shows the pool and where static IPs may go
+  ---
+  duration_ms: 0.410431
+  type: 'test'
+  ...
+# Subtest: LAN settings are suggested from the parent interface address
+ok 13 - LAN settings are suggested from the parent interface address
+  ---
+  duration_ms: 0.422694
+  type: 'test'
+  ...
+# Subtest: networks are described in one line
+ok 14 - networks are described in one line
+  ---
+  duration_ms: 0.201548
+  type: 'test'
+  ...
+# Subtest: an operation in progress is shown before the container state
+ok 15 - an operation in progress is shown before the container state
+  ---
+  duration_ms: 0.110467
+  type: 'test'
+  ...
+# Subtest: toolbar actions match the container state
+ok 16 - toolbar actions match the container state
+  ---
+  duration_ms: 0.199695
+  type: 'test'
+  ...
+# Subtest: command, environment, network and storage mapping changes need a restart
+ok 17 - command, environment, network and storage mapping changes need a restart
+  ---
+  duration_ms: 6.375452
+  type: 'test'
+  ...
+# Subtest: commands and environments are formatted for display
+ok 18 - commands and environments are formatted for display
+  ---
+  duration_ms: 0.290375
+  type: 'test'
+  ...
+# Subtest: addresses after \# select a page
+ok 19 - addresses after \# select a page
+  ---
+  duration_ms: 1.120113
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 85.742879
