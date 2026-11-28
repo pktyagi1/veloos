@@ -126,7 +126,7 @@ function formatCpus(cpus) {
 
 /** Renders persistent-volume and host-folder mappings without treating paths as HTML. */
 function storageDescription(mounts = []) {
-  if (!mounts.length) return element("p", { className: "muted" }, "No storage mappings.");
+  if (!mounts || !mounts.length) return element("p", { className: "muted" }, "No storage mappings.");
   return element("table", { className: "data-table" },
     element("thead", {}, element("tr", {},
       ["Type", "Source", "Container path", "Access", "SELinux"].map((label) => element("th", {}, label)))),

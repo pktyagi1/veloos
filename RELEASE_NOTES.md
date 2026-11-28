@@ -1,4 +1,17 @@
-# VeloOS 1.0.0 release notes
+# VeloOS release notes
+
+## VeloOS 1.0.1
+
+This maintenance release fixes the web console's container detail view when
+the container has no storage mappings. The API can represent an empty mapping
+list as `null`; the console now displays "No storage mappings." instead of
+throwing an error that leaves detail panels blank and action buttons stale.
+
+There are no data-format or runtime behavior changes. Existing 1.0.0
+installations can follow the README's upgrade procedure. Platform requirements
+and the 1.0.0 qualification baseline below are unchanged.
+
+## VeloOS 1.0.0
 
 VeloOS 1.0.0 is the first general-availability release of the single-host
 edition: one Linux host, managed through a web console, a REST API and the

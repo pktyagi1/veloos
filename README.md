@@ -1,4 +1,4 @@
-# VeloOS 1.0.0 — single-node container host
+# VeloOS 1.0.1 — single-node container host
 
 VeloOS manages OCI containers on one Linux host.
 
@@ -8,11 +8,15 @@ CPU overhead, leaving more of the host's resources for the containers
 themselves. OS reflects the host-level scope: containers, networking, and
 storage managed together. VeloOS runs on Linux; it does not replace it.
 
-Version 1.0.0 is the general-availability release of its single-host scope on
+Version 1.0.1 is a maintenance update to the general-availability single-host
+release introduced in 1.0.0 on
 x86_64; see [RELEASE_NOTES.md](./RELEASE_NOTES.md) for supported platforms and
 **Release qualification** below for the evidence. Multi-host clusters, HA,
 IPv6 container networking and orchestration compatibility are outside this
 release.
+
+Version 1.0.1 fixes blank container detail panels when there are no storage
+mappings. The release qualification below describes the 1.0.0 baseline.
 
 ## Features
 
